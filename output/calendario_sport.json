@@ -1,75 +1,95 @@
 {
-  "aggiornato": "2026-11-28T19:09:12+01:00",
+  "aggiornato": "2026-11-29T00:41:21+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/campipaolo/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 106,
+  "totale": 121,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 14,
+      "totale": 37,
       "eventi": [
         {
-          "titolo": "[Altri sport] Serie A1: Napoli-Posillipo",
-          "categoria": "Altri sport",
-          "sottocartella": "Pallanuoto maschile",
-          "sport": "Pallanuoto maschile",
-          "competizione": "Serie A1",
-          "evento": "Napoli-Posillipo",
-          "inizio": "2026-11-28T16:45:00+01:00",
-          "data": "28/11/2026",
-          "ora": "16:45",
+          "titolo": "[Calcio] Liga Profesional: Velez Sarsfield-Independiente",
+          "categoria": "Calcio",
+          "sottocartella": "Liga Profesional",
+          "sport": "Calcio",
+          "competizione": "Liga Profesional",
+          "evento": "Velez Sarsfield-Independiente",
+          "inizio": "2026-11-29T00:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "00:00",
           "canali": [
             {
-              "nome": "Rai Sport",
+              "nome": "Sportitalia",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-11-28T16:45",
+              "orario": "2026-11-29T00:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] Serie B: Vicenza vs Cesena",
+          "titolo": "[Calcio] Liga Profesional: Instituto-River Plate",
+          "categoria": "Calcio",
+          "sottocartella": "Liga Profesional",
+          "sport": "Calcio",
+          "competizione": "Liga Profesional",
+          "evento": "Instituto-River Plate",
+          "inizio": "2026-11-29T02:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "02:00",
+          "canali": [
+            {
+              "nome": "Sportitalia",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T02:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Serie B: Empoli vs Verona",
           "categoria": "Calcio",
           "sottocartella": "Serie B",
           "sport": "Calcio",
           "competizione": "Serie B",
-          "evento": "Vicenza vs Cesena",
-          "inizio": "2026-11-28T17:15:00+01:00",
-          "data": "28/11/2026",
-          "ora": "17:15",
+          "evento": "Empoli vs Verona",
+          "inizio": "2026-11-29T02:30:00+01:00",
+          "data": "29/11/2026",
+          "ora": "02:30",
           "canali": [
             {
               "nome": "DAZN Italia",
               "numero": "",
               "tipo": "streaming",
-              "orario": "2026-11-28T17:15",
+              "orario": "2026-11-29T02:30",
               "fonte": "livesoccer"
             },
             {
               "nome": "LAB Channel",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-11-28T17:15",
+              "orario": "2026-11-29T02:30",
               "fonte": "livesoccer"
-            },
-            {
-              "nome": "DAZN",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T17:15",
-              "fonte": "virgilio"
             }
           ],
           "canali_mondo": [
             {
-              "paese": "Internazionale",
+              "paese": "Gran Bretagna",
               "canali": [
-                "Onefootball"
+                "DCTV"
+              ]
+            },
+            {
+              "paese": "Irlanda",
+              "canali": [
+                "DCTV"
               ]
             },
             {
@@ -80,400 +100,199 @@
               ]
             },
             {
+              "paese": "Macedonia",
+              "canali": [
+                "Arena Cloud"
+              ]
+            },
+            {
+              "paese": "Montenegro",
+              "canali": [
+                "Arena Cloud"
+              ]
+            },
+            {
+              "paese": "Russia",
+              "canali": [
+                "Телеканал Футбол"
+              ]
+            },
+            {
               "paese": "San Marino",
               "canali": [
                 "DAZN Italia",
                 "LAB Channel"
+              ]
+            },
+            {
+              "paese": "Serbia",
+              "canali": [
+                "Arena Sport 1x2",
+                "Arena Cloud"
+              ]
+            },
+            {
+              "paese": "USA",
+              "canali": [
+                "Fox Soccer Plus",
+                "fuboTV",
+                "DCTV",
+                "FOX One"
               ]
             }
           ],
           "fonte": "LiveSoccerTV"
         },
         {
-          "titolo": "[Motori] Formula 2 e Formula 3: F2 - Qatar GP - Sprint Race",
+          "titolo": "[Motori] MotoGP: Valencian Community Grand Prix - Warm Up",
           "categoria": "Motori",
-          "sottocartella": "Formula 2 e Formula 3",
+          "sottocartella": "MotoGP",
           "sport": "Motori",
-          "competizione": "Formula 2 e Formula 3",
-          "evento": "F2 - Qatar GP - Sprint Race",
-          "sessione": "sprint",
-          "circuito": "Circuito di Losail, Al Wusail, North Relief Road، Doha, Qatar",
-          "inizio": "2026-11-28T17:20:00+01:00",
-          "data": "28/11/2026",
-          "ora": "17:20",
-          "canali": [],
-          "fonte": "Fuori Traiettoria"
-        },
-        {
-          "titolo": "[Calcio] Serie C: Salernitana-Monopoli",
-          "categoria": "Calcio",
-          "sottocartella": "Serie C",
-          "sport": "Calcio",
-          "competizione": "Serie C",
-          "evento": "Salernitana-Monopoli",
-          "inizio": "2026-11-28T17:30:00+01:00",
-          "data": "28/11/2026",
-          "ora": "17:30",
+          "competizione": "MotoGP",
+          "evento": "Valencian Community Grand Prix - Warm Up",
+          "sessione": "prove",
+          "circuito": "Circuit Ricardo Tormo, Cheste, Spain",
+          "inizio": "2026-11-29T09:40:00+01:00",
+          "data": "29/11/2026",
+          "ora": "09:40",
           "canali": [
             {
-              "nome": "Sky Sport Calcio",
-              "numero": "",
+              "nome": "Sky Sport MotoGP",
+              "numero": "208",
               "tipo": "diretta",
-              "orario": "2026-11-28T17:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Altri sport] Nations Championship: Inghilterra-Nuova Zelanda",
-          "categoria": "Altri sport",
-          "sottocartella": "Rugby",
-          "sport": "Rugby",
-          "competizione": "Nations Championship",
-          "evento": "Inghilterra-Nuova Zelanda",
-          "inizio": "2026-11-28T17:40:00+01:00",
-          "data": "28/11/2026",
-          "ora": "17:40",
-          "canali": [
-            {
-              "nome": "Sky Sport Arena",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T17:40",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Serie A: Torino vs Lazio",
-          "categoria": "Calcio",
-          "sottocartella": "Serie A",
-          "sport": "Calcio",
-          "competizione": "Serie A",
-          "evento": "Torino vs Lazio",
-          "inizio": "2026-11-28T18:00:00+01:00",
-          "data": "28/11/2026",
-          "ora": "18:00",
-          "canali": [
-            {
-              "nome": "Paramount+",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T18:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "Peacock",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T18:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "DAZN Canada",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-11-28T18:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "Disney+ Premium Caribbean",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T18:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "fuboTV Canada",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T18:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "DAZN",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T18:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "canali_mondo": [],
-          "fonte": "LiveSoccerTV"
-        },
-        {
-          "titolo": "[Altri sport] Coppa del Mondo – Killington: Slalom Gigante F (2a manche): 2a manche",
-          "categoria": "Altri sport",
-          "sottocartella": "Sci alpino",
-          "sport": "Sci alpino",
-          "competizione": "Coppa del Mondo – Killington",
-          "evento": "Slalom Gigante F (2a manche): 2a manche",
-          "inizio": "2026-11-28T18:30:00+01:00",
-          "data": "28/11/2026",
-          "ora": "18:30",
-          "canali": [
-            {
-              "nome": "Eurosport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T18:30",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "Rai Sport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T18:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Bundesliga: Stoccarda-Eintracht Francoforte",
-          "categoria": "Calcio",
-          "sottocartella": "Bundesliga",
-          "sport": "Calcio",
-          "competizione": "Bundesliga",
-          "evento": "Stoccarda-Eintracht Francoforte",
-          "inizio": "2026-11-28T18:30:00+01:00",
-          "data": "28/11/2026",
-          "ora": "18:30",
-          "canali": [
-            {
-              "nome": "Sky Sport Mix",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T18:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Premier League: Ipswich-Aston Villa",
-          "categoria": "Calcio",
-          "sottocartella": "Premier League",
-          "sport": "Calcio",
-          "competizione": "Premier League",
-          "evento": "Ipswich-Aston Villa",
-          "inizio": "2026-11-28T18:30:00+01:00",
-          "data": "28/11/2026",
-          "ora": "18:30",
-          "canali": [
-            {
-              "nome": "Sky Sport Max",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T18:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Motori] Formula 1: Qatar Grand Prix - Qualifiche",
-          "categoria": "Motori",
-          "sottocartella": "Formula 1",
-          "sport": "Motori",
-          "competizione": "Formula 1",
-          "evento": "Qatar Grand Prix - Qualifiche",
-          "sessione": "qualifiche",
-          "circuito": "Lusail International Circuit, Lusail, Qatar",
-          "inizio": "2026-11-28T19:00:00+01:00",
-          "data": "28/11/2026",
-          "ora": "19:00",
-          "canali": [
-            {
-              "nome": "Sky Sport F1",
-              "numero": "207",
-              "tipo": "diretta",
-              "orario": "2026-11-28T19:00",
+              "orario": "2026-11-29T09:40",
               "fonte": "dizzle+config"
             },
             {
               "nome": "NOW",
               "numero": "",
               "tipo": "streaming",
-              "orario": "2026-11-28T19:00",
+              "orario": "2026-11-29T09:40",
               "fonte": "dizzle+config"
-            },
-            {
-              "nome": "Sky Sport 1",
-              "numero": "201",
-              "tipo": "diretta",
-              "orario": "2026-11-28T19:00",
-              "fonte": "config"
-            },
-            {
-              "nome": "Sky Sport 4K",
-              "numero": "213",
-              "tipo": "diretta",
-              "orario": "2026-11-28T19:00",
-              "fonte": "config"
-            },
-            {
-              "nome": "TV8",
-              "numero": "8",
-              "tipo": "differita",
-              "orario": "2026-11-28T21:25",
-              "fonte": "config+tv8"
             }
           ],
           "fonte": "Dizzle0987/motorsport-calendar"
         },
         {
-          "titolo": "[Calcio] Serie B: Palermo vs Benevento",
+          "titolo": "[Calcio] Primavera 1: Sassuolo-Inter",
           "categoria": "Calcio",
-          "sottocartella": "Serie B",
+          "sottocartella": "Primavera 1",
           "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Palermo vs Benevento",
-          "inizio": "2026-11-28T19:30:00+01:00",
-          "data": "28/11/2026",
-          "ora": "19:30",
+          "competizione": "Primavera 1",
+          "evento": "Sassuolo-Inter",
+          "inizio": "2026-11-29T11:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "11:00",
           "canali": [
             {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-11-28T19:30",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "LAB Channel",
+              "nome": "Sportitalia",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-11-28T19:30",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "DAZN",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T19:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "canali_mondo": [
-            {
-              "paese": "Internazionale",
-              "canali": [
-                "Onefootball"
-              ]
-            },
-            {
-              "paese": "Italia",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "San Marino",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            }
-          ],
-          "fonte": "LiveSoccerTV"
-        },
-        {
-          "titolo": "[Altri sport] Coppa del Mondo: Copper Mountain. Super G M",
-          "categoria": "Altri sport",
-          "sottocartella": "Sci alpino",
-          "sport": "Sci alpino",
-          "competizione": "Coppa del Mondo",
-          "evento": "Copper Mountain. Super G M",
-          "inizio": "2026-11-28T19:45:00+01:00",
-          "data": "28/11/2026",
-          "ora": "19:45",
-          "canali": [
-            {
-              "nome": "Eurosport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T19:45",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "Rai Sport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T19:45",
+              "orario": "2026-11-29T11:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] Serie A: Internazionale vs Genoa",
+          "titolo": "[Motori] Moto2 e Moto3: M3 - Valencian GP - Race",
+          "categoria": "Motori",
+          "sottocartella": "Moto2 e Moto3",
+          "sport": "Motori",
+          "competizione": "Moto2 e Moto3",
+          "evento": "M3 - Valencian GP - Race",
+          "sessione": "gara",
+          "circuito": "Ricardo Tormo Circuit, Salida 334, Autovía del Este, 46380 Cheste, Valencia, Spagna",
+          "inizio": "2026-11-29T11:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "11:00",
+          "canali": [
+            {
+              "nome": "TV8",
+              "numero": "8",
+              "tipo": "differita",
+              "orario": "2026-11-29T13:55",
+              "programma": "GP Valencia: Gara",
+              "fonte": "tv8"
+            }
+          ],
+          "fonte": "Fuori Traiettoria"
+        },
+        {
+          "titolo": "[Motori] Moto2 e Moto3: M2 - Valencian GP - Race",
+          "categoria": "Motori",
+          "sottocartella": "Moto2 e Moto3",
+          "sport": "Motori",
+          "competizione": "Moto2 e Moto3",
+          "evento": "M2 - Valencian GP - Race",
+          "sessione": "gara",
+          "circuito": "Ricardo Tormo Circuit, Salida 334, Autovía del Este, 46380 Cheste, Valencia, Spagna",
+          "inizio": "2026-11-29T12:15:00+01:00",
+          "data": "29/11/2026",
+          "ora": "12:15",
+          "canali": [
+            {
+              "nome": "TV8",
+              "numero": "8",
+              "tipo": "differita",
+              "orario": "2026-11-29T13:55",
+              "programma": "GP Valencia: Gara",
+              "fonte": "tv8"
+            }
+          ],
+          "fonte": "Fuori Traiettoria"
+        },
+        {
+          "titolo": "[Calcio] Serie A: Udinese vs Fiorentina",
           "categoria": "Calcio",
           "sottocartella": "Serie A",
           "sport": "Calcio",
           "competizione": "Serie A",
-          "evento": "Internazionale vs Genoa",
-          "inizio": "2026-11-28T20:45:00+01:00",
-          "data": "28/11/2026",
-          "ora": "20:45",
+          "evento": "Udinese vs Fiorentina",
+          "inizio": "2026-11-29T12:30:00+01:00",
+          "data": "29/11/2026",
+          "ora": "12:30",
           "canali": [
+            {
+              "nome": "CBS Sports Network",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T12:30",
+              "fonte": "livesoccer"
+            },
             {
               "nome": "Paramount+",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-11-28T20:45",
+              "orario": "2026-11-29T12:30",
               "fonte": "livesoccer"
             },
             {
               "nome": "fuboTV",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-11-28T20:45",
+              "orario": "2026-11-29T12:30",
               "fonte": "livesoccer"
             },
             {
               "nome": "Peacock",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-11-28T20:45",
+              "orario": "2026-11-29T12:30",
               "fonte": "livesoccer"
             },
             {
-              "nome": "Telemundo",
+              "nome": "DAZN Canada",
               "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T20:45",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "Telemundo Deportes En Vivo",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T20:45",
+              "tipo": "streaming",
+              "orario": "2026-11-29T12:30",
               "fonte": "livesoccer"
             },
             {
               "nome": "DAZN",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-11-28T20:45",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "Sky Sport 1",
-              "numero": "201",
-              "tipo": "diretta",
-              "orario": "2026-11-28T20:45",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "Sky Sport Calcio",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-11-28T20:45",
+              "orario": "2026-11-29T12:30",
               "fonte": "virgilio"
             }
           ],
@@ -481,21 +300,727 @@
           "fonte": "LiveSoccerTV"
         },
         {
-          "titolo": "[Volley] Serie A1: Cuneo-Scandicci",
-          "categoria": "Volley",
-          "sottocartella": "Serie A1 femminile",
-          "sport": "Pallavolo femminile",
-          "competizione": "Serie A1",
-          "evento": "Cuneo-Scandicci",
-          "inizio": "2026-11-28T21:00:00+01:00",
-          "data": "28/11/2026",
-          "ora": "21:00",
+          "titolo": "[Calcio] Serie C: Barletta-Inter U23",
+          "categoria": "Calcio",
+          "sottocartella": "Serie C",
+          "sport": "Calcio",
+          "competizione": "Serie C",
+          "evento": "Barletta-Inter U23",
+          "inizio": "2026-11-29T12:30:00+01:00",
+          "data": "29/11/2026",
+          "ora": "12:30",
+          "canali": [
+            {
+              "nome": "Sky Sport Calcio",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T12:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Serie C: Spezia-Pineto",
+          "categoria": "Calcio",
+          "sottocartella": "Serie C",
+          "sport": "Calcio",
+          "competizione": "Serie C",
+          "evento": "Spezia-Pineto",
+          "inizio": "2026-11-29T12:30:00+01:00",
+          "data": "29/11/2026",
+          "ora": "12:30",
+          "canali": [
+            {
+              "nome": "Sky Sport Mix",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T12:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Premier League: Everton-Liverpool",
+          "categoria": "Calcio",
+          "sottocartella": "Premier League",
+          "sport": "Calcio",
+          "competizione": "Premier League",
+          "evento": "Everton-Liverpool",
+          "inizio": "2026-11-29T13:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "13:00",
+          "canali": [
+            {
+              "nome": "Sky Sport Arena",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T13:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Primavera 1: Roma-Fiorentina",
+          "categoria": "Calcio",
+          "sottocartella": "Primavera 1",
+          "sport": "Calcio",
+          "competizione": "Primavera 1",
+          "evento": "Roma-Fiorentina",
+          "inizio": "2026-11-29T13:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "13:00",
+          "canali": [
+            {
+              "nome": "Sportitalia",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T13:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Motori] Formula 2 e Formula 3: F2 - Qatar GP - Feature Race",
+          "categoria": "Motori",
+          "sottocartella": "Formula 2 e Formula 3",
+          "sport": "Motori",
+          "competizione": "Formula 2 e Formula 3",
+          "evento": "F2 - Qatar GP - Feature Race",
+          "sessione": "gara",
+          "circuito": "Circuito di Losail, Al Wusail, North Relief Road، Doha, Qatar",
+          "inizio": "2026-11-29T13:20:00+01:00",
+          "data": "29/11/2026",
+          "ora": "13:20",
+          "canali": [],
+          "fonte": "Fuori Traiettoria"
+        },
+        {
+          "titolo": "[Motori] MotoGP: Valencian Community Grand Prix - Gara",
+          "categoria": "Motori",
+          "sottocartella": "MotoGP",
+          "sport": "Motori",
+          "competizione": "MotoGP",
+          "evento": "Valencian Community Grand Prix - Gara",
+          "sessione": "gara",
+          "circuito": "Circuit Ricardo Tormo, Cheste, Spain",
+          "inizio": "2026-11-29T14:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "14:00",
+          "canali": [
+            {
+              "nome": "TV8",
+              "numero": "8",
+              "tipo": "diretta",
+              "orario": "2026-11-29T14:00",
+              "fonte": "dizzle"
+            },
+            {
+              "nome": "Sky Sport MotoGP",
+              "numero": "208",
+              "tipo": "diretta",
+              "orario": "2026-11-29T14:00",
+              "fonte": "config"
+            },
+            {
+              "nome": "NOW",
+              "numero": "",
+              "tipo": "streaming",
+              "orario": "2026-11-29T14:00",
+              "fonte": "config"
+            }
+          ],
+          "fonte": "Dizzle0987/motorsport-calendar"
+        },
+        {
+          "titolo": "[Altri sport] Nations Championship: Scozia-Argentina",
+          "categoria": "Altri sport",
+          "sottocartella": "Rugby",
+          "sport": "Rugby",
+          "competizione": "Nations Championship",
+          "evento": "Scozia-Argentina",
+          "inizio": "2026-11-29T14:10:00+01:00",
+          "data": "29/11/2026",
+          "ora": "14:10",
+          "canali": [
+            {
+              "nome": "Sky Sport Max",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T14:10",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Altri sport] Serie A Elite: Vicenza-Roma",
+          "categoria": "Altri sport",
+          "sottocartella": "Rugby",
+          "sport": "Rugby",
+          "competizione": "Serie A Elite",
+          "evento": "Vicenza-Roma",
+          "inizio": "2026-11-29T14:15:00+01:00",
+          "data": "29/11/2026",
+          "ora": "14:15",
           "canali": [
             {
               "nome": "Rai Sport",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-11-28T21:00",
+              "orario": "2026-11-29T14:15",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Serie C: Casarano-Catania",
+          "categoria": "Calcio",
+          "sottocartella": "Serie C",
+          "sport": "Calcio",
+          "competizione": "Serie C",
+          "evento": "Casarano-Catania",
+          "inizio": "2026-11-29T14:30:00+01:00",
+          "data": "29/11/2026",
+          "ora": "14:30",
+          "canali": [
+            {
+              "nome": "Sky Sport Calcio",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T14:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Serie A: Sassuolo vs Napoli",
+          "categoria": "Calcio",
+          "sottocartella": "Serie A",
+          "sport": "Calcio",
+          "competizione": "Serie A",
+          "evento": "Sassuolo vs Napoli",
+          "inizio": "2026-11-29T15:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "15:00",
+          "canali": [
+            {
+              "nome": "CBS Sports Network",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T15:00",
+              "fonte": "livesoccer"
+            },
+            {
+              "nome": "Paramount+",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T15:00",
+              "fonte": "livesoccer"
+            },
+            {
+              "nome": "fuboTV",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T15:00",
+              "fonte": "livesoccer"
+            },
+            {
+              "nome": "Peacock",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T15:00",
+              "fonte": "livesoccer"
+            },
+            {
+              "nome": "DAZN Canada",
+              "numero": "",
+              "tipo": "streaming",
+              "orario": "2026-11-29T15:00",
+              "fonte": "livesoccer"
+            },
+            {
+              "nome": "DAZN",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T15:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "canali_mondo": [],
+          "fonte": "LiveSoccerTV"
+        },
+        {
+          "titolo": "[Calcio] Serie B: Modena-Padova",
+          "categoria": "Calcio",
+          "sottocartella": "Serie B",
+          "sport": "Calcio",
+          "competizione": "Serie B",
+          "evento": "Modena-Padova",
+          "inizio": "2026-11-29T15:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "15:00",
+          "canali": [
+            {
+              "nome": "DAZN",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T15:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Serie B: Sudtirol-Mantova",
+          "categoria": "Calcio",
+          "sottocartella": "Serie B",
+          "sport": "Calcio",
+          "competizione": "Serie B",
+          "evento": "Sudtirol-Mantova",
+          "inizio": "2026-11-29T15:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "15:00",
+          "canali": [
+            {
+              "nome": "DAZN",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T15:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Volley] SuperLega: Verona-Trentino",
+          "categoria": "Volley",
+          "sottocartella": "SuperLega",
+          "sport": "Pallavolo maschile",
+          "competizione": "SuperLega",
+          "evento": "Verona-Trentino",
+          "inizio": "2026-11-29T15:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "15:00",
+          "canali": [
+            {
+              "nome": "Rai 2",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T15:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Premier League: Sunderland-Tottenham",
+          "categoria": "Calcio",
+          "sottocartella": "Premier League",
+          "sport": "Calcio",
+          "competizione": "Premier League",
+          "evento": "Sunderland-Tottenham",
+          "inizio": "2026-11-29T15:05:00+01:00",
+          "data": "29/11/2026",
+          "ora": "15:05",
+          "canali": [
+            {
+              "nome": "Sky Sport Arena",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T15:05",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Bundesliga: Friburgo-RB Lipsia",
+          "categoria": "Calcio",
+          "sottocartella": "Bundesliga",
+          "sport": "Calcio",
+          "competizione": "Bundesliga",
+          "evento": "Friburgo-RB Lipsia",
+          "inizio": "2026-11-29T15:30:00+01:00",
+          "data": "29/11/2026",
+          "ora": "15:30",
+          "canali": [
+            {
+              "nome": "Sky Sport Mix",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T15:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Altri sport] Coppa del Mondo – Killington: Slalom F (1a manche): 1a manche",
+          "categoria": "Altri sport",
+          "sottocartella": "Sci alpino",
+          "sport": "Sci alpino",
+          "competizione": "Coppa del Mondo – Killington",
+          "evento": "Slalom F (1a manche): 1a manche",
+          "inizio": "2026-11-29T16:30:00+01:00",
+          "data": "29/11/2026",
+          "ora": "16:30",
+          "canali": [
+            {
+              "nome": "Rai Sport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T16:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Motori] Formula 1: Qatar Grand Prix - Gara",
+          "categoria": "Motori",
+          "sottocartella": "Formula 1",
+          "sport": "Motori",
+          "competizione": "Formula 1",
+          "evento": "Qatar Grand Prix - Gara",
+          "sessione": "gara",
+          "circuito": "Lusail International Circuit, Lusail, Qatar",
+          "inizio": "2026-11-29T17:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "17:00",
+          "canali": [
+            {
+              "nome": "Sky Sport F1",
+              "numero": "207",
+              "tipo": "diretta",
+              "orario": "2026-11-29T17:00",
+              "fonte": "dizzle+config"
+            },
+            {
+              "nome": "NOW",
+              "numero": "",
+              "tipo": "streaming",
+              "orario": "2026-11-29T17:00",
+              "fonte": "dizzle+config"
+            },
+            {
+              "nome": "Sky Sport 1",
+              "numero": "201",
+              "tipo": "diretta",
+              "orario": "2026-11-29T17:00",
+              "fonte": "config"
+            },
+            {
+              "nome": "Sky Sport 4K",
+              "numero": "213",
+              "tipo": "diretta",
+              "orario": "2026-11-29T17:00",
+              "fonte": "config"
+            },
+            {
+              "nome": "TV8",
+              "numero": "8",
+              "tipo": "differita",
+              "orario": "2026-11-29T21:30",
+              "fonte": "config+tv8"
+            }
+          ],
+          "fonte": "Dizzle0987/motorsport-calendar"
+        },
+        {
+          "titolo": "[Calcio] Serie B: Sampdoria-Cremonese",
+          "categoria": "Calcio",
+          "sottocartella": "Serie B",
+          "sport": "Calcio",
+          "competizione": "Serie B",
+          "evento": "Sampdoria-Cremonese",
+          "inizio": "2026-11-29T17:15:00+01:00",
+          "data": "29/11/2026",
+          "ora": "17:15",
+          "canali": [
+            {
+              "nome": "DAZN",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T17:15",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Premier League: Arsenal-Manchester City",
+          "categoria": "Calcio",
+          "sottocartella": "Premier League",
+          "sport": "Calcio",
+          "competizione": "Premier League",
+          "evento": "Arsenal-Manchester City",
+          "inizio": "2026-11-29T17:30:00+01:00",
+          "data": "29/11/2026",
+          "ora": "17:30",
+          "canali": [
+            {
+              "nome": "Sky Sport Arena",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T17:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Altri sport] Nations Championship: Francia-Sudafrica",
+          "categoria": "Altri sport",
+          "sottocartella": "Rugby",
+          "sport": "Rugby",
+          "competizione": "Nations Championship",
+          "evento": "Francia-Sudafrica",
+          "inizio": "2026-11-29T17:40:00+01:00",
+          "data": "29/11/2026",
+          "ora": "17:40",
+          "canali": [
+            {
+              "nome": "Sky Sport Max",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T17:40",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Altri sport] Coppa del Mondo – Copper Mountain: Slalom Gigante M (1a manche): 1a manche",
+          "categoria": "Altri sport",
+          "sottocartella": "Sci alpino",
+          "sport": "Sci alpino",
+          "competizione": "Coppa del Mondo – Copper Mountain",
+          "evento": "Slalom Gigante M (1a manche): 1a manche",
+          "inizio": "2026-11-29T18:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "18:00",
+          "canali": [
+            {
+              "nome": "Eurosport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T18:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Rai Sport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T18:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Basket] Qualificazioni FIBA Mondiali: Bosnia ed Erzegovina-Lituania",
+          "categoria": "Basket",
+          "sottocartella": "Qualificazioni FIBA Mondiali",
+          "sport": "Basket",
+          "competizione": "Qualificazioni FIBA Mondiali 2027",
+          "evento": "Bosnia ed Erzegovina-Lituania",
+          "inizio": "2026-11-29T18:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "18:00",
+          "canali": [
+            {
+              "nome": "Sky Sport Mix",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T18:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Serie A: Roma-Monza",
+          "categoria": "Calcio",
+          "sottocartella": "Serie A",
+          "sport": "Calcio",
+          "competizione": "Serie A",
+          "evento": "Roma-Monza",
+          "inizio": "2026-11-29T18:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "18:00",
+          "canali": [
+            {
+              "nome": "Sky",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T18:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "DAZN",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T18:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Sky Sport Calcio",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T18:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Basket] Qualificazioni FIBA Mondiali: Serbia-Italia",
+          "categoria": "Basket",
+          "sottocartella": "Qualificazioni FIBA Mondiali",
+          "sport": "Basket",
+          "competizione": "Qualificazioni FIBA Mondiali 2027",
+          "evento": "Serbia-Italia",
+          "inizio": "2026-11-29T19:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "19:00",
+          "canali": [
+            {
+              "nome": "Sky Sport Basket",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T19:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Sky Sport 1",
+              "numero": "201",
+              "tipo": "diretta",
+              "orario": "2026-11-29T19:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Altri sport] Coppa del Mondo – Killington: Slalom F (2a manche): 2a manche",
+          "categoria": "Altri sport",
+          "sottocartella": "Sci alpino",
+          "sport": "Sci alpino",
+          "competizione": "Coppa del Mondo – Killington",
+          "evento": "Slalom F (2a manche): 2a manche",
+          "inizio": "2026-11-29T19:30:00+01:00",
+          "data": "29/11/2026",
+          "ora": "19:30",
+          "canali": [
+            {
+              "nome": "Eurosport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T19:30",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Rai Sport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T19:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Bundesliga: Borussia Dortmund-Bayer Leverkusen",
+          "categoria": "Calcio",
+          "sottocartella": "Bundesliga",
+          "sport": "Calcio",
+          "competizione": "Bundesliga",
+          "evento": "Borussia Dortmund-Bayer Leverkusen",
+          "inizio": "2026-11-29T19:30:00+01:00",
+          "data": "29/11/2026",
+          "ora": "19:30",
+          "canali": [
+            {
+              "nome": "Sky Sport Arena",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T19:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Serie B: Arezzo-Pisa",
+          "categoria": "Calcio",
+          "sottocartella": "Serie B",
+          "sport": "Calcio",
+          "competizione": "Serie B",
+          "evento": "Arezzo-Pisa",
+          "inizio": "2026-11-29T19:30:00+01:00",
+          "data": "29/11/2026",
+          "ora": "19:30",
+          "canali": [
+            {
+              "nome": "DAZN",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T19:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Serie A: Como-Juventus",
+          "categoria": "Calcio",
+          "sottocartella": "Serie A",
+          "sport": "Calcio",
+          "competizione": "Serie A",
+          "evento": "Como-Juventus",
+          "inizio": "2026-11-29T20:45:00+01:00",
+          "data": "29/11/2026",
+          "ora": "20:45",
+          "canali": [
+            {
+              "nome": "DAZN",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T20:45",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Altri sport] Coppa del Mondo – Copper Mountain: Slalom Gigante M (2a manche): 2a manche",
+          "categoria": "Altri sport",
+          "sottocartella": "Sci alpino",
+          "sport": "Sci alpino",
+          "competizione": "Coppa del Mondo – Copper Mountain",
+          "evento": "Slalom Gigante M (2a manche): 2a manche",
+          "inizio": "2026-11-29T21:00:00+01:00",
+          "data": "29/11/2026",
+          "ora": "21:00",
+          "canali": [
+            {
+              "nome": "Eurosport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T21:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Rai Sport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-11-29T21:00",
               "fonte": "virgilio"
             }
           ],
@@ -505,63 +1030,12 @@
     },
     {
       "nome": "Motori",
-      "totale": 16,
+      "totale": 14,
       "sottocartelle": [
         {
           "nome": "Formula 1",
-          "totale": 7,
+          "totale": 6,
           "eventi": [
-            {
-              "titolo": "Formula 1: Qatar Grand Prix - Qualifiche",
-              "categoria": "Motori",
-              "sottocartella": "Formula 1",
-              "sport": "Motori",
-              "competizione": "Formula 1",
-              "evento": "Qatar Grand Prix - Qualifiche",
-              "sessione": "qualifiche",
-              "circuito": "Lusail International Circuit, Lusail, Qatar",
-              "inizio": "2026-11-28T19:00:00+01:00",
-              "data": "28/11/2026",
-              "ora": "19:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport F1",
-                  "numero": "207",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T19:00",
-                  "fonte": "dizzle+config"
-                },
-                {
-                  "nome": "NOW",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-11-28T19:00",
-                  "fonte": "dizzle+config"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T19:00",
-                  "fonte": "config"
-                },
-                {
-                  "nome": "Sky Sport 4K",
-                  "numero": "213",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T19:00",
-                  "fonte": "config"
-                },
-                {
-                  "nome": "TV8",
-                  "numero": "8",
-                  "tipo": "differita",
-                  "orario": "2026-11-28T21:25",
-                  "fonte": "config+tv8"
-                }
-              ],
-              "fonte": "Dizzle0987/motorsport-calendar"
-            },
             {
               "titolo": "Formula 1: Qatar Grand Prix - Gara",
               "categoria": "Motori",
@@ -852,23 +1326,8 @@
         },
         {
           "nome": "Formula 2 e Formula 3",
-          "totale": 5,
+          "totale": 4,
           "eventi": [
-            {
-              "titolo": "Formula 2 e Formula 3: F2 - Qatar GP - Sprint Race",
-              "categoria": "Motori",
-              "sottocartella": "Formula 2 e Formula 3",
-              "sport": "Motori",
-              "competizione": "Formula 2 e Formula 3",
-              "evento": "F2 - Qatar GP - Sprint Race",
-              "sessione": "sprint",
-              "circuito": "Circuito di Losail, Al Wusail, North Relief Road، Doha, Qatar",
-              "inizio": "2026-11-28T17:20:00+01:00",
-              "data": "28/11/2026",
-              "ora": "17:20",
-              "canali": [],
-              "fonte": "Fuori Traiettoria"
-            },
             {
               "titolo": "Formula 2 e Formula 3: F2 - Qatar GP - Feature Race",
               "categoria": "Motori",
@@ -1062,140 +1521,12 @@
     },
     {
       "nome": "Calcio",
-      "totale": 57,
+      "totale": 73,
       "sottocartelle": [
         {
           "nome": "Serie A",
-          "totale": 9,
+          "totale": 10,
           "eventi": [
-            {
-              "titolo": "Serie A: Torino vs Lazio",
-              "categoria": "Calcio",
-              "sottocartella": "Serie A",
-              "sport": "Calcio",
-              "competizione": "Serie A",
-              "evento": "Torino vs Lazio",
-              "inizio": "2026-11-28T18:00:00+01:00",
-              "data": "28/11/2026",
-              "ora": "18:00",
-              "canali": [
-                {
-                  "nome": "Paramount+",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T18:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "Peacock",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T18:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "DAZN Canada",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-11-28T18:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "Disney+ Premium Caribbean",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T18:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "fuboTV Canada",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T18:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "DAZN",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T18:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie A: Internazionale vs Genoa",
-              "categoria": "Calcio",
-              "sottocartella": "Serie A",
-              "sport": "Calcio",
-              "competizione": "Serie A",
-              "evento": "Internazionale vs Genoa",
-              "inizio": "2026-11-28T20:45:00+01:00",
-              "data": "28/11/2026",
-              "ora": "20:45",
-              "canali": [
-                {
-                  "nome": "Paramount+",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T20:45",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "fuboTV",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T20:45",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "Peacock",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T20:45",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "Telemundo",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T20:45",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "Telemundo Deportes En Vivo",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T20:45",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "DAZN",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T20:45",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T20:45",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport Calcio",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T20:45",
-                  "fonte": "virgilio"
-                }
-              ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
             {
               "titolo": "Serie A: Udinese vs Fiorentina",
               "categoria": "Calcio",
@@ -1444,127 +1775,97 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie A: Monza-Como",
+              "categoria": "Calcio",
+              "sottocartella": "Serie A",
+              "sport": "Calcio",
+              "competizione": "Serie A",
+              "evento": "Monza-Como",
+              "inizio": "2026-12-05T15:00:00+01:00",
+              "data": "05/12/2026",
+              "ora": "15:00",
+              "canali": [
+                {
+                  "nome": "DAZN",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T15:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie A: Frosinone-Inter",
+              "categoria": "Calcio",
+              "sottocartella": "Serie A",
+              "sport": "Calcio",
+              "competizione": "Serie A",
+              "evento": "Frosinone-Inter",
+              "inizio": "2026-12-05T18:00:00+01:00",
+              "data": "05/12/2026",
+              "ora": "18:00",
+              "canali": [
+                {
+                  "nome": "DAZN",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T18:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie A: Napoli-Lecce",
+              "categoria": "Calcio",
+              "sottocartella": "Serie A",
+              "sport": "Calcio",
+              "competizione": "Serie A",
+              "evento": "Napoli-Lecce",
+              "inizio": "2026-12-05T20:45:00+01:00",
+              "data": "05/12/2026",
+              "ora": "20:45",
+              "canali": [
+                {
+                  "nome": "Sky",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T20:45",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "DAZN",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T20:45",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport Calcio",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T20:45",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T20:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         },
         {
           "nome": "Serie B",
-          "totale": 14,
+          "totale": 17,
           "eventi": [
-            {
-              "titolo": "Serie B: Vicenza vs Cesena",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Vicenza vs Cesena",
-              "inizio": "2026-11-28T17:15:00+01:00",
-              "data": "28/11/2026",
-              "ora": "17:15",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-11-28T17:15",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T17:15",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "DAZN",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T17:15",
-                  "fonte": "virgilio"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Internazionale",
-                  "canali": [
-                    "Onefootball"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Palermo vs Benevento",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Palermo vs Benevento",
-              "inizio": "2026-11-28T19:30:00+01:00",
-              "data": "28/11/2026",
-              "ora": "19:30",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-11-28T19:30",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T19:30",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "DAZN",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T19:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Internazionale",
-                  "canali": [
-                    "Onefootball"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
             {
               "titolo": "Serie B: Empoli vs Verona",
               "categoria": "Calcio",
@@ -1969,34 +2270,118 @@
                 }
               ],
               "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Serie C",
-          "totale": 8,
-          "eventi": [
+            },
             {
-              "titolo": "Serie C: Salernitana-Monopoli",
+              "titolo": "Serie B: Cesena-Carrarese",
               "categoria": "Calcio",
-              "sottocartella": "Serie C",
+              "sottocartella": "Serie B",
               "sport": "Calcio",
-              "competizione": "Serie C",
-              "evento": "Salernitana-Monopoli",
-              "inizio": "2026-11-28T17:30:00+01:00",
-              "data": "28/11/2026",
-              "ora": "17:30",
+              "competizione": "Serie B",
+              "evento": "Cesena-Carrarese",
+              "inizio": "2026-12-05T15:00:00+01:00",
+              "data": "05/12/2026",
+              "ora": "15:00",
               "canali": [
                 {
-                  "nome": "Sky Sport Calcio",
+                  "nome": "DAZN",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-11-28T17:30",
+                  "orario": "2026-12-05T15:00",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
+            {
+              "titolo": "Serie B: Mantova-Ascoli",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Mantova-Ascoli",
+              "inizio": "2026-12-05T15:00:00+01:00",
+              "data": "05/12/2026",
+              "ora": "15:00",
+              "canali": [
+                {
+                  "nome": "DAZN",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T15:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie B: Modena-Arezzo",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Modena-Arezzo",
+              "inizio": "2026-12-05T15:00:00+01:00",
+              "data": "05/12/2026",
+              "ora": "15:00",
+              "canali": [
+                {
+                  "nome": "DAZN",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T15:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie B: Padova-Vicenza",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Padova-Vicenza",
+              "inizio": "2026-12-05T17:15:00+01:00",
+              "data": "05/12/2026",
+              "ora": "17:15",
+              "canali": [
+                {
+                  "nome": "DAZN",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T17:15",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie B: Juve Stabia-Benevento",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Juve Stabia-Benevento",
+              "inizio": "2026-12-05T19:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "19:30",
+              "canali": [
+                {
+                  "nome": "DAZN",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T19:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Serie C",
+          "totale": 10,
+          "eventi": [
             {
               "titolo": "Serie C: Barletta-Inter U23",
               "categoria": "Calcio",
@@ -2157,92 +2542,245 @@
                 }
               ],
               "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Bundesliga",
-          "totale": 4,
-          "eventi": [
-            {
-              "titolo": "Bundesliga: Stoccarda-Eintracht Francoforte",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga",
-              "sport": "Calcio",
-              "competizione": "Bundesliga",
-              "evento": "Stoccarda-Eintracht Francoforte",
-              "inizio": "2026-11-28T18:30:00+01:00",
-              "data": "28/11/2026",
-              "ora": "18:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Mix",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T18:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
             },
             {
-              "titolo": "Bundesliga: Friburgo-RB Lipsia",
+              "titolo": "Serie C: Inter U23-Bari",
               "categoria": "Calcio",
-              "sottocartella": "Bundesliga",
+              "sottocartella": "Serie C",
               "sport": "Calcio",
-              "competizione": "Bundesliga",
-              "evento": "Friburgo-RB Lipsia",
-              "inizio": "2026-11-29T15:30:00+01:00",
-              "data": "29/11/2026",
-              "ora": "15:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Mix",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-29T15:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Bundesliga: Borussia Dortmund-Bayer Leverkusen",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga",
-              "sport": "Calcio",
-              "competizione": "Bundesliga",
-              "evento": "Borussia Dortmund-Bayer Leverkusen",
-              "inizio": "2026-11-29T19:30:00+01:00",
-              "data": "29/11/2026",
-              "ora": "19:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-29T19:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Bundesliga: Bayern Monaco-Paderborn",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga",
-              "sport": "Calcio",
-              "competizione": "Bundesliga",
-              "evento": "Bayern Monaco-Paderborn",
-              "inizio": "2026-12-04T20:30:00+01:00",
-              "data": "04/12/2026",
-              "ora": "20:30",
+              "competizione": "Serie C",
+              "evento": "Inter U23-Bari",
+              "inizio": "2026-12-05T14:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "14:30",
               "canali": [
                 {
                   "nome": "Sky Sport Calcio",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-04T20:30",
+                  "orario": "2026-12-05T14:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie C: Casertana-Potenza",
+              "categoria": "Calcio",
+              "sottocartella": "Serie C",
+              "sport": "Calcio",
+              "competizione": "Serie C",
+              "evento": "Casertana-Potenza",
+              "inizio": "2026-12-05T17:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "17:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Calcio",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T17:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie C: Forli-Spezia",
+              "categoria": "Calcio",
+              "sottocartella": "Serie C",
+              "sport": "Calcio",
+              "competizione": "Serie C",
+              "evento": "Forli-Spezia",
+              "inizio": "2026-12-05T17:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "17:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T17:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Liga Profesional",
+          "totale": 3,
+          "eventi": [
+            {
+              "titolo": "Liga Profesional: Velez Sarsfield-Independiente",
+              "categoria": "Calcio",
+              "sottocartella": "Liga Profesional",
+              "sport": "Calcio",
+              "competizione": "Liga Profesional",
+              "evento": "Velez Sarsfield-Independiente",
+              "inizio": "2026-11-29T00:00:00+01:00",
+              "data": "29/11/2026",
+              "ora": "00:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-11-29T00:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Liga Profesional: Instituto-River Plate",
+              "categoria": "Calcio",
+              "sottocartella": "Liga Profesional",
+              "sport": "Calcio",
+              "competizione": "Liga Profesional",
+              "evento": "Instituto-River Plate",
+              "inizio": "2026-11-29T02:00:00+01:00",
+              "data": "29/11/2026",
+              "ora": "02:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-11-29T02:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Liga Profesional: Boca Juniors-Gymnasia La Plata",
+              "categoria": "Calcio",
+              "sottocartella": "Liga Profesional",
+              "sport": "Calcio",
+              "competizione": "Liga Profesional",
+              "evento": "Boca Juniors-Gymnasia La Plata",
+              "inizio": "2026-11-30T00:30:00+01:00",
+              "data": "30/11/2026",
+              "ora": "00:30",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-11-30T00:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Primavera 1",
+          "totale": 5,
+          "eventi": [
+            {
+              "titolo": "Primavera 1: Sassuolo-Inter",
+              "categoria": "Calcio",
+              "sottocartella": "Primavera 1",
+              "sport": "Calcio",
+              "competizione": "Primavera 1",
+              "evento": "Sassuolo-Inter",
+              "inizio": "2026-11-29T11:00:00+01:00",
+              "data": "29/11/2026",
+              "ora": "11:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-11-29T11:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Primavera 1: Roma-Fiorentina",
+              "categoria": "Calcio",
+              "sottocartella": "Primavera 1",
+              "sport": "Calcio",
+              "competizione": "Primavera 1",
+              "evento": "Roma-Fiorentina",
+              "inizio": "2026-11-29T13:00:00+01:00",
+              "data": "29/11/2026",
+              "ora": "13:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-11-29T13:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Primavera 1: Roma-Bologna",
+              "categoria": "Calcio",
+              "sottocartella": "Primavera 1",
+              "sport": "Calcio",
+              "competizione": "Primavera 1",
+              "evento": "Roma-Bologna",
+              "inizio": "2026-12-04T16:00:00+01:00",
+              "data": "04/12/2026",
+              "ora": "16:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-04T16:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Primavera 1: Fiorentina-Cagliari",
+              "categoria": "Calcio",
+              "sottocartella": "Primavera 1",
+              "sport": "Calcio",
+              "competizione": "Primavera 1",
+              "evento": "Fiorentina-Cagliari",
+              "inizio": "2026-12-05T10:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "10:30",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T10:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Primavera 1: Torino-Inter",
+              "categoria": "Calcio",
+              "sottocartella": "Primavera 1",
+              "sport": "Calcio",
+              "competizione": "Primavera 1",
+              "evento": "Torino-Inter",
+              "inizio": "2026-12-05T13:00:00+01:00",
+              "data": "05/12/2026",
+              "ora": "13:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T13:00",
                   "fonte": "virgilio"
                 }
               ],
@@ -2252,29 +2790,8 @@
         },
         {
           "nome": "Premier League",
-          "totale": 8,
+          "totale": 13,
           "eventi": [
-            {
-              "titolo": "Premier League: Ipswich-Aston Villa",
-              "categoria": "Calcio",
-              "sottocartella": "Premier League",
-              "sport": "Calcio",
-              "competizione": "Premier League",
-              "evento": "Ipswich-Aston Villa",
-              "inizio": "2026-11-28T18:30:00+01:00",
-              "data": "28/11/2026",
-              "ora": "18:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Max",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T18:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Premier League: Everton-Liverpool",
               "categoria": "Calcio",
@@ -2428,140 +2945,239 @@
                 }
               ],
               "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Liga Profesional",
-          "totale": 3,
-          "eventi": [
+            },
             {
-              "titolo": "Liga Profesional: Velez Sarsfield-Independiente",
+              "titolo": "Premier League: Chelsea-Liverpool",
               "categoria": "Calcio",
-              "sottocartella": "Liga Profesional",
+              "sottocartella": "Premier League",
               "sport": "Calcio",
-              "competizione": "Liga Profesional",
-              "evento": "Velez Sarsfield-Independiente",
-              "inizio": "2026-11-29T00:00:00+01:00",
-              "data": "29/11/2026",
-              "ora": "00:00",
+              "competizione": "Premier League",
+              "evento": "Chelsea-Liverpool",
+              "inizio": "2026-12-05T13:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "13:30",
               "canali": [
                 {
-                  "nome": "Sportitalia",
-                  "numero": "",
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
                   "tipo": "diretta",
-                  "orario": "2026-11-29T00:00",
+                  "orario": "2026-12-05T13:30",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
             {
-              "titolo": "Liga Profesional: Instituto-River Plate",
+              "titolo": "Premier League: Aston Villa-Crystal Palace",
               "categoria": "Calcio",
-              "sottocartella": "Liga Profesional",
+              "sottocartella": "Premier League",
               "sport": "Calcio",
-              "competizione": "Liga Profesional",
-              "evento": "Instituto-River Plate",
-              "inizio": "2026-11-29T02:00:00+01:00",
-              "data": "29/11/2026",
-              "ora": "02:00",
-              "canali": [
-                {
-                  "nome": "Sportitalia",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-29T02:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Liga Profesional: Boca Juniors-Gymnasia La Plata",
-              "categoria": "Calcio",
-              "sottocartella": "Liga Profesional",
-              "sport": "Calcio",
-              "competizione": "Liga Profesional",
-              "evento": "Boca Juniors-Gymnasia La Plata",
-              "inizio": "2026-11-30T00:30:00+01:00",
-              "data": "30/11/2026",
-              "ora": "00:30",
-              "canali": [
-                {
-                  "nome": "Sportitalia",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-30T00:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Primavera 1",
-          "totale": 3,
-          "eventi": [
-            {
-              "titolo": "Primavera 1: Sassuolo-Inter",
-              "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
-              "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Sassuolo-Inter",
-              "inizio": "2026-11-29T11:00:00+01:00",
-              "data": "29/11/2026",
-              "ora": "11:00",
-              "canali": [
-                {
-                  "nome": "Sportitalia",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-29T11:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Primavera 1: Roma-Fiorentina",
-              "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
-              "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Roma-Fiorentina",
-              "inizio": "2026-11-29T13:00:00+01:00",
-              "data": "29/11/2026",
-              "ora": "13:00",
-              "canali": [
-                {
-                  "nome": "Sportitalia",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-29T13:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Primavera 1: Roma-Bologna",
-              "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
-              "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Roma-Bologna",
-              "inizio": "2026-12-04T16:00:00+01:00",
-              "data": "04/12/2026",
+              "competizione": "Premier League",
+              "evento": "Aston Villa-Crystal Palace",
+              "inizio": "2026-12-05T16:00:00+01:00",
+              "data": "05/12/2026",
               "ora": "16:00",
               "canali": [
                 {
-                  "nome": "Sportitalia",
+                  "nome": "Sky Sport Max",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-04T16:00",
+                  "orario": "2026-12-05T16:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Premier League: Bournemouth-Hull City",
+              "categoria": "Calcio",
+              "sottocartella": "Premier League",
+              "sport": "Calcio",
+              "competizione": "Premier League",
+              "evento": "Bournemouth-Hull City",
+              "inizio": "2026-12-05T16:00:00+01:00",
+              "data": "05/12/2026",
+              "ora": "16:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T16:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Premier League: Manchester United-Coventry City",
+              "categoria": "Calcio",
+              "sottocartella": "Premier League",
+              "sport": "Calcio",
+              "competizione": "Premier League",
+              "evento": "Manchester United-Coventry City",
+              "inizio": "2026-12-05T16:00:00+01:00",
+              "data": "05/12/2026",
+              "ora": "16:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T16:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Premier League: Nottingham Forest-Brighton",
+              "categoria": "Calcio",
+              "sottocartella": "Premier League",
+              "sport": "Calcio",
+              "competizione": "Premier League",
+              "evento": "Nottingham Forest-Brighton",
+              "inizio": "2026-12-05T18:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "18:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T18:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Premier League: Brentford-Manchester City",
+              "categoria": "Calcio",
+              "sottocartella": "Premier League",
+              "sport": "Calcio",
+              "competizione": "Premier League",
+              "evento": "Brentford-Manchester City",
+              "inizio": "2026-12-05T21:00:00+01:00",
+              "data": "05/12/2026",
+              "ora": "21:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T21:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Bundesliga",
+          "totale": 5,
+          "eventi": [
+            {
+              "titolo": "Bundesliga: Friburgo-RB Lipsia",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga",
+              "sport": "Calcio",
+              "competizione": "Bundesliga",
+              "evento": "Friburgo-RB Lipsia",
+              "inizio": "2026-11-29T15:30:00+01:00",
+              "data": "29/11/2026",
+              "ora": "15:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-11-29T15:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Bundesliga: Borussia Dortmund-Bayer Leverkusen",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga",
+              "sport": "Calcio",
+              "competizione": "Bundesliga",
+              "evento": "Borussia Dortmund-Bayer Leverkusen",
+              "inizio": "2026-11-29T19:30:00+01:00",
+              "data": "29/11/2026",
+              "ora": "19:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-11-29T19:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Bundesliga: Bayern Monaco-Paderborn",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga",
+              "sport": "Calcio",
+              "competizione": "Bundesliga",
+              "evento": "Bayern Monaco-Paderborn",
+              "inizio": "2026-12-04T20:30:00+01:00",
+              "data": "04/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Calcio",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-04T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Bundesliga: Bayer Leverkusen-Borussia Moenchengladbach",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga",
+              "sport": "Calcio",
+              "competizione": "Bundesliga",
+              "evento": "Bayer Leverkusen-Borussia Moenchengladbach",
+              "inizio": "2026-12-05T15:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "15:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T15:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Bundesliga: Eintracht Francoforte-Werder Brema",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga",
+              "sport": "Calcio",
+              "competizione": "Bundesliga",
+              "evento": "Eintracht Francoforte-Werder Brema",
+              "inizio": "2026-12-05T18:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "18:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T18:30",
                   "fonte": "virgilio"
                 }
               ],
@@ -2598,7 +3214,7 @@
         },
         {
           "nome": "Qualificazioni Mondiali Brasile femminile",
-          "totale": 1,
+          "totale": 2,
           "eventi": [
             {
               "titolo": "Qualificazioni Mondiali Brasile: Finlandia-Italia",
@@ -2616,6 +3232,27 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-01T17:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Qualificazioni Mondiali Brasile: Italia-Finlandia",
+              "categoria": "Calcio",
+              "sottocartella": "Qualificazioni Mondiali Brasile femminile",
+              "sport": "Calcio femminile",
+              "competizione": "Qualificazioni Mondiali Brasile 2027",
+              "evento": "Italia-Finlandia",
+              "inizio": "2026-12-05T21:15:00+01:00",
+              "data": "05/12/2026",
+              "ora": "21:15",
+              "canali": [
+                {
+                  "nome": "Rai 2",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T21:15",
                   "fonte": "virgilio"
                 }
               ],
@@ -2774,12 +3411,39 @@
               "fonte": "Virgilio Sport"
             }
           ]
+        },
+        {
+          "nome": "Bundesliga 2",
+          "totale": 1,
+          "eventi": [
+            {
+              "titolo": "Bundesliga 2: 1. FC Norimberga-Bochum",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga 2",
+              "sport": "Calcio",
+              "competizione": "Bundesliga 2",
+              "evento": "1. FC Norimberga-Bochum",
+              "inizio": "2026-12-05T13:00:00+01:00",
+              "data": "05/12/2026",
+              "ora": "13:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T13:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
         }
       ]
     },
     {
       "nome": "Basket",
-      "totale": 14,
+      "totale": 15,
       "sottocartelle": [
         {
           "nome": "Qualificazioni FIBA Mondiali",
@@ -3105,40 +3769,40 @@
               "fonte": "Virgilio Sport"
             }
           ]
-        }
-      ]
-    },
-    {
-      "nome": "Volley",
-      "totale": 6,
-      "sottocartelle": [
+        },
         {
-          "nome": "Serie A1 femminile",
+          "nome": "Serie A",
           "totale": 1,
           "eventi": [
             {
-              "titolo": "Serie A1: Cuneo-Scandicci",
-              "categoria": "Volley",
-              "sottocartella": "Serie A1 femminile",
-              "sport": "Pallavolo femminile",
-              "competizione": "Serie A1",
-              "evento": "Cuneo-Scandicci",
-              "inizio": "2026-11-28T21:00:00+01:00",
-              "data": "28/11/2026",
-              "ora": "21:00",
+              "titolo": "Serie A: Reyer Venezia-Derthona Tortona",
+              "categoria": "Basket",
+              "sottocartella": "Serie A",
+              "sport": "Basket",
+              "competizione": "Serie A",
+              "evento": "Reyer Venezia-Derthona Tortona",
+              "inizio": "2026-12-05T19:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "19:30",
               "canali": [
                 {
-                  "nome": "Rai Sport",
+                  "nome": "Sky Sport Basket",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-11-28T21:00",
+                  "orario": "2026-12-05T19:30",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "nome": "Volley",
+      "totale": 5,
+      "sottocartelle": [
         {
           "nome": "SuperLega",
           "totale": 1,
@@ -3267,60 +3931,12 @@
     },
     {
       "nome": "Altri sport",
-      "totale": 13,
+      "totale": 14,
       "sottocartelle": [
         {
-          "nome": "Pallanuoto maschile",
-          "totale": 1,
-          "eventi": [
-            {
-              "titolo": "Serie A1: Napoli-Posillipo",
-              "categoria": "Altri sport",
-              "sottocartella": "Pallanuoto maschile",
-              "sport": "Pallanuoto maschile",
-              "competizione": "Serie A1",
-              "evento": "Napoli-Posillipo",
-              "inizio": "2026-11-28T16:45:00+01:00",
-              "data": "28/11/2026",
-              "ora": "16:45",
-              "canali": [
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T16:45",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
           "nome": "Rugby",
-          "totale": 4,
+          "totale": 5,
           "eventi": [
-            {
-              "titolo": "Nations Championship: Inghilterra-Nuova Zelanda",
-              "categoria": "Altri sport",
-              "sottocartella": "Rugby",
-              "sport": "Rugby",
-              "competizione": "Nations Championship",
-              "evento": "Inghilterra-Nuova Zelanda",
-              "inizio": "2026-11-28T17:40:00+01:00",
-              "data": "28/11/2026",
-              "ora": "17:40",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T17:40",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Nations Championship: Scozia-Argentina",
               "categoria": "Altri sport",
@@ -3383,69 +3999,55 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "United Rugby Championship: Glasgow Warriors-Benetton Treviso",
+              "categoria": "Altri sport",
+              "sottocartella": "Rugby",
+              "sport": "Rugby",
+              "competizione": "United Rugby Championship",
+              "evento": "Glasgow Warriors-Benetton Treviso",
+              "inizio": "2026-12-05T20:45:00+01:00",
+              "data": "05/12/2026",
+              "ora": "20:45",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T20:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "United Rugby Championship: Zebre-Munster",
+              "categoria": "Altri sport",
+              "sottocartella": "Rugby",
+              "sport": "Rugby",
+              "competizione": "United Rugby Championship",
+              "evento": "Zebre-Munster",
+              "inizio": "2026-12-05T20:45:00+01:00",
+              "data": "05/12/2026",
+              "ora": "20:45",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T20:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         },
         {
           "nome": "Sci alpino",
-          "totale": 8,
+          "totale": 9,
           "eventi": [
-            {
-              "titolo": "Coppa del Mondo – Killington: Slalom Gigante F (2a manche): 2a manche",
-              "categoria": "Altri sport",
-              "sottocartella": "Sci alpino",
-              "sport": "Sci alpino",
-              "competizione": "Coppa del Mondo – Killington",
-              "evento": "Slalom Gigante F (2a manche): 2a manche",
-              "inizio": "2026-11-28T18:30:00+01:00",
-              "data": "28/11/2026",
-              "ora": "18:30",
-              "canali": [
-                {
-                  "nome": "Eurosport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T18:30",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T18:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Coppa del Mondo: Copper Mountain. Super G M",
-              "categoria": "Altri sport",
-              "sottocartella": "Sci alpino",
-              "sport": "Sci alpino",
-              "competizione": "Coppa del Mondo",
-              "evento": "Copper Mountain. Super G M",
-              "inizio": "2026-11-28T19:45:00+01:00",
-              "data": "28/11/2026",
-              "ora": "19:45",
-              "canali": [
-                {
-                  "nome": "Eurosport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T19:45",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-11-28T19:45",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Coppa del Mondo – Killington: Slalom F (1a manche): 1a manche",
               "categoria": "Altri sport",
@@ -3602,6 +4204,69 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-04T19:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Coppa del Mondo – Mont-Tremblant: Slalom Gigante F (1a manche): 1a manche",
+              "categoria": "Altri sport",
+              "sottocartella": "Sci alpino",
+              "sport": "Sci alpino",
+              "competizione": "Coppa del Mondo – Mont-Tremblant",
+              "evento": "Slalom Gigante F (1a manche): 1a manche",
+              "inizio": "2026-12-05T17:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "17:30",
+              "canali": [
+                {
+                  "nome": "Eurosport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T17:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Coppa del Mondo: Beaver Creek. Super G M",
+              "categoria": "Altri sport",
+              "sottocartella": "Sci alpino",
+              "sport": "Sci alpino",
+              "competizione": "Coppa del Mondo",
+              "evento": "Beaver Creek. Super G M",
+              "inizio": "2026-12-05T19:00:00+01:00",
+              "data": "05/12/2026",
+              "ora": "19:00",
+              "canali": [
+                {
+                  "nome": "Eurosport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T19:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Coppa del Mondo – Mont-Tremblant: Slalom Gigante F (2a manche): 2a manche",
+              "categoria": "Altri sport",
+              "sottocartella": "Sci alpino",
+              "sport": "Sci alpino",
+              "competizione": "Coppa del Mondo – Mont-Tremblant",
+              "evento": "Slalom Gigante F (2a manche): 2a manche",
+              "inizio": "2026-12-05T20:30:00+01:00",
+              "data": "05/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Eurosport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-05T20:30",
                   "fonte": "virgilio"
                 }
               ],
