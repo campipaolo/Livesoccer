@@ -1,87 +1,16 @@
 {
-  "aggiornato": "2026-12-03T05:42:47+01:00",
+  "aggiornato": "2026-12-03T18:18:20+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/campipaolo/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 133,
+  "totale": 130,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 12,
+      "totale": 9,
       "eventi": [
-        {
-          "titolo": "[Calcio] Serie B: Arezzo vs Pisa",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Arezzo vs Pisa",
-          "inizio": "2026-12-03T04:00:00+01:00",
-          "data": "03/12/2026",
-          "ora": "04:00",
-          "canali": [
-            {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-03T04:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "LAB Channel",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-03T04:00",
-              "fonte": "livesoccer"
-            }
-          ],
-          "canali_mondo": [],
-          "fonte": "LiveSoccerTV"
-        },
-        {
-          "titolo": "[Basket] NBA: Golden State Warriors-Utah Jazz",
-          "categoria": "Basket",
-          "sottocartella": "NBA",
-          "sport": "Basket",
-          "competizione": "NBA",
-          "evento": "Golden State Warriors-Utah Jazz",
-          "inizio": "2026-12-03T05:00:00+01:00",
-          "data": "03/12/2026",
-          "ora": "05:00",
-          "canali": [
-            {
-              "nome": "Sky Sport Basket",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-03T05:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Amichevole U17: Italia-Francia",
-          "categoria": "Calcio",
-          "sottocartella": "Amichevole U17 femminile",
-          "sport": "Calcio femminile",
-          "competizione": "Amichevole U17",
-          "evento": "Italia-Francia",
-          "inizio": "2026-12-03T11:00:00+01:00",
-          "data": "03/12/2026",
-          "ora": "11:00",
-          "canali": [
-            {
-              "nome": "Sky Sport 1",
-              "numero": "201",
-              "tipo": "diretta",
-              "orario": "2026-12-03T11:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
         {
           "titolo": "[Calcio] Saudi League: Al Hilal-Al Diriyah",
           "categoria": "Calcio",
@@ -587,7 +516,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 99,
+      "totale": 97,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -5667,37 +5596,8 @@
         },
         {
           "nome": "Serie B",
-          "totale": 28,
+          "totale": 27,
           "eventi": [
-            {
-              "titolo": "Serie B: Arezzo vs Pisa",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Arezzo vs Pisa",
-              "inizio": "2026-12-03T04:00:00+01:00",
-              "data": "03/12/2026",
-              "ora": "04:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-03T04:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-03T04:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
             {
               "titolo": "Serie B: Pisa vs Sampdoria",
               "categoria": "Calcio",
@@ -6986,33 +6886,6 @@
           ]
         },
         {
-          "nome": "Amichevole U17 femminile",
-          "totale": 1,
-          "eventi": [
-            {
-              "titolo": "Amichevole U17: Italia-Francia",
-              "categoria": "Calcio",
-              "sottocartella": "Amichevole U17 femminile",
-              "sport": "Calcio femminile",
-              "competizione": "Amichevole U17",
-              "evento": "Italia-Francia",
-              "inizio": "2026-12-03T11:00:00+01:00",
-              "data": "03/12/2026",
-              "ora": "11:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-03T11:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
           "nome": "Saudi League",
           "totale": 3,
           "eventi": [
@@ -8091,35 +7964,8 @@
     },
     {
       "nome": "Basket",
-      "totale": 7,
+      "totale": 6,
       "sottocartelle": [
-        {
-          "nome": "NBA",
-          "totale": 1,
-          "eventi": [
-            {
-              "titolo": "NBA: Golden State Warriors-Utah Jazz",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Golden State Warriors-Utah Jazz",
-              "inizio": "2026-12-03T05:00:00+01:00",
-              "data": "03/12/2026",
-              "ora": "05:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-03T05:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
         {
           "nome": "Eurolega",
           "totale": 4,
