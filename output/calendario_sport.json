@@ -1,81 +1,16 @@
 {
-  "aggiornato": "2026-12-05T05:10:43+01:00",
+  "aggiornato": "2026-12-05T15:12:12+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/campipaolo/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 164,
+  "totale": 162,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 37,
+      "totale": 35,
       "eventi": [
-        {
-          "titolo": "[Calcio] Primavera 1: Fiorentina-Cagliari",
-          "categoria": "Calcio",
-          "sottocartella": "Primavera 1",
-          "sport": "Calcio",
-          "competizione": "Primavera 1",
-          "evento": "Fiorentina-Cagliari",
-          "inizio": "2026-12-05T10:30:00+01:00",
-          "data": "05/12/2026",
-          "ora": "10:30",
-          "canali": [
-            {
-              "nome": "Sportitalia",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-05T10:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Motori] Formula 1: Abu Dhabi Grand Prix - FP3",
-          "categoria": "Motori",
-          "sottocartella": "Formula 1",
-          "sport": "Motori",
-          "competizione": "Formula 1",
-          "evento": "Abu Dhabi Grand Prix - FP3",
-          "sessione": "prove",
-          "circuito": "Yas Marina Circuit, Abu Dhabi, UAE",
-          "inizio": "2026-12-05T11:30:00+01:00",
-          "data": "05/12/2026",
-          "ora": "11:30",
-          "canali": [
-            {
-              "nome": "Sky Sport F1",
-              "numero": "207",
-              "tipo": "diretta",
-              "orario": "2026-12-05T11:30",
-              "fonte": "dizzle+config"
-            },
-            {
-              "nome": "NOW",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-05T11:30",
-              "fonte": "dizzle+config"
-            },
-            {
-              "nome": "Sky Sport 1",
-              "numero": "201",
-              "tipo": "diretta",
-              "orario": "2026-12-05T11:30",
-              "fonte": "config"
-            },
-            {
-              "nome": "Sky Sport 4K",
-              "numero": "213",
-              "tipo": "diretta",
-              "orario": "2026-12-05T11:30",
-              "fonte": "config"
-            }
-          ],
-          "fonte": "Dizzle0987/motorsport-calendar"
-        },
         {
           "titolo": "[Calcio] Bundesliga 2: 1. FC Norimberga-Bochum",
           "categoria": "Calcio",
@@ -4226,56 +4161,12 @@
     },
     {
       "nome": "Motori",
-      "totale": 5,
+      "totale": 4,
       "sottocartelle": [
         {
           "nome": "Formula 1",
-          "totale": 3,
+          "totale": 2,
           "eventi": [
-            {
-              "titolo": "Formula 1: Abu Dhabi Grand Prix - FP3",
-              "categoria": "Motori",
-              "sottocartella": "Formula 1",
-              "sport": "Motori",
-              "competizione": "Formula 1",
-              "evento": "Abu Dhabi Grand Prix - FP3",
-              "sessione": "prove",
-              "circuito": "Yas Marina Circuit, Abu Dhabi, UAE",
-              "inizio": "2026-12-05T11:30:00+01:00",
-              "data": "05/12/2026",
-              "ora": "11:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport F1",
-                  "numero": "207",
-                  "tipo": "diretta",
-                  "orario": "2026-12-05T11:30",
-                  "fonte": "dizzle+config"
-                },
-                {
-                  "nome": "NOW",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-05T11:30",
-                  "fonte": "dizzle+config"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-05T11:30",
-                  "fonte": "config"
-                },
-                {
-                  "nome": "Sky Sport 4K",
-                  "numero": "213",
-                  "tipo": "diretta",
-                  "orario": "2026-12-05T11:30",
-                  "fonte": "config"
-                }
-              ],
-              "fonte": "Dizzle0987/motorsport-calendar"
-            },
             {
               "titolo": "Formula 1: Abu Dhabi Grand Prix - Qualifiche",
               "categoria": "Motori",
@@ -4421,7 +4312,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 126,
+      "totale": 125,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -12856,30 +12747,57 @@
           ]
         },
         {
-          "nome": "Primavera 1",
-          "totale": 7,
+          "nome": "Bundesliga 2",
+          "totale": 2,
           "eventi": [
             {
-              "titolo": "Primavera 1: Fiorentina-Cagliari",
+              "titolo": "Bundesliga 2: 1. FC Norimberga-Bochum",
               "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
+              "sottocartella": "Bundesliga 2",
               "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Fiorentina-Cagliari",
-              "inizio": "2026-12-05T10:30:00+01:00",
+              "competizione": "Bundesliga 2",
+              "evento": "1. FC Norimberga-Bochum",
+              "inizio": "2026-12-05T13:00:00+01:00",
               "data": "05/12/2026",
-              "ora": "10:30",
+              "ora": "13:00",
               "canali": [
                 {
-                  "nome": "Sportitalia",
+                  "nome": "Sky Sport Arena",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-05T10:30",
+                  "orario": "2026-12-05T13:00",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
+            {
+              "titolo": "Bundesliga 2: Wolfsburg-Magdegburg",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga 2",
+              "sport": "Calcio",
+              "competizione": "Bundesliga 2",
+              "evento": "Wolfsburg-Magdegburg",
+              "inizio": "2026-12-06T13:30:00+01:00",
+              "data": "06/12/2026",
+              "ora": "13:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-06T13:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Primavera 1",
+          "totale": 6,
+          "eventi": [
             {
               "titolo": "Primavera 1: Torino-Inter",
               "categoria": "Calcio",
@@ -13001,54 +12919,6 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-11T14:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Bundesliga 2",
-          "totale": 2,
-          "eventi": [
-            {
-              "titolo": "Bundesliga 2: 1. FC Norimberga-Bochum",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga 2",
-              "sport": "Calcio",
-              "competizione": "Bundesliga 2",
-              "evento": "1. FC Norimberga-Bochum",
-              "inizio": "2026-12-05T13:00:00+01:00",
-              "data": "05/12/2026",
-              "ora": "13:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-05T13:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Bundesliga 2: Wolfsburg-Magdegburg",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga 2",
-              "sport": "Calcio",
-              "competizione": "Bundesliga 2",
-              "evento": "Wolfsburg-Magdegburg",
-              "inizio": "2026-12-06T13:30:00+01:00",
-              "data": "06/12/2026",
-              "ora": "13:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Max",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-06T13:30",
                   "fonte": "virgilio"
                 }
               ],
