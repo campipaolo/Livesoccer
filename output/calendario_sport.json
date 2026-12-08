@@ -1,149 +1,16 @@
 {
-  "aggiornato": "2026-12-08T17:20:19+01:00",
+  "aggiornato": "2026-12-08T19:29:52+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/campipaolo/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 140,
+  "totale": 134,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 22,
+      "totale": 16,
       "eventi": [
-        {
-          "titolo": "[Calcio] Coppa Italia Serie C: Carpi-Cittadella",
-          "categoria": "Calcio",
-          "sottocartella": "Coppa Italia Serie C",
-          "sport": "Calcio",
-          "competizione": "Coppa Italia Serie C",
-          "evento": "Carpi-Cittadella",
-          "inizio": "2026-12-08T15:00:00+01:00",
-          "data": "08/12/2026",
-          "ora": "15:00",
-          "canali": [
-            {
-              "nome": "Sky Sport Mix",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-08T15:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Serie B: Carrarese-Pisa",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Carrarese-Pisa",
-          "inizio": "2026-12-08T15:00:00+01:00",
-          "data": "08/12/2026",
-          "ora": "15:00",
-          "canali": [
-            {
-              "nome": "DAZN",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-08T15:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Serie B: Vicenza-Mantova",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Vicenza-Mantova",
-          "inizio": "2026-12-08T15:00:00+01:00",
-          "data": "08/12/2026",
-          "ora": "15:00",
-          "canali": [
-            {
-              "nome": "DAZN",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-08T15:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Serie C: Potenza-Savoia",
-          "categoria": "Calcio",
-          "sottocartella": "Serie C",
-          "sport": "Calcio",
-          "competizione": "Serie C",
-          "evento": "Potenza-Savoia",
-          "inizio": "2026-12-08T15:00:00+01:00",
-          "data": "08/12/2026",
-          "ora": "15:00",
-          "canali": [
-            {
-              "nome": "Sky Sport 1",
-              "numero": "201",
-              "tipo": "diretta",
-              "orario": "2026-12-08T15:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Coppa Italia Serie C: Campobasso-Spezia",
-          "categoria": "Calcio",
-          "sottocartella": "Coppa Italia Serie C",
-          "sport": "Calcio",
-          "competizione": "Coppa Italia Serie C",
-          "evento": "Campobasso-Spezia",
-          "inizio": "2026-12-08T16:00:00+01:00",
-          "data": "08/12/2026",
-          "ora": "16:00",
-          "canali": [
-            {
-              "nome": "Sky Sport Arena",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-08T16:00",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "Rai Sport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-08T20:45",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Altri sport] Serie A1: Pro Recco-Brescia",
-          "categoria": "Altri sport",
-          "sottocartella": "Pallanuoto maschile",
-          "sport": "Pallanuoto maschile",
-          "competizione": "Serie A1",
-          "evento": "Pro Recco-Brescia",
-          "inizio": "2026-12-08T16:15:00+01:00",
-          "data": "08/12/2026",
-          "ora": "16:15",
-          "canali": [
-            {
-              "nome": "Rai Sport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-08T16:15",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
         {
           "titolo": "[Calcio] Coppa Italia Serie C: Altamura-Desenzano",
           "categoria": "Calcio",
@@ -591,7 +458,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 112,
+      "totale": 107,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -6518,50 +6385,8 @@
         },
         {
           "nome": "Serie B",
-          "totale": 26,
+          "totale": 24,
           "eventi": [
-            {
-              "titolo": "Serie B: Carrarese-Pisa",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Carrarese-Pisa",
-              "inizio": "2026-12-08T15:00:00+01:00",
-              "data": "08/12/2026",
-              "ora": "15:00",
-              "canali": [
-                {
-                  "nome": "DAZN",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-08T15:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Serie B: Vicenza-Mantova",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Vicenza-Mantova",
-              "inizio": "2026-12-08T15:00:00+01:00",
-              "data": "08/12/2026",
-              "ora": "15:00",
-              "canali": [
-                {
-                  "nome": "DAZN",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-08T15:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Serie B: Ascoli vs Juve Stabia",
               "categoria": "Calcio",
@@ -7819,29 +7644,8 @@
         },
         {
           "nome": "Serie C",
-          "totale": 11,
+          "totale": 10,
           "eventi": [
-            {
-              "titolo": "Serie C: Potenza-Savoia",
-              "categoria": "Calcio",
-              "sottocartella": "Serie C",
-              "sport": "Calcio",
-              "competizione": "Serie C",
-              "evento": "Potenza-Savoia",
-              "inizio": "2026-12-08T15:00:00+01:00",
-              "data": "08/12/2026",
-              "ora": "15:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-08T15:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Serie C: Crotone vs Scafatese",
               "categoria": "Calcio",
@@ -8140,57 +7944,8 @@
         },
         {
           "nome": "Coppa Italia Serie C",
-          "totale": 3,
+          "totale": 1,
           "eventi": [
-            {
-              "titolo": "Coppa Italia Serie C: Carpi-Cittadella",
-              "categoria": "Calcio",
-              "sottocartella": "Coppa Italia Serie C",
-              "sport": "Calcio",
-              "competizione": "Coppa Italia Serie C",
-              "evento": "Carpi-Cittadella",
-              "inizio": "2026-12-08T15:00:00+01:00",
-              "data": "08/12/2026",
-              "ora": "15:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Mix",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-08T15:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Coppa Italia Serie C: Campobasso-Spezia",
-              "categoria": "Calcio",
-              "sottocartella": "Coppa Italia Serie C",
-              "sport": "Calcio",
-              "competizione": "Coppa Italia Serie C",
-              "evento": "Campobasso-Spezia",
-              "inizio": "2026-12-08T16:00:00+01:00",
-              "data": "08/12/2026",
-              "ora": "16:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-08T16:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-08T20:45",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Coppa Italia Serie C: Altamura-Desenzano",
               "categoria": "Calcio",
@@ -10124,56 +9879,8 @@
     },
     {
       "nome": "Altri sport",
-      "totale": 10,
+      "totale": 9,
       "sottocartelle": [
-        {
-          "nome": "Pallanuoto maschile",
-          "totale": 2,
-          "eventi": [
-            {
-              "titolo": "Serie A1: Pro Recco-Brescia",
-              "categoria": "Altri sport",
-              "sottocartella": "Pallanuoto maschile",
-              "sport": "Pallanuoto maschile",
-              "competizione": "Serie A1",
-              "evento": "Pro Recco-Brescia",
-              "inizio": "2026-12-08T16:15:00+01:00",
-              "data": "08/12/2026",
-              "ora": "16:15",
-              "canali": [
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-08T16:15",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Serie A1: Lazio-Palermo",
-              "categoria": "Altri sport",
-              "sottocartella": "Pallanuoto maschile",
-              "sport": "Pallanuoto maschile",
-              "competizione": "Serie A1",
-              "evento": "Lazio-Palermo",
-              "inizio": "2026-12-11T19:00:00+01:00",
-              "data": "11/12/2026",
-              "ora": "19:00",
-              "canali": [
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-11T19:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
         {
           "nome": "Pallanuoto femminile",
           "totale": 1,
@@ -10389,6 +10096,33 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-13T19:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Pallanuoto maschile",
+          "totale": 1,
+          "eventi": [
+            {
+              "titolo": "Serie A1: Lazio-Palermo",
+              "categoria": "Altri sport",
+              "sottocartella": "Pallanuoto maschile",
+              "sport": "Pallanuoto maschile",
+              "competizione": "Serie A1",
+              "evento": "Lazio-Palermo",
+              "inizio": "2026-12-11T19:00:00+01:00",
+              "data": "11/12/2026",
+              "ora": "19:00",
+              "canali": [
+                {
+                  "nome": "Rai Sport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-11T19:00",
                   "fonte": "virgilio"
                 }
               ],
