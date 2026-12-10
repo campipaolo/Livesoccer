@@ -1,662 +1,595 @@
 {
-  "aggiornato": "2026-12-09T22:03:41+01:00",
+  "aggiornato": "2026-12-10T07:15:17+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/campipaolo/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 119,
+  "totale": 126,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 17,
+      "totale": 25,
       "eventi": [
         {
-          "titolo": "[Basket] Eurocup: Napoli-Buducnost",
+          "titolo": "[Calcio] Mondiali U17 Qatar: Francia-Italia",
+          "categoria": "Calcio",
+          "sottocartella": "Mondiali U17 Qatar",
+          "sport": "Calcio",
+          "competizione": "Mondiali U17 Qatar 2026",
+          "evento": "Francia-Italia",
+          "inizio": "2026-12-10T16:00:00+01:00",
+          "data": "10/12/2026",
+          "ora": "16:00",
+          "canali": [
+            {
+              "nome": "Rai 2",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T16:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] UEFA Europa League: Kairat Almaty-Univ Craiova",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Europa League",
+          "sport": "Calcio",
+          "competizione": "UEFA Europa League",
+          "evento": "Kairat Almaty-Univ Craiova",
+          "inizio": "2026-12-10T16:30:00+01:00",
+          "data": "10/12/2026",
+          "ora": "16:30",
+          "canali": [
+            {
+              "nome": "Sky Sport Calcio",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T16:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Basket] Eurolega: Fenerbahce-Efes",
           "categoria": "Basket",
-          "sottocartella": "Eurocup",
+          "sottocartella": "Eurolega",
           "sport": "Basket",
-          "competizione": "Eurocup",
-          "evento": "Napoli-Buducnost",
-          "inizio": "2026-12-09T20:00:00+01:00",
-          "data": "09/12/2026",
-          "ora": "20:00",
-          "canali": [
-            {
-              "nome": "Sky Sport Mix",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-09T20:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Serie B: Arezzo vs Cesena",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Arezzo vs Cesena",
-          "inizio": "2026-12-09T20:00:00+01:00",
-          "data": "09/12/2026",
-          "ora": "20:00",
-          "canali": [
-            {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-09T20:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "LAB Channel",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-09T20:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "DAZN",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-09T20:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "canali_mondo": [
-            {
-              "paese": "Italia",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "San Marino",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            }
-          ],
-          "fonte": "LiveSoccerTV"
-        },
-        {
-          "titolo": "[Calcio] Serie B: Catanzaro vs Virtus Entella",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Catanzaro vs Virtus Entella",
-          "inizio": "2026-12-09T20:00:00+01:00",
-          "data": "09/12/2026",
-          "ora": "20:00",
-          "canali": [
-            {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-09T20:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "LAB Channel",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-09T20:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "DAZN",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-09T20:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "canali_mondo": [
-            {
-              "paese": "Internazionale",
-              "canali": [
-                "Onefootball"
-              ]
-            },
-            {
-              "paese": "Italia",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "San Marino",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            }
-          ],
-          "fonte": "LiveSoccerTV"
-        },
-        {
-          "titolo": "[Calcio] Serie B: Empoli vs Südtirol",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Empoli vs Südtirol",
-          "inizio": "2026-12-09T20:00:00+01:00",
-          "data": "09/12/2026",
-          "ora": "20:00",
-          "canali": [
-            {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-09T20:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "LAB Channel",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-09T20:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "DAZN",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-09T20:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "canali_mondo": [
-            {
-              "paese": "Internazionale",
-              "canali": [
-                "Onefootball"
-              ]
-            },
-            {
-              "paese": "Italia",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "San Marino",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            }
-          ],
-          "fonte": "LiveSoccerTV"
-        },
-        {
-          "titolo": "[Calcio] Serie B: Palermo vs Cremonese",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Palermo vs Cremonese",
-          "inizio": "2026-12-09T20:00:00+01:00",
-          "data": "09/12/2026",
-          "ora": "20:00",
-          "canali": [
-            {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-09T20:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "LAB Channel",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-09T20:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "DAZN",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-09T20:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "canali_mondo": [
-            {
-              "paese": "Bielorussia",
-              "canali": [
-                "Sporttv"
-              ]
-            },
-            {
-              "paese": "Brasile",
-              "canali": [
-                "SportyNet"
-              ]
-            },
-            {
-              "paese": "Gran Bretagna",
-              "canali": [
-                "DCTV"
-              ]
-            },
-            {
-              "paese": "Irlanda",
-              "canali": [
-                "DCTV"
-              ]
-            },
-            {
-              "paese": "Israele",
-              "canali": [
-                "5Gold"
-              ]
-            },
-            {
-              "paese": "Italia",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "San Marino",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "USA",
-              "canali": [
-                "Fox Soccer Plus",
-                "fuboTV",
-                "DCTV",
-                "FOX One"
-              ]
-            }
-          ],
-          "fonte": "LiveSoccerTV"
-        },
-        {
-          "titolo": "[Basket] Eurocup: Maxima Roma-Ankara",
-          "categoria": "Basket",
-          "sottocartella": "Eurocup",
-          "sport": "Basket",
-          "competizione": "Eurocup",
-          "evento": "Maxima Roma-Ankara",
-          "inizio": "2026-12-09T20:30:00+01:00",
-          "data": "09/12/2026",
-          "ora": "20:30",
-          "canali": [
-            {
-              "nome": "Sky Sport Basket",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-09T20:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Volley] CEV Champions League: Perugia-Bucarest",
-          "categoria": "Volley",
-          "sottocartella": "CEV Champions League",
-          "sport": "Pallavolo maschile",
-          "competizione": "CEV Champions League",
-          "evento": "Perugia-Bucarest",
-          "inizio": "2026-12-09T20:30:00+01:00",
-          "data": "09/12/2026",
-          "ora": "20:30",
-          "canali": [
-            {
-              "nome": "Sky Sport Arena",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-09T20:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Volley] CEV Champions League: Verona-Tours Vb",
-          "categoria": "Volley",
-          "sottocartella": "CEV Champions League",
-          "sport": "Pallavolo maschile",
-          "competizione": "CEV Champions League",
-          "evento": "Verona-Tours Vb",
-          "inizio": "2026-12-09T20:30:00+01:00",
-          "data": "09/12/2026",
-          "ora": "20:30",
+          "competizione": "Eurolega",
+          "evento": "Fenerbahce-Efes",
+          "inizio": "2026-12-10T18:45:00+01:00",
+          "data": "10/12/2026",
+          "ora": "18:45",
           "canali": [
             {
               "nome": "Sky Sport Max",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-09T20:30",
+              "orario": "2026-12-10T18:45",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Volley] Serie A1: Macerata-Novara",
-          "categoria": "Volley",
-          "sottocartella": "Serie A1 femminile",
-          "sport": "Pallavolo femminile",
-          "competizione": "Serie A1",
-          "evento": "Macerata-Novara",
-          "inizio": "2026-12-09T20:30:00+01:00",
-          "data": "09/12/2026",
-          "ora": "20:30",
+          "titolo": "[Calcio] UEFA Conference League: Riga-Atalanta",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Conference League",
+          "sport": "Calcio",
+          "competizione": "UEFA Conference League",
+          "evento": "Riga-Atalanta",
+          "inizio": "2026-12-10T18:45:00+01:00",
+          "data": "10/12/2026",
+          "ora": "18:45",
           "canali": [
             {
-              "nome": "Rai Sport",
+              "nome": "Sky Sport Arena",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-09T20:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] UEFA Champions League: Arsenal-Real Madrid",
-          "categoria": "Calcio",
-          "sottocartella": "UEFA Champions League",
-          "sport": "Calcio",
-          "competizione": "UEFA Champions League",
-          "evento": "Arsenal-Real Madrid",
-          "inizio": "2026-12-09T21:00:00+01:00",
-          "data": "09/12/2026",
-          "ora": "21:00",
-          "canali": [
-            {
-              "nome": "TV8",
-              "numero": "8",
-              "tipo": "diretta",
-              "orario": "2026-12-09T21:00",
+              "orario": "2026-12-10T18:45",
               "fonte": "virgilio"
             },
             {
               "nome": "Sky",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-09T21:00",
+              "orario": "2026-12-10T18:45",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] UEFA Europa League: AZ Alkmaar-Sturm Graz",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Europa League",
+          "sport": "Calcio",
+          "competizione": "UEFA Europa League",
+          "evento": "AZ Alkmaar-Sturm Graz",
+          "inizio": "2026-12-10T18:45:00+01:00",
+          "data": "10/12/2026",
+          "ora": "18:45",
+          "canali": [
+            {
+              "nome": "Sky",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T18:45",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] UEFA Europa League: Anderlecht-Hoffenheim",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Europa League",
+          "sport": "Calcio",
+          "competizione": "UEFA Europa League",
+          "evento": "Anderlecht-Hoffenheim",
+          "inizio": "2026-12-10T18:45:00+01:00",
+          "data": "10/12/2026",
+          "ora": "18:45",
+          "canali": [
+            {
+              "nome": "Sky",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T18:45",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] UEFA Europa League: Ararat Armenia-NEC",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Europa League",
+          "sport": "Calcio",
+          "competizione": "UEFA Europa League",
+          "evento": "Ararat Armenia-NEC",
+          "inizio": "2026-12-10T18:45:00+01:00",
+          "data": "10/12/2026",
+          "ora": "18:45",
+          "canali": [
+            {
+              "nome": "Sky",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T18:45",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] UEFA Europa League: Hapoel Beer Sheva-Juventus",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Europa League",
+          "sport": "Calcio",
+          "competizione": "UEFA Europa League",
+          "evento": "Hapoel Beer Sheva-Juventus",
+          "inizio": "2026-12-10T18:45:00+01:00",
+          "data": "10/12/2026",
+          "ora": "18:45",
+          "canali": [
+            {
+              "nome": "Sky Sport 1",
+              "numero": "201",
+              "tipo": "diretta",
+              "orario": "2026-12-10T18:45",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Sky",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T18:45",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] UEFA Europa League: Jagiellonia Bialystok-Crystal Palace",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Europa League",
+          "sport": "Calcio",
+          "competizione": "UEFA Europa League",
+          "evento": "Jagiellonia Bialystok-Crystal Palace",
+          "inizio": "2026-12-10T18:45:00+01:00",
+          "data": "10/12/2026",
+          "ora": "18:45",
+          "canali": [
+            {
+              "nome": "Sky",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T18:45",
               "fonte": "virgilio"
             },
             {
               "nome": "Sky Sport Calcio",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-09T21:00",
+              "orario": "2026-12-10T18:45",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] UEFA Champions League: Borussia Dortmund-Inter",
+          "titolo": "[Calcio] UEFA Europa League: Marsiglia-Celta Vigo",
           "categoria": "Calcio",
-          "sottocartella": "UEFA Champions League",
+          "sottocartella": "UEFA Europa League",
           "sport": "Calcio",
-          "competizione": "UEFA Champions League",
-          "evento": "Borussia Dortmund-Inter",
-          "inizio": "2026-12-09T21:00:00+01:00",
-          "data": "09/12/2026",
+          "competizione": "UEFA Europa League",
+          "evento": "Marsiglia-Celta Vigo",
+          "inizio": "2026-12-10T18:45:00+01:00",
+          "data": "10/12/2026",
+          "ora": "18:45",
+          "canali": [
+            {
+              "nome": "Sky",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T18:45",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] UEFA Europa League: Olympique Marsiglia-Celta Vigo",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Europa League",
+          "sport": "Calcio",
+          "competizione": "UEFA Europa League",
+          "evento": "Olympique Marsiglia-Celta Vigo",
+          "inizio": "2026-12-10T18:45:00+01:00",
+          "data": "10/12/2026",
+          "ora": "18:45",
+          "canali": [
+            {
+              "nome": "Sky Sport Mix",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T18:45",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] UEFA Europa League: Omonia Nicosia-Celtic",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Europa League",
+          "sport": "Calcio",
+          "competizione": "UEFA Europa League",
+          "evento": "Omonia Nicosia-Celtic",
+          "inizio": "2026-12-10T18:45:00+01:00",
+          "data": "10/12/2026",
+          "ora": "18:45",
+          "canali": [
+            {
+              "nome": "Sky",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T18:45",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] UEFA Europa League: Rennes-Dinamo Zagabria",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Europa League",
+          "sport": "Calcio",
+          "competizione": "UEFA Europa League",
+          "evento": "Rennes-Dinamo Zagabria",
+          "inizio": "2026-12-10T18:45:00+01:00",
+          "data": "10/12/2026",
+          "ora": "18:45",
+          "canali": [
+            {
+              "nome": "Sky",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T18:45",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Altri sport] Amichevole: Italia-USA",
+          "categoria": "Altri sport",
+          "sottocartella": "Pallanuoto femminile",
+          "sport": "Pallanuoto femminile",
+          "competizione": "Amichevole",
+          "evento": "Italia-USA",
+          "inizio": "2026-12-10T20:15:00+01:00",
+          "data": "10/12/2026",
+          "ora": "20:15",
+          "canali": [
+            {
+              "nome": "Rai Sport",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T20:15",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Basket] Eurolega: Olimpia Milano-Bayern Monaco",
+          "categoria": "Basket",
+          "sottocartella": "Eurolega",
+          "sport": "Basket",
+          "competizione": "Eurolega",
+          "evento": "Olimpia Milano-Bayern Monaco",
+          "inizio": "2026-12-10T20:30:00+01:00",
+          "data": "10/12/2026",
+          "ora": "20:30",
+          "canali": [
+            {
+              "nome": "Sky Sport Basket",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T20:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] UEFA Europa League: Bayer Leverkusen-Besiktas",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Europa League",
+          "sport": "Calcio",
+          "competizione": "UEFA Europa League",
+          "evento": "Bayer Leverkusen-Besiktas",
+          "inizio": "2026-12-10T21:00:00+01:00",
+          "data": "10/12/2026",
           "ora": "21:00",
           "canali": [
             {
-              "nome": "Amazon Prime Video",
+              "nome": "TV8",
+              "numero": "8",
+              "tipo": "diretta",
+              "orario": "2026-12-10T21:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Sky",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-09T21:00",
+              "orario": "2026-12-10T21:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Sky Sport Calcio",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T21:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] UEFA Champions League: LASK-Fenerbahce",
+          "titolo": "[Calcio] UEFA Europa League: Benfica-OFI",
           "categoria": "Calcio",
-          "sottocartella": "UEFA Champions League",
+          "sottocartella": "UEFA Europa League",
           "sport": "Calcio",
-          "competizione": "UEFA Champions League",
-          "evento": "LASK-Fenerbahce",
-          "inizio": "2026-12-09T21:00:00+01:00",
-          "data": "09/12/2026",
+          "competizione": "UEFA Europa League",
+          "evento": "Benfica-OFI",
+          "inizio": "2026-12-10T21:00:00+01:00",
+          "data": "10/12/2026",
           "ora": "21:00",
           "canali": [
             {
               "nome": "Sky",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-09T21:00",
+              "orario": "2026-12-10T21:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] UEFA Champions League: Lens-Bodo Glimt",
+          "titolo": "[Calcio] UEFA Europa League: Bournemouth-Viktoria Plzen",
           "categoria": "Calcio",
-          "sottocartella": "UEFA Champions League",
+          "sottocartella": "UEFA Europa League",
           "sport": "Calcio",
-          "competizione": "UEFA Champions League",
-          "evento": "Lens-Bodo Glimt",
-          "inizio": "2026-12-09T21:00:00+01:00",
-          "data": "09/12/2026",
+          "competizione": "UEFA Europa League",
+          "evento": "Bournemouth-Viktoria Plzen",
+          "inizio": "2026-12-10T21:00:00+01:00",
+          "data": "10/12/2026",
+          "ora": "21:00",
+          "canali": [
+            {
+              "nome": "Sky Sport Mix",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T21:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Sky",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T21:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] UEFA Europa League: Celje-Olympiacos",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Europa League",
+          "sport": "Calcio",
+          "competizione": "UEFA Europa League",
+          "evento": "Celje-Olympiacos",
+          "inizio": "2026-12-10T21:00:00+01:00",
+          "data": "10/12/2026",
           "ora": "21:00",
           "canali": [
             {
               "nome": "Sky",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-09T21:00",
+              "orario": "2026-12-10T21:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] UEFA Champions League: Liverpool-Porto",
+          "titolo": "[Calcio] UEFA Europa League: Lech Poznan-Ferencvaros",
           "categoria": "Calcio",
-          "sottocartella": "UEFA Champions League",
+          "sottocartella": "UEFA Europa League",
           "sport": "Calcio",
-          "competizione": "UEFA Champions League",
-          "evento": "Liverpool-Porto",
-          "inizio": "2026-12-09T21:00:00+01:00",
-          "data": "09/12/2026",
+          "competizione": "UEFA Europa League",
+          "evento": "Lech Poznan-Ferencvaros",
+          "inizio": "2026-12-10T21:00:00+01:00",
+          "data": "10/12/2026",
           "ora": "21:00",
           "canali": [
             {
               "nome": "Sky",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-09T21:00",
+              "orario": "2026-12-10T21:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] UEFA Champions League: Psv-Atletico Madrid",
+          "titolo": "[Calcio] UEFA Europa League: Levski Sofia-Lillestrom",
           "categoria": "Calcio",
-          "sottocartella": "UEFA Champions League",
+          "sottocartella": "UEFA Europa League",
           "sport": "Calcio",
-          "competizione": "UEFA Champions League",
-          "evento": "Psv-Atletico Madrid",
-          "inizio": "2026-12-09T21:00:00+01:00",
-          "data": "09/12/2026",
+          "competizione": "UEFA Europa League",
+          "evento": "Levski Sofia-Lillestrom",
+          "inizio": "2026-12-10T21:00:00+01:00",
+          "data": "10/12/2026",
           "ora": "21:00",
           "canali": [
             {
               "nome": "Sky",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-09T21:00",
+              "orario": "2026-12-10T21:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] UEFA Champions League: Stoccarda-Lille",
+          "titolo": "[Calcio] UEFA Europa League: Lione-Union Saint Gilloise",
           "categoria": "Calcio",
-          "sottocartella": "UEFA Champions League",
+          "sottocartella": "UEFA Europa League",
           "sport": "Calcio",
-          "competizione": "UEFA Champions League",
-          "evento": "Stoccarda-Lille",
-          "inizio": "2026-12-09T21:00:00+01:00",
-          "data": "09/12/2026",
+          "competizione": "UEFA Europa League",
+          "evento": "Lione-Union Saint Gilloise",
+          "inizio": "2026-12-10T21:00:00+01:00",
+          "data": "10/12/2026",
           "ora": "21:00",
           "canali": [
             {
               "nome": "Sky",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-09T21:00",
+              "orario": "2026-12-10T21:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] Serie B: Benevento vs Calcio Padova",
+          "titolo": "[Calcio] UEFA Europa League: Milan-Sunderland",
           "categoria": "Calcio",
-          "sottocartella": "Serie B",
+          "sottocartella": "UEFA Europa League",
           "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Benevento vs Calcio Padova",
-          "inizio": "2026-12-09T23:00:00+01:00",
-          "data": "09/12/2026",
-          "ora": "23:00",
+          "competizione": "UEFA Europa League",
+          "evento": "Milan-Sunderland",
+          "inizio": "2026-12-10T21:00:00+01:00",
+          "data": "10/12/2026",
+          "ora": "21:00",
           "canali": [
             {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-09T23:00",
-              "fonte": "livesoccer"
+              "nome": "Sky Sport 1",
+              "numero": "201",
+              "tipo": "diretta",
+              "orario": "2026-12-10T21:00",
+              "fonte": "virgilio"
             },
             {
-              "nome": "LAB Channel",
+              "nome": "Sky",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-09T23:00",
-              "fonte": "livesoccer"
+              "orario": "2026-12-10T21:00",
+              "fonte": "virgilio"
             }
           ],
-          "canali_mondo": [
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] UEFA Europa League: Real Sociedad-Torreense",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Europa League",
+          "sport": "Calcio",
+          "competizione": "UEFA Europa League",
+          "evento": "Real Sociedad-Torreense",
+          "inizio": "2026-12-10T21:00:00+01:00",
+          "data": "10/12/2026",
+          "ora": "21:00",
+          "canali": [
             {
-              "paese": "Bosnia ed Erzegovina",
-              "canali": [
-                "Arena Sport 1",
-                "Moja TV",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Gran Bretagna",
-              "canali": [
-                "DCTV"
-              ]
-            },
-            {
-              "paese": "Irlanda",
-              "canali": [
-                "DCTV"
-              ]
-            },
-            {
-              "paese": "Israele",
-              "canali": [
-                "5 Live"
-              ]
-            },
-            {
-              "paese": "Italia",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "Kosovo",
-              "canali": [
-                "Arena 3 Premium"
-              ]
-            },
-            {
-              "paese": "Liechtenstein",
-              "canali": [
-                "Blue Sport",
-                "Blue Sport 1 Live"
-              ]
-            },
-            {
-              "paese": "Macedonia",
-              "canali": [
-                "Arena 3 Premium",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Montenegro",
-              "canali": [
-                "Arena 3 Premium",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "San Marino",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "Serbia",
-              "canali": [
-                "Arena 3 Premium",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Svizzera",
-              "canali": [
-                "Blue Sport",
-                "Blue Sport 1 Live"
-              ]
-            },
-            {
-              "paese": "USA",
-              "canali": [
-                "Fox Soccer Plus",
-                "fuboTV",
-                "DCTV",
-                "FOX One"
-              ]
+              "nome": "Sky",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T21:00",
+              "fonte": "virgilio"
             }
           ],
-          "fonte": "LiveSoccerTV"
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] UEFA Europa League: Salisburgo-Sparta Praga",
+          "categoria": "Calcio",
+          "sottocartella": "UEFA Europa League",
+          "sport": "Calcio",
+          "competizione": "UEFA Europa League",
+          "evento": "Salisburgo-Sparta Praga",
+          "inizio": "2026-12-10T21:00:00+01:00",
+          "data": "10/12/2026",
+          "ora": "21:00",
+          "canali": [
+            {
+              "nome": "Sky",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-10T21:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
         }
       ]
     },
     {
       "nome": "Calcio",
-      "totale": 92,
+      "totale": 91,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -926,6 +859,13 @@
                   "paese": "Cuba",
                   "canali": [
                     "Disney+ Premium Caribbean"
+                  ]
+                },
+                {
+                  "paese": "Cipro",
+                  "canali": [
+                    "Cytavision on the Go",
+                    "Cytavision Sports 4"
                   ]
                 },
                 {
@@ -1712,995 +1652,7 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Afghanistan",
-                  "canali": [
-                    "ZEE5",
-                    "Unite8 Sports 1",
-                    "Unite8 Sports 1 HD"
-                  ]
-                },
-                {
-                  "paese": "Albania",
-                  "canali": [
-                    "Tring Sport 1",
-                    "Tring"
-                  ]
-                },
-                {
-                  "paese": "Algeria",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Andorra",
-                  "canali": [
-                    "DAZN Spain",
-                    "DAZN France"
-                  ]
-                },
-                {
-                  "paese": "Anguilla",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Antigua e Barbuda",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Argentina",
-                  "canali": [
-                    "Disney+ Premium Argentina"
-                  ]
-                },
-                {
-                  "paese": "Armenia",
-                  "canali": [
-                    "Q Sport 1 League"
-                  ]
-                },
-                {
-                  "paese": "Aruba",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Australia",
-                  "canali": [
-                    "beIN SPORTS 3",
-                    "beIN Sports Connect"
-                  ]
-                },
-                {
-                  "paese": "Austria",
-                  "canali": [
-                    "DAZN Austria",
-                    "DAZN2 Germany"
-                  ]
-                },
-                {
-                  "paese": "Azerbaigian",
-                  "canali": [
-                    "Q Sport 1 League"
-                  ]
-                },
-                {
-                  "paese": "Bahrain",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Bangladesh",
-                  "canali": [
-                    "ZEE5",
-                    "Begin",
-                    "Unite8 Sports 1",
-                    "Unite8 Sports 1 HD"
-                  ]
-                },
-                {
-                  "paese": "Barbados",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Bielorussia",
-                  "canali": [
-                    "Q Sport 1 League"
-                  ]
-                },
-                {
-                  "paese": "Belgio",
-                  "canali": [
-                    "DAZN Belgium"
-                  ]
-                },
-                {
-                  "paese": "Belize",
-                  "canali": [
-                    "Nexgen"
-                  ]
-                },
-                {
-                  "paese": "Bhutan",
-                  "canali": [
-                    "ZEE5",
-                    "Unite8 Sports 1",
-                    "Unite8 Sports 1 HD"
-                  ]
-                },
-                {
-                  "paese": "Bolivia",
-                  "canali": [
-                    "Disney+ Premium Chile"
-                  ]
-                },
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 2P",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Brasile",
-                  "canali": [
-                    "ESPN4 Brazil",
-                    "Disney+ Premium Brazil"
-                  ]
-                },
-                {
-                  "paese": "Isole Vergini britanniche",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Brunei",
-                  "canali": [
-                    "Astro Go"
-                  ]
-                },
-                {
-                  "paese": "Bulgaria",
-                  "canali": [
-                    "MAX Sport 3"
-                  ]
-                },
-                {
-                  "paese": "Canada",
-                  "canali": [
-                    "DAZN Canada",
-                    "fuboTV Canada"
-                  ]
-                },
-                {
-                  "paese": "Isole Cayman",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Ciad",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Cile",
-                  "canali": [
-                    "Disney+ Premium Chile"
-                  ]
-                },
-                {
-                  "paese": "Cina",
-                  "canali": [
-                    "Migu"
-                  ]
-                },
-                {
-                  "paese": "Taipei cinese",
-                  "canali": [
-                    "eltaott.tv"
-                  ]
-                },
-                {
-                  "paese": "Colombia",
-                  "canali": [
-                    "Disney+ Premium Sur"
-                  ]
-                },
-                {
-                  "paese": "Costa Rica",
-                  "canali": [
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Croazia",
-                  "canali": [
-                    "Arena Sport 1 Croatia",
-                    "MAXtv To Go"
-                  ]
-                },
-                {
-                  "paese": "Cuba",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Repubblica Ceca",
-                  "canali": [
-                    "Sport 1 CZ",
-                    "OnePlay"
-                  ]
-                },
-                {
-                  "paese": "Danimarca",
-                  "canali": [
-                    "TV2 Play Denmark"
-                  ]
-                },
-                {
-                  "paese": "Gibuti",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Dominica",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Repubblica Dominicana",
-                  "canali": [
-                    "Disney+ Premium Caribbean",
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Ecuador",
-                  "canali": [
-                    "Disney+ Premium Sur"
-                  ]
-                },
-                {
-                  "paese": "Egitto",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "El Salvador",
-                  "canali": [
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Isole Faroe",
-                  "canali": [
-                    "TV2 Play Denmark"
-                  ]
-                },
-                {
-                  "paese": "Finlandia",
-                  "canali": [
-                    "MTV Katsomo"
-                  ]
-                },
-                {
-                  "paese": "Francia",
-                  "canali": [
-                    "DAZN France"
-                  ]
-                },
-                {
-                  "paese": "Georgia",
-                  "canali": [
-                    "Q Sport 1 League"
-                  ]
-                },
-                {
-                  "paese": "Germania",
-                  "canali": [
-                    "DAZN Deutschland",
-                    "DAZN2 Germany"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DAZN UK"
-                  ]
-                },
-                {
-                  "paese": "Grecia",
-                  "canali": [
-                    "MagentaSport 2"
-                  ]
-                },
-                {
-                  "paese": "Grenada",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Guadalupa",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Guatemala",
-                  "canali": [
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Haiti",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Honduras",
-                  "canali": [
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Hong Kong",
-                  "canali": [
-                    "Now Player",
-                    "beIN Sports 1 Hong Kong",
-                    "beIN Sports Connect Hong Kong",
-                    "M Plus Live"
-                  ]
-                },
-                {
-                  "paese": "Ungheria",
-                  "canali": [
-                    "Match4"
-                  ]
-                },
-                {
-                  "paese": "Islanda",
-                  "canali": [
-                    "Livey"
-                  ]
-                },
-                {
-                  "paese": "India",
-                  "canali": [
-                    "ZEE5",
-                    "Unite8 Sports 1",
-                    "Unite8 Sports 1 HD"
-                  ]
-                },
-                {
-                  "paese": "Indonesia",
-                  "canali": [
-                    "Vidio"
-                  ]
-                },
-                {
-                  "paese": "Iran",
-                  "canali": [
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Iraq",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Almanasa",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DAZN UK"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "DAZN1"
-                  ]
-                },
-                {
-                  "paese": "Giamaica",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Giappone",
-                  "canali": [
-                    "DAZN Japan"
-                  ]
-                },
-                {
-                  "paese": "Giordania",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Kazakistan",
-                  "canali": [
-                    "Q Sport 1 League"
-                  ]
-                },
-                {
-                  "paese": "Kenya",
-                  "canali": [
-                    "Azam Sports 3 HD"
-                  ]
-                },
-                {
-                  "paese": "Corea del Sud",
-                  "canali": [
-                    "SPOTV NOW",
-                    "SPOTV Prime"
-                  ]
-                },
-                {
-                  "paese": "Kosovo",
-                  "canali": [
-                    "Tring Sport 1",
-                    "Arena 5 Premium",
-                    "TV Vala Kosovo Telecom"
-                  ]
-                },
-                {
-                  "paese": "Kuwait",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Kirghizistan",
-                  "canali": [
-                    "Q Sport 1 League"
-                  ]
-                },
-                {
-                  "paese": "Libano",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha"
-                  ]
-                },
-                {
-                  "paese": "Libia",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "DAZN Deutschland"
-                  ]
-                },
-                {
-                  "paese": "Macao",
-                  "canali": [
-                    "M Plus Live"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena 5 Premium",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Malawi",
-                  "canali": [
-                    "Azam Sports 3 HD"
-                  ]
-                },
-                {
-                  "paese": "Malesia",
-                  "canali": [
-                    "Astro Go",
-                    "Astro Football",
-                    "sooka"
-                  ]
-                },
-                {
-                  "paese": "Maldive",
-                  "canali": [
-                    "Ice Sports",
-                    "ZEE5",
-                    "Medianet",
-                    "Unite8 Sports 1",
-                    "Unite8 Sports 1 HD"
-                  ]
-                },
-                {
-                  "paese": "Malta",
-                  "canali": [
-                    "GO TV Anywhere",
-                    "TSN3 Malta"
-                  ]
-                },
-                {
-                  "paese": "Martinica",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Mauritania",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha"
-                  ]
-                },
-                {
-                  "paese": "Mauritius",
-                  "canali": [
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Messico",
-                  "canali": [
-                    "Disney+ Premium Mexico"
-                  ]
-                },
-                {
-                  "paese": "Moldavia",
-                  "canali": [
-                    "Q Sport 1 League"
-                  ]
-                },
-                {
-                  "paese": "Monaco",
-                  "canali": [
-                    "DAZN France"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena 5 Premium",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montserrat",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Marocco",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Nepal",
-                  "canali": [
-                    "ZEE5",
-                    "Unite8 Sports 1",
-                    "Unite8 Sports 1 HD"
-                  ]
-                },
-                {
-                  "paese": "Nuova Zelanda",
-                  "canali": [
-                    "beIN Sports Connect New Zealand"
-                  ]
-                },
-                {
-                  "paese": "Nicaragua",
-                  "canali": [
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Norvegia",
-                  "canali": [
-                    "VG+"
-                  ]
-                },
-                {
-                  "paese": "Oman",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Pakistan",
-                  "canali": [
-                    "Begin"
-                  ]
-                },
-                {
-                  "paese": "Palestina",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Panama",
-                  "canali": [
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Paraguay",
-                  "canali": [
-                    "Disney+ Premium Argentina"
-                  ]
-                },
-                {
-                  "paese": "Perù",
-                  "canali": [
-                    "Disney+ Premium Chile"
-                  ]
-                },
-                {
-                  "paese": "Polonia",
-                  "canali": [
-                    "Eleven Sports 1 Poland",
-                    "Canal+"
-                  ]
-                },
-                {
-                  "paese": "Portogallo",
-                  "canali": [
-                    "Sport TV2",
-                    "Sport TV Multiscreen"
-                  ]
-                },
-                {
-                  "paese": "Porto Rico",
-                  "canali": [
-                    "Peacock",
-                    "UNIVERSO",
-                    "Disney+ Premium Caribbean",
-                    "NAICOM"
-                  ]
-                },
-                {
-                  "paese": "Qatar",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Romania",
-                  "canali": [
-                    "Digi Online",
-                    "Prima Sport 2",
-                    "Digi Sport 4 Romania",
-                    "Orange TV Go",
-                    "Prima Play"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Sportbox.ru",
-                    "Матч!",
-                    "Матч! Футбол 1",
-                    "matchtv.ru"
-                  ]
-                },
-                {
-                  "paese": "Ruanda",
-                  "canali": [
-                    "Azam Sports 3 HD"
-                  ]
-                },
-                {
-                  "paese": "Saint Barthelemy",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Saint Kitts e Nevis",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Santa Lucia",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Saint Martin",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "DAZN1"
-                  ]
-                },
-                {
-                  "paese": "Arabia Saudita",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "STC TV",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena 5 Premium",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Slovenia",
-                  "canali": [
-                    "Arena Sport 1 Premium"
-                  ]
-                },
-                {
-                  "paese": "Somalia",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha"
-                  ]
-                },
-                {
-                  "paese": "Sudafrica",
-                  "canali": [
-                    "DStv App",
-                    "SuperSport Football"
-                  ]
-                },
-                {
-                  "paese": "Sud Sudan",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha"
-                  ]
-                },
-                {
-                  "paese": "Spagna",
-                  "canali": [
-                    "DAZN Spain"
-                  ]
-                },
-                {
-                  "paese": "Sri Lanka",
-                  "canali": [
-                    "ZEE5",
-                    "Begin",
-                    "Unite8 Sports 1",
-                    "Unite8 Sports 1 HD"
-                  ]
-                },
-                {
-                  "paese": "St. Vincent / Grenadines",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Sudan",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Suriname",
-                  "canali": [
-                    "SCCN"
-                  ]
-                },
-                {
-                  "paese": "Svezia",
-                  "canali": [
-                    "TV4 Play",
-                    "TV4 Fotball"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "DAZN Switzerland"
-                  ]
-                },
-                {
-                  "paese": "Siria",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Tajikistan",
-                  "canali": [
-                    "Q Sport 1 League"
-                  ]
-                },
-                {
-                  "paese": "Tanzania",
-                  "canali": [
-                    "Azam Sports 3 HD"
-                  ]
-                },
-                {
-                  "paese": "Thailandia",
-                  "canali": [
-                    "True ID",
-                    "True Premier Football HD 3"
-                  ]
-                },
-                {
-                  "paese": "Trinidad e Tobago",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Tunisia",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Diwan Sport",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Turchia",
-                  "canali": [
-                    "S Sport+",
-                    "S Sport 2",
-                    "Disney+ Premium Turkey"
-                  ]
-                },
-                {
-                  "paese": "Turkmenistan",
-                  "canali": [
-                    "Q Sport 1 League"
-                  ]
-                },
-                {
-                  "paese": "U.S. Virgin Islands",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Uganda",
-                  "canali": [
-                    "Azam Sports 3 HD"
-                  ]
-                },
-                {
-                  "paese": "Ucraina",
-                  "canali": [
-                    "Megogo",
-                    "MEGOGO Football 2"
-                  ]
-                },
-                {
-                  "paese": "Emirati Arabi Uniti",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Uruguay",
-                  "canali": [
-                    "Disney+ Premium Argentina"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Paramount+",
-                    "fuboTV",
-                    "Peacock",
-                    "UNIVERSO",
-                    "TeleXitos"
-                  ]
-                },
-                {
-                  "paese": "Uzbekistan",
-                  "canali": [
-                    "Q Sport 1 League"
-                  ]
-                },
-                {
-                  "paese": "Venezuela",
-                  "canali": [
-                    "Disney+ Premium Sur"
-                  ]
-                },
-                {
-                  "paese": "Vietnam",
-                  "canali": [
-                    "MyTV Vietnam"
-                  ]
-                },
-                {
-                  "paese": "Yemen",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Zambia",
-                  "canali": [
-                    "Azam Sports 3 HD"
-                  ]
-                },
-                {
-                  "paese": "Zimbabwe",
-                  "canali": [
-                    "Azam Sports 3 HD"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -2942,9 +1894,17 @@
                   ]
                 },
                 {
+                  "paese": "Cipro",
+                  "canali": [
+                    "Cytavision on the Go",
+                    "Cytavision Sports 4"
+                  ]
+                },
+                {
                   "paese": "Repubblica Ceca",
                   "canali": [
-                    "Sport 1 CZ"
+                    "Sport 1 CZ",
+                    "OnePlay"
                   ]
                 },
                 {
@@ -3198,7 +2158,8 @@
                 {
                   "paese": "Macedonia",
                   "canali": [
-                    "Arena 4 Premium"
+                    "Arena 4 Premium",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -3219,7 +2180,8 @@
                   "paese": "Maldive",
                   "canali": [
                     "Ice Sports",
-                    "ZEE5"
+                    "ZEE5",
+                    "Medianet"
                   ]
                 },
                 {
@@ -3263,7 +2225,8 @@
                 {
                   "paese": "Montenegro",
                   "canali": [
-                    "Arena 4 Premium"
+                    "Arena 4 Premium",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -3438,7 +2401,8 @@
                 {
                   "paese": "Serbia",
                   "canali": [
-                    "Arena 4 Premium"
+                    "Arena 4 Premium",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -3885,9 +2849,17 @@
                   ]
                 },
                 {
+                  "paese": "Cipro",
+                  "canali": [
+                    "Cytavision on the Go",
+                    "Cytavision Sports 4"
+                  ]
+                },
+                {
                   "paese": "Repubblica Ceca",
                   "canali": [
-                    "Sport 1 CZ"
+                    "Sport 1 CZ",
+                    "OnePlay"
                   ]
                 },
                 {
@@ -4153,7 +3125,8 @@
                 {
                   "paese": "Macedonia",
                   "canali": [
-                    "Arena 3 Premium"
+                    "Arena 3 Premium",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -4166,7 +3139,8 @@
                   "paese": "Maldive",
                   "canali": [
                     "Ice Sports",
-                    "ZEE5"
+                    "ZEE5",
+                    "Medianet"
                   ]
                 },
                 {
@@ -4216,7 +3190,8 @@
                 {
                   "paese": "Montenegro",
                   "canali": [
-                    "Arena 3 Premium"
+                    "Arena 3 Premium",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -4380,7 +3355,8 @@
                 {
                   "paese": "Serbia",
                   "canali": [
-                    "Arena 3 Premium"
+                    "Arena 3 Premium",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -4881,9 +3857,17 @@
                   ]
                 },
                 {
+                  "paese": "Cipro",
+                  "canali": [
+                    "Cytavision on the Go",
+                    "Cytavision Sports 4"
+                  ]
+                },
+                {
                   "paese": "Repubblica Ceca",
                   "canali": [
-                    "Sport 1 CZ"
+                    "Sport 1 CZ",
+                    "OnePlay"
                   ]
                 },
                 {
@@ -5165,7 +4149,8 @@
                 {
                   "paese": "Macedonia",
                   "canali": [
-                    "Arena 1 Premium"
+                    "Arena 1 Premium",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -5186,7 +4171,8 @@
                   "paese": "Maldive",
                   "canali": [
                     "Ice Sports",
-                    "ZEE5"
+                    "ZEE5",
+                    "Medianet"
                   ]
                 },
                 {
@@ -5236,7 +4222,8 @@
                 {
                   "paese": "Montenegro",
                   "canali": [
-                    "Arena 1 Premium"
+                    "Arena 1 Premium",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -5368,6 +4355,7 @@
                   "paese": "Russia",
                   "canali": [
                     "Sportbox.ru",
+                    "Матч!",
                     "Матч! Футбол 1",
                     "matchtv.ru"
                   ]
@@ -5423,7 +4411,8 @@
                 {
                   "paese": "Serbia",
                   "canali": [
-                    "Arena 1 Premium"
+                    "Arena 1 Premium",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -5784,7 +4773,8 @@
                   "paese": "Belgio",
                   "canali": [
                     "DAZN1 Belgium",
-                    "DAZN Belgium"
+                    "DAZN Belgium",
+                    "Proximus Pickx"
                   ]
                 },
                 {
@@ -5893,7 +4883,8 @@
                 {
                   "paese": "Croazia",
                   "canali": [
-                    "Arena Sport 1 Croatia"
+                    "Arena Sport 1 Croatia",
+                    "MAXtv To Go"
                   ]
                 },
                 {
@@ -5903,9 +4894,17 @@
                   ]
                 },
                 {
+                  "paese": "Cipro",
+                  "canali": [
+                    "Cytavision on the Go",
+                    "Cytavision Sports 4"
+                  ]
+                },
+                {
                   "paese": "Repubblica Ceca",
                   "canali": [
-                    "Sport 1 CZ"
+                    "Sport 1 CZ",
+                    "OnePlay"
                   ]
                 },
                 {
@@ -5994,6 +4993,12 @@
                     "DAZN UK",
                     "TNT Sports 3",
                     "HBO Max"
+                  ]
+                },
+                {
+                  "paese": "Grecia",
+                  "canali": [
+                    "MagentaSport 1"
                   ]
                 },
                 {
@@ -6190,7 +5195,8 @@
                 {
                   "paese": "Macedonia",
                   "canali": [
-                    "Arena 1 Premium"
+                    "Arena 1 Premium",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -6211,7 +5217,8 @@
                   "paese": "Maldive",
                   "canali": [
                     "Ice Sports",
-                    "ZEE5"
+                    "ZEE5",
+                    "Medianet"
                   ]
                 },
                 {
@@ -6261,7 +5268,8 @@
                 {
                   "paese": "Montenegro",
                   "canali": [
-                    "Arena 1 Premium"
+                    "Arena 1 Premium",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -6431,13 +5439,20 @@
                 {
                   "paese": "Serbia",
                   "canali": [
-                    "Arena 1 Premium"
+                    "Arena 1 Premium",
+                    "Arena Cloud"
                   ]
                 },
                 {
                   "paese": "Slovacchia",
                   "canali": [
                     "Sport 1 SK"
+                  ]
+                },
+                {
+                  "paese": "Slovenia",
+                  "canali": [
+                    "Arena Sport 1 Slovenia"
                   ]
                 },
                 {
@@ -6728,6 +5743,13 @@
                   "fonte": "virgilio"
                 },
                 {
+                  "nome": "Sky Sport Calcio",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-14T20:45",
+                  "fonte": "virgilio"
+                },
+                {
                   "nome": "DAZN",
                   "numero": "",
                   "tipo": "diretta",
@@ -6777,1245 +5799,40 @@
                   "fonte": "virgilio"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Afghanistan",
-                  "canali": [
-                    "ZEE5"
-                  ]
-                },
-                {
-                  "paese": "Albania",
-                  "canali": [
-                    "Tring"
-                  ]
-                },
-                {
-                  "paese": "Algeria",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Andorra",
-                  "canali": [
-                    "DAZN Spain",
-                    "DAZN France"
-                  ]
-                },
-                {
-                  "paese": "Anguilla",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Antigua e Barbuda",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Argentina",
-                  "canali": [
-                    "Disney+ Premium Argentina"
-                  ]
-                },
-                {
-                  "paese": "Aruba",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Australia",
-                  "canali": [
-                    "beIN SPORTS 3",
-                    "beIN Sports Connect"
-                  ]
-                },
-                {
-                  "paese": "Austria",
-                  "canali": [
-                    "DAZN Austria",
-                    "DAZN1 Germany"
-                  ]
-                },
-                {
-                  "paese": "Bahrain",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Bangladesh",
-                  "canali": [
-                    "ZEE5",
-                    "Begin"
-                  ]
-                },
-                {
-                  "paese": "Barbados",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Bielorussia",
-                  "canali": [
-                    "Sport TV Belarus"
-                  ]
-                },
-                {
-                  "paese": "Belgio",
-                  "canali": [
-                    "DAZN Belgium"
-                  ]
-                },
-                {
-                  "paese": "Belize",
-                  "canali": [
-                    "Nexgen"
-                  ]
-                },
-                {
-                  "paese": "Bhutan",
-                  "canali": [
-                    "ZEE5"
-                  ]
-                },
-                {
-                  "paese": "Bolivia",
-                  "canali": [
-                    "Disney+ Premium Chile"
-                  ]
-                },
-                {
-                  "paese": "Brasile",
-                  "canali": [
-                    "Disney+ Premium Brazil"
-                  ]
-                },
-                {
-                  "paese": "Isole Vergini britanniche",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Bulgaria",
-                  "canali": [
-                    "MAX Sport 3"
-                  ]
-                },
-                {
-                  "paese": "Canada",
-                  "canali": [
-                    "DAZN Canada",
-                    "fuboTV Canada"
-                  ]
-                },
-                {
-                  "paese": "Isole Cayman",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Ciad",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Cile",
-                  "canali": [
-                    "Disney+ Premium Chile"
-                  ]
-                },
-                {
-                  "paese": "Cina",
-                  "canali": [
-                    "Migu"
-                  ]
-                },
-                {
-                  "paese": "Taipei cinese",
-                  "canali": [
-                    "eltaott.tv"
-                  ]
-                },
-                {
-                  "paese": "Colombia",
-                  "canali": [
-                    "Disney+ Premium Sur"
-                  ]
-                },
-                {
-                  "paese": "Costa Rica",
-                  "canali": [
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Croazia",
-                  "canali": [
-                    "Arena Sport 1 Croatia"
-                  ]
-                },
-                {
-                  "paese": "Cuba",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Repubblica Ceca",
-                  "canali": [
-                    "Sport 1 CZ"
-                  ]
-                },
-                {
-                  "paese": "Danimarca",
-                  "canali": [
-                    "TV2 Play Denmark"
-                  ]
-                },
-                {
-                  "paese": "Gibuti",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Dominica",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Repubblica Dominicana",
-                  "canali": [
-                    "Disney+ Premium Caribbean",
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Ecuador",
-                  "canali": [
-                    "Disney+ Premium Sur"
-                  ]
-                },
-                {
-                  "paese": "Egitto",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "El Salvador",
-                  "canali": [
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Isole Faroe",
-                  "canali": [
-                    "TV2 Play Denmark"
-                  ]
-                },
-                {
-                  "paese": "Finlandia",
-                  "canali": [
-                    "MTV Katsomo"
-                  ]
-                },
-                {
-                  "paese": "Francia",
-                  "canali": [
-                    "DAZN France"
-                  ]
-                },
-                {
-                  "paese": "Germania",
-                  "canali": [
-                    "DAZN Deutschland",
-                    "DAZN1 Germany"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DAZN UK"
-                  ]
-                },
-                {
-                  "paese": "Grenada",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Guadalupa",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Guatemala",
-                  "canali": [
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Haiti",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Honduras",
-                  "canali": [
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Hong Kong",
-                  "canali": [
-                    "Now Player",
-                    "beIN Sports 1 Hong Kong",
-                    "beIN Sports Connect Hong Kong",
-                    "M Plus Live"
-                  ]
-                },
-                {
-                  "paese": "Islanda",
-                  "canali": [
-                    "Livey"
-                  ]
-                },
-                {
-                  "paese": "India",
-                  "canali": [
-                    "ZEE5"
-                  ]
-                },
-                {
-                  "paese": "Indonesia",
-                  "canali": [
-                    "Vidio"
-                  ]
-                },
-                {
-                  "paese": "Iran",
-                  "canali": [
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Iraq",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Almanasa",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DAZN UK"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "Sport 3"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "DAZN1"
-                  ]
-                },
-                {
-                  "paese": "Giamaica",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Giappone",
-                  "canali": [
-                    "DAZN Japan"
-                  ]
-                },
-                {
-                  "paese": "Giordania",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Kenya",
-                  "canali": [
-                    "Azam Sports 3 HD"
-                  ]
-                },
-                {
-                  "paese": "Corea del Sud",
-                  "canali": [
-                    "SPOTV NOW",
-                    "SPOTV Prime"
-                  ]
-                },
-                {
-                  "paese": "Kuwait",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Libano",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha"
-                  ]
-                },
-                {
-                  "paese": "Libia",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "DAZN Deutschland"
-                  ]
-                },
-                {
-                  "paese": "Macao",
-                  "canali": [
-                    "M Plus Live"
-                  ]
-                },
-                {
-                  "paese": "Malawi",
-                  "canali": [
-                    "Azam Sports 3 HD"
-                  ]
-                },
-                {
-                  "paese": "Maldive",
-                  "canali": [
-                    "Ice Sports",
-                    "ZEE5"
-                  ]
-                },
-                {
-                  "paese": "Malta",
-                  "canali": [
-                    "TSN6 Malta",
-                    "GO TV Anywhere"
-                  ]
-                },
-                {
-                  "paese": "Martinica",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Mauritania",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha"
-                  ]
-                },
-                {
-                  "paese": "Mauritius",
-                  "canali": [
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Messico",
-                  "canali": [
-                    "Disney+ Premium Mexico"
-                  ]
-                },
-                {
-                  "paese": "Monaco",
-                  "canali": [
-                    "DAZN France"
-                  ]
-                },
-                {
-                  "paese": "Montserrat",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Marocco",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Nepal",
-                  "canali": [
-                    "ZEE5"
-                  ]
-                },
-                {
-                  "paese": "Nuova Zelanda",
-                  "canali": [
-                    "beIN Sports Connect New Zealand"
-                  ]
-                },
-                {
-                  "paese": "Nicaragua",
-                  "canali": [
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Norvegia",
-                  "canali": [
-                    "VG+"
-                  ]
-                },
-                {
-                  "paese": "Oman",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Pakistan",
-                  "canali": [
-                    "Begin"
-                  ]
-                },
-                {
-                  "paese": "Palestina",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Panama",
-                  "canali": [
-                    "Disney+ Premium Norte"
-                  ]
-                },
-                {
-                  "paese": "Paraguay",
-                  "canali": [
-                    "Disney+ Premium Argentina"
-                  ]
-                },
-                {
-                  "paese": "Perù",
-                  "canali": [
-                    "Disney+ Premium Chile"
-                  ]
-                },
-                {
-                  "paese": "Portogallo",
-                  "canali": [
-                    "Sport TV2",
-                    "Sport TV Multiscreen"
-                  ]
-                },
-                {
-                  "paese": "Porto Rico",
-                  "canali": [
-                    "Peacock",
-                    "UNIVERSO",
-                    "Disney+ Premium Caribbean",
-                    "NAICOM"
-                  ]
-                },
-                {
-                  "paese": "Qatar",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Ruanda",
-                  "canali": [
-                    "Azam Sports 3 HD"
-                  ]
-                },
-                {
-                  "paese": "Saint Barthelemy",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Saint Kitts e Nevis",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Santa Lucia",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Saint Martin",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "DAZN1"
-                  ]
-                },
-                {
-                  "paese": "Arabia Saudita",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "STC TV",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Slovacchia",
-                  "canali": [
-                    "Sport 1 SK"
-                  ]
-                },
-                {
-                  "paese": "Somalia",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha"
-                  ]
-                },
-                {
-                  "paese": "Sud Sudan",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha"
-                  ]
-                },
-                {
-                  "paese": "Spagna",
-                  "canali": [
-                    "DAZN Spain"
-                  ]
-                },
-                {
-                  "paese": "Sri Lanka",
-                  "canali": [
-                    "ZEE5",
-                    "Begin"
-                  ]
-                },
-                {
-                  "paese": "St. Vincent / Grenadines",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Sudan",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Suriname",
-                  "canali": [
-                    "SCCN"
-                  ]
-                },
-                {
-                  "paese": "Svezia",
-                  "canali": [
-                    "TV4 Play",
-                    "TV4 Sportkanalen"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "DAZN Switzerland"
-                  ]
-                },
-                {
-                  "paese": "Siria",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Tanzania",
-                  "canali": [
-                    "Azam Sports 3 HD"
-                  ]
-                },
-                {
-                  "paese": "Trinidad e Tobago",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Tunisia",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Diwan Sport",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Turchia",
-                  "canali": [
-                    "S Sport+"
-                  ]
-                },
-                {
-                  "paese": "U.S. Virgin Islands",
-                  "canali": [
-                    "Disney+ Premium Caribbean"
-                  ]
-                },
-                {
-                  "paese": "Uganda",
-                  "canali": [
-                    "Azam Sports 3 HD"
-                  ]
-                },
-                {
-                  "paese": "Emirati Arabi Uniti",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Uruguay",
-                  "canali": [
-                    "Disney+ Premium Argentina"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Paramount+",
-                    "fuboTV",
-                    "Peacock",
-                    "UNIVERSO"
-                  ]
-                },
-                {
-                  "paese": "Venezuela",
-                  "canali": [
-                    "Disney+ Premium Sur"
-                  ]
-                },
-                {
-                  "paese": "Vietnam",
-                  "canali": [
-                    "MyTV Vietnam"
-                  ]
-                },
-                {
-                  "paese": "Yemen",
-                  "canali": [
-                    "STARZPLAY",
-                    "Shasha",
-                    "Thmanyah"
-                  ]
-                },
-                {
-                  "paese": "Zambia",
-                  "canali": [
-                    "Azam Sports 3 HD"
-                  ]
-                },
-                {
-                  "paese": "Zimbabwe",
-                  "canali": [
-                    "Azam Sports 3 HD"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             }
           ]
         },
         {
           "nome": "Serie B",
-          "totale": 21,
+          "totale": 18,
           "eventi": [
             {
-              "titolo": "Serie B: Arezzo vs Cesena",
+              "titolo": "Serie B: Juve Stabia vs Calcio Padova",
               "categoria": "Calcio",
               "sottocartella": "Serie B",
               "sport": "Calcio",
               "competizione": "Serie B",
-              "evento": "Arezzo vs Cesena",
-              "inizio": "2026-12-09T20:00:00+01:00",
-              "data": "09/12/2026",
-              "ora": "20:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-09T20:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T20:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "DAZN",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T20:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Catanzaro vs Virtus Entella",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Catanzaro vs Virtus Entella",
-              "inizio": "2026-12-09T20:00:00+01:00",
-              "data": "09/12/2026",
-              "ora": "20:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-09T20:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T20:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "DAZN",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T20:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Internazionale",
-                  "canali": [
-                    "Onefootball"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Empoli vs Südtirol",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Empoli vs Südtirol",
-              "inizio": "2026-12-09T20:00:00+01:00",
-              "data": "09/12/2026",
-              "ora": "20:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-09T20:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T20:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "DAZN",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T20:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Internazionale",
-                  "canali": [
-                    "Onefootball"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Palermo vs Cremonese",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Palermo vs Cremonese",
-              "inizio": "2026-12-09T20:00:00+01:00",
-              "data": "09/12/2026",
-              "ora": "20:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-09T20:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T20:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "DAZN",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T20:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Bielorussia",
-                  "canali": [
-                    "Sporttv"
-                  ]
-                },
-                {
-                  "paese": "Brasile",
-                  "canali": [
-                    "SportyNet"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5Gold"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Benevento vs Calcio Padova",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Benevento vs Calcio Padova",
-              "inizio": "2026-12-09T23:00:00+01:00",
-              "data": "09/12/2026",
-              "ora": "23:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-09T23:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T23:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Arena Sport 1",
-                    "Moja TV",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5 Live"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Kosovo",
-                  "canali": [
-                    "Arena 3 Premium"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 1 Live"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena 3 Premium",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena 3 Premium",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena 3 Premium",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 1 Live"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Palermo vs Cremonese",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Palermo vs Cremonese",
-              "inizio": "2026-12-10T01:00:00+01:00",
-              "data": "10/12/2026",
-              "ora": "01:00",
-              "canali": [
-                {
-                  "nome": "Fox Soccer Plus",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-10T01:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "fuboTV",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-10T01:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "FOX One",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-10T01:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Juve Stabia-Padova",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Juve Stabia-Padova",
+              "evento": "Juve Stabia vs Calcio Padova",
               "inizio": "2026-12-12T15:00:00+01:00",
               "data": "12/12/2026",
               "ora": "15:00",
               "canali": [
+                {
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-12T15:00",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-12T15:00",
+                  "fonte": "livesoccer"
+                },
                 {
                   "nome": "DAZN",
                   "numero": "",
@@ -8024,19 +5841,49 @@
                   "fonte": "virgilio"
                 }
               ],
-              "fonte": "Virgilio Sport"
+              "canali_mondo": [
+                {
+                  "paese": "Italia",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "San Marino",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                }
+              ],
+              "fonte": "LiveSoccerTV"
             },
             {
-              "titolo": "Serie B: Mantova-Benevento",
+              "titolo": "Serie B: Mantova vs Benevento",
               "categoria": "Calcio",
               "sottocartella": "Serie B",
               "sport": "Calcio",
               "competizione": "Serie B",
-              "evento": "Mantova-Benevento",
+              "evento": "Mantova vs Benevento",
               "inizio": "2026-12-12T15:00:00+01:00",
               "data": "12/12/2026",
               "ora": "15:00",
               "canali": [
+                {
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-12T15:00",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-12T15:00",
+                  "fonte": "livesoccer"
+                },
                 {
                   "nome": "DAZN",
                   "numero": "",
@@ -8045,28 +5892,23 @@
                   "fonte": "virgilio"
                 }
               ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Serie B: Sampdoria-Vicenza",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Sampdoria-Vicenza",
-              "inizio": "2026-12-12T19:30:00+01:00",
-              "data": "12/12/2026",
-              "ora": "19:30",
-              "canali": [
+              "canali_mondo": [
                 {
-                  "nome": "DAZN",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-12T19:30",
-                  "fonte": "virgilio"
+                  "paese": "Italia",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
+                },
+                {
+                  "paese": "San Marino",
+                  "canali": [
+                    "DAZN Italia",
+                    "LAB Channel"
+                  ]
                 }
               ],
-              "fonte": "Virgilio Sport"
+              "fonte": "LiveSoccerTV"
             },
             {
               "titolo": "Serie B: Pisa vs Ascoli",
@@ -8075,22 +5917,22 @@
               "sport": "Calcio",
               "competizione": "Serie B",
               "evento": "Pisa vs Ascoli",
-              "inizio": "2026-12-12T20:30:00+01:00",
+              "inizio": "2026-12-12T15:00:00+01:00",
               "data": "12/12/2026",
-              "ora": "20:30",
+              "ora": "15:00",
               "canali": [
                 {
                   "nome": "DAZN Italia",
                   "numero": "",
                   "tipo": "streaming",
-                  "orario": "2026-12-12T20:30",
+                  "orario": "2026-12-12T15:00",
                   "fonte": "livesoccer"
                 },
                 {
                   "nome": "LAB Channel",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-12T20:30",
+                  "orario": "2026-12-12T15:00",
                   "fonte": "livesoccer"
                 },
                 {
@@ -8135,6 +5977,12 @@
                   ]
                 },
                 {
+                  "paese": "Russia",
+                  "canali": [
+                    "Телеканал Футбол"
+                  ]
+                },
+                {
                   "paese": "San Marino",
                   "canali": [
                     "DAZN Italia",
@@ -8157,22 +6005,22 @@
               "sport": "Calcio",
               "competizione": "Serie B",
               "evento": "Cesena vs Palermo",
-              "inizio": "2026-12-12T22:30:00+01:00",
+              "inizio": "2026-12-12T17:15:00+01:00",
               "data": "12/12/2026",
-              "ora": "22:30",
+              "ora": "17:15",
               "canali": [
                 {
                   "nome": "DAZN Italia",
                   "numero": "",
                   "tipo": "streaming",
-                  "orario": "2026-12-12T22:30",
+                  "orario": "2026-12-12T17:15",
                   "fonte": "livesoccer"
                 },
                 {
                   "nome": "LAB Channel",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-12T22:30",
+                  "orario": "2026-12-12T17:15",
                   "fonte": "livesoccer"
                 },
                 {
@@ -8212,13 +6060,21 @@
                 {
                   "paese": "Macedonia",
                   "canali": [
-                    "Arena Sport 9 Serbia"
+                    "Arena Sport 9 Serbia",
+                    "Arena Cloud"
                   ]
                 },
                 {
                   "paese": "Montenegro",
                   "canali": [
-                    "Arena Sport 9 Serbia"
+                    "Arena Sport 9 Serbia",
+                    "Arena Cloud"
+                  ]
+                },
+                {
+                  "paese": "Russia",
+                  "canali": [
+                    "Телеканал Футбол"
                   ]
                 },
                 {
@@ -8231,7 +6087,8 @@
                 {
                   "paese": "Serbia",
                   "canali": [
-                    "Arena Sport 9 Serbia"
+                    "Arena Sport 9 Serbia",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -8241,6 +6098,100 @@
                   ]
                 }
               ],
+              "fonte": "LiveSoccerTV"
+            },
+            {
+              "titolo": "Serie B: Sampdoria vs Vicenza",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Sampdoria vs Vicenza",
+              "inizio": "2026-12-12T19:30:00+01:00",
+              "data": "12/12/2026",
+              "ora": "19:30",
+              "canali": [
+                {
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-12T19:30",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-12T19:30",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "DAZN",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-12T19:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "canali_mondo": [],
+              "fonte": "LiveSoccerTV"
+            },
+            {
+              "titolo": "Serie B: Pisa vs Ascoli",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Pisa vs Ascoli",
+              "inizio": "2026-12-12T20:30:00+01:00",
+              "data": "12/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-12T20:30",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-12T20:30",
+                  "fonte": "livesoccer"
+                }
+              ],
+              "canali_mondo": [],
+              "fonte": "LiveSoccerTV"
+            },
+            {
+              "titolo": "Serie B: Cesena vs Palermo",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Cesena vs Palermo",
+              "inizio": "2026-12-12T22:30:00+01:00",
+              "data": "12/12/2026",
+              "ora": "22:30",
+              "canali": [
+                {
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-12T22:30",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-12T22:30",
+                  "fonte": "livesoccer"
+                }
+              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -8269,53 +6220,7 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Arena Sport 7",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5Sport"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "DCTV"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -8325,6 +6230,27 @@
               "sport": "Calcio",
               "competizione": "Serie B",
               "evento": "Cremonese-Carrarese",
+              "inizio": "2026-12-13T15:00:00+01:00",
+              "data": "13/12/2026",
+              "ora": "15:00",
+              "canali": [
+                {
+                  "nome": "DAZN",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-13T15:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie B: Sudtirol-Hellas Verona",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Sudtirol-Hellas Verona",
               "inizio": "2026-12-13T15:00:00+01:00",
               "data": "13/12/2026",
               "ora": "15:00",
@@ -8382,81 +6308,6 @@
               "fonte": "Virgilio Sport"
             },
             {
-              "titolo": "Serie B: Pisa vs Ascoli",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Pisa vs Ascoli",
-              "inizio": "2026-12-13T19:00:00+01:00",
-              "data": "13/12/2026",
-              "ora": "19:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-13T19:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-13T19:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Arena Sport 7",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5Sport"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "DCTV"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
-            {
               "titolo": "Serie B: Modena-Catanzaro",
               "categoria": "Calcio",
               "sottocartella": "Serie B",
@@ -8484,164 +6335,6 @@
               "sport": "Calcio",
               "competizione": "Serie B",
               "evento": "Cesena vs Palermo",
-              "inizio": "2026-12-13T21:00:00+01:00",
-              "data": "13/12/2026",
-              "ora": "21:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-13T21:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-13T21:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5Stars"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 9 Serbia"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 9 Serbia"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 9 Serbia"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "DCTV"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Südtirol vs Verona",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Südtirol vs Verona",
-              "inizio": "2026-12-13T23:00:00+01:00",
-              "data": "13/12/2026",
-              "ora": "23:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-13T23:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-13T23:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "DAZN",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-13T15:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Cesena vs Palermo",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Cesena vs Palermo",
               "inizio": "2026-12-14T01:00:00+01:00",
               "data": "14/12/2026",
               "ora": "01:00",
@@ -8661,64 +6354,7 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5Stars"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 9 Serbia"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 9 Serbia"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 9 Serbia"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "DCTV"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -8747,50 +6383,101 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
+              "canali_mondo": [],
+              "fonte": "LiveSoccerTV"
+            },
+            {
+              "titolo": "Serie B: Pisa vs Ascoli",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Pisa vs Ascoli",
+              "inizio": "2026-12-15T18:00:00+01:00",
+              "data": "15/12/2026",
+              "ora": "18:00",
+              "canali": [
                 {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-15T18:00",
+                  "fonte": "livesoccer"
                 },
                 {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-15T18:00",
+                  "fonte": "livesoccer"
                 }
               ],
+              "canali_mondo": [],
+              "fonte": "LiveSoccerTV"
+            },
+            {
+              "titolo": "Serie B: Cesena vs Palermo",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Cesena vs Palermo",
+              "inizio": "2026-12-15T20:00:00+01:00",
+              "data": "15/12/2026",
+              "ora": "20:00",
+              "canali": [
+                {
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-15T20:00",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-15T20:00",
+                  "fonte": "livesoccer"
+                }
+              ],
+              "canali_mondo": [],
+              "fonte": "LiveSoccerTV"
+            },
+            {
+              "titolo": "Serie B: Südtirol vs Verona",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Südtirol vs Verona",
+              "inizio": "2026-12-15T22:00:00+01:00",
+              "data": "15/12/2026",
+              "ora": "22:00",
+              "canali": [
+                {
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-15T22:00",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-15T22:00",
+                  "fonte": "livesoccer"
+                }
+              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             }
           ]
         },
         {
           "nome": "Serie C",
-          "totale": 10,
+          "totale": 11,
           "eventi": [
             {
               "titolo": "Serie C: Crotone vs Scafatese",
@@ -8816,6 +6503,13 @@
                   "tipo": "streaming",
                   "orario": "2026-12-11T20:30",
                   "fonte": "livesoccer"
+                },
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-11T20:30",
+                  "fonte": "virgilio"
                 }
               ],
               "canali_mondo": [
@@ -8964,22 +6658,7 @@
                   "fonte": "virgilio"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "SKY Go Italia",
-                    "NOW TV"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "SKY Go Italia",
-                    "NOW TV"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -9130,169 +6809,57 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie C: Latina-Livorno",
+              "categoria": "Calcio",
+              "sottocartella": "Serie C",
+              "sport": "Calcio",
+              "competizione": "Serie C",
+              "evento": "Latina-Livorno",
+              "inizio": "2026-12-14T20:30:00+01:00",
+              "data": "14/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-14T20:30",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Rai Sport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-14T20:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         },
         {
-          "nome": "UEFA Champions League",
-          "totale": 7,
+          "nome": "Mondiali U17 Qatar",
+          "totale": 1,
           "eventi": [
             {
-              "titolo": "UEFA Champions League: Arsenal-Real Madrid",
+              "titolo": "Mondiali U17 Qatar: Francia-Italia",
               "categoria": "Calcio",
-              "sottocartella": "UEFA Champions League",
+              "sottocartella": "Mondiali U17 Qatar",
               "sport": "Calcio",
-              "competizione": "UEFA Champions League",
-              "evento": "Arsenal-Real Madrid",
-              "inizio": "2026-12-09T21:00:00+01:00",
-              "data": "09/12/2026",
-              "ora": "21:00",
+              "competizione": "Mondiali U17 Qatar 2026",
+              "evento": "Francia-Italia",
+              "inizio": "2026-12-10T16:00:00+01:00",
+              "data": "10/12/2026",
+              "ora": "16:00",
               "canali": [
                 {
-                  "nome": "TV8",
-                  "numero": "8",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T21:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky",
+                  "nome": "Rai 2",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-09T21:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport Calcio",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T21:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "UEFA Champions League: Borussia Dortmund-Inter",
-              "categoria": "Calcio",
-              "sottocartella": "UEFA Champions League",
-              "sport": "Calcio",
-              "competizione": "UEFA Champions League",
-              "evento": "Borussia Dortmund-Inter",
-              "inizio": "2026-12-09T21:00:00+01:00",
-              "data": "09/12/2026",
-              "ora": "21:00",
-              "canali": [
-                {
-                  "nome": "Amazon Prime Video",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T21:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "UEFA Champions League: LASK-Fenerbahce",
-              "categoria": "Calcio",
-              "sottocartella": "UEFA Champions League",
-              "sport": "Calcio",
-              "competizione": "UEFA Champions League",
-              "evento": "LASK-Fenerbahce",
-              "inizio": "2026-12-09T21:00:00+01:00",
-              "data": "09/12/2026",
-              "ora": "21:00",
-              "canali": [
-                {
-                  "nome": "Sky",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T21:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "UEFA Champions League: Lens-Bodo Glimt",
-              "categoria": "Calcio",
-              "sottocartella": "UEFA Champions League",
-              "sport": "Calcio",
-              "competizione": "UEFA Champions League",
-              "evento": "Lens-Bodo Glimt",
-              "inizio": "2026-12-09T21:00:00+01:00",
-              "data": "09/12/2026",
-              "ora": "21:00",
-              "canali": [
-                {
-                  "nome": "Sky",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T21:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "UEFA Champions League: Liverpool-Porto",
-              "categoria": "Calcio",
-              "sottocartella": "UEFA Champions League",
-              "sport": "Calcio",
-              "competizione": "UEFA Champions League",
-              "evento": "Liverpool-Porto",
-              "inizio": "2026-12-09T21:00:00+01:00",
-              "data": "09/12/2026",
-              "ora": "21:00",
-              "canali": [
-                {
-                  "nome": "Sky",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T21:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "UEFA Champions League: Psv-Atletico Madrid",
-              "categoria": "Calcio",
-              "sottocartella": "UEFA Champions League",
-              "sport": "Calcio",
-              "competizione": "UEFA Champions League",
-              "evento": "Psv-Atletico Madrid",
-              "inizio": "2026-12-09T21:00:00+01:00",
-              "data": "09/12/2026",
-              "ora": "21:00",
-              "canali": [
-                {
-                  "nome": "Sky",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T21:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "UEFA Champions League: Stoccarda-Lille",
-              "categoria": "Calcio",
-              "sottocartella": "UEFA Champions League",
-              "sport": "Calcio",
-              "competizione": "UEFA Champions League",
-              "evento": "Stoccarda-Lille",
-              "inizio": "2026-12-09T21:00:00+01:00",
-              "data": "09/12/2026",
-              "ora": "21:00",
-              "canali": [
-                {
-                  "nome": "Sky",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T21:00",
+                  "orario": "2026-12-10T16:00",
                   "fonte": "virgilio"
                 }
               ],
@@ -9540,6 +7107,13 @@
               "ora": "21:00",
               "canali": [
                 {
+                  "nome": "TV8",
+                  "numero": "8",
+                  "tipo": "diretta",
+                  "orario": "2026-12-10T21:00",
+                  "fonte": "virgilio"
+                },
+                {
                   "nome": "Sky",
                   "numero": "",
                   "tipo": "diretta",
@@ -9777,14 +7351,14 @@
               "ora": "18:45",
               "canali": [
                 {
-                  "nome": "Sky",
+                  "nome": "Sky Sport Arena",
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-10T18:45",
                   "fonte": "virgilio"
                 },
                 {
-                  "nome": "Sky Sport Arena",
+                  "nome": "Sky",
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-10T18:45",
@@ -9955,6 +7529,54 @@
           ]
         },
         {
+          "nome": "Bundesliga 2",
+          "totale": 2,
+          "eventi": [
+            {
+              "titolo": "Bundesliga 2: Magdeburg-Norimberga",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga 2",
+              "sport": "Calcio",
+              "competizione": "Bundesliga 2",
+              "evento": "Magdeburg-Norimberga",
+              "inizio": "2026-12-11T18:30:00+01:00",
+              "data": "11/12/2026",
+              "ora": "18:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-11T18:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Bundesliga 2: Hertha BSC-SV Darmstadt 98",
+              "categoria": "Calcio",
+              "sottocartella": "Bundesliga 2",
+              "sport": "Calcio",
+              "competizione": "Bundesliga 2",
+              "evento": "Hertha BSC-SV Darmstadt 98",
+              "inizio": "2026-12-12T13:00:00+01:00",
+              "data": "12/12/2026",
+              "ora": "13:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-12T13:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
           "nome": "Bundesliga",
           "totale": 6,
           "eventi": [
@@ -10094,33 +7716,6 @@
           ]
         },
         {
-          "nome": "Bundesliga 2",
-          "totale": 1,
-          "eventi": [
-            {
-              "titolo": "Bundesliga 2: Hertha BSC-SV Darmstadt 98",
-              "categoria": "Calcio",
-              "sottocartella": "Bundesliga 2",
-              "sport": "Calcio",
-              "competizione": "Bundesliga 2",
-              "evento": "Hertha BSC-SV Darmstadt 98",
-              "inizio": "2026-12-12T13:00:00+01:00",
-              "data": "12/12/2026",
-              "ora": "13:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-12T13:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
           "nome": "Serie A femminile",
           "totale": 1,
           "eventi": [
@@ -10149,7 +7744,7 @@
         },
         {
           "nome": "Premier League",
-          "totale": 6,
+          "totale": 9,
           "eventi": [
             {
               "titolo": "Premier League: Fulham-Brentford",
@@ -10164,6 +7759,27 @@
               "canali": [
                 {
                   "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-12T16:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Premier League: Ipswich Town-Newcastle",
+              "categoria": "Calcio",
+              "sottocartella": "Premier League",
+              "sport": "Calcio",
+              "competizione": "Premier League",
+              "evento": "Ipswich Town-Newcastle",
+              "inizio": "2026-12-12T16:00:00+01:00",
+              "data": "12/12/2026",
+              "ora": "16:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-12T16:00",
@@ -10257,6 +7873,27 @@
               "fonte": "Virgilio Sport"
             },
             {
+              "titolo": "Premier League: Coventry City-Aston Villa",
+              "categoria": "Calcio",
+              "sottocartella": "Premier League",
+              "sport": "Calcio",
+              "competizione": "Premier League",
+              "evento": "Coventry City-Aston Villa",
+              "inizio": "2026-12-13T17:30:00+01:00",
+              "data": "13/12/2026",
+              "ora": "17:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-13T17:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
               "titolo": "Premier League: Crystal Palace-Manchester Utd",
               "categoria": "Calcio",
               "sottocartella": "Premier League",
@@ -10276,12 +7913,87 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Premier League: Hull City-Tottenham",
+              "categoria": "Calcio",
+              "sottocartella": "Premier League",
+              "sport": "Calcio",
+              "competizione": "Premier League",
+              "evento": "Hull City-Tottenham",
+              "inizio": "2026-12-14T21:00:00+01:00",
+              "data": "14/12/2026",
+              "ora": "21:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-14T21:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Liga Profesional",
+          "totale": 1,
+          "eventi": [
+            {
+              "titolo": "Liga Profesional: River Plate-Rosario Central",
+              "categoria": "Calcio",
+              "sottocartella": "Liga Profesional",
+              "sport": "Calcio",
+              "competizione": "Liga Profesional",
+              "evento": "River Plate-Rosario Central",
+              "inizio": "2026-12-12T23:00:00+01:00",
+              "data": "12/12/2026",
+              "ora": "23:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-12T23:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "FA Women’s Super League femminile",
+          "totale": 1,
+          "eventi": [
+            {
+              "titolo": "FA Women’s Super League: West Ham-Aston Villa",
+              "categoria": "Calcio",
+              "sottocartella": "FA Women’s Super League femminile",
+              "sport": "Calcio femminile",
+              "competizione": "FA Women’s Super League",
+              "evento": "West Ham-Aston Villa",
+              "inizio": "2026-12-13T15:00:00+01:00",
+              "data": "13/12/2026",
+              "ora": "15:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-13T15:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         },
         {
           "nome": "Coppa Italia",
-          "totale": 1,
+          "totale": 2,
           "eventi": [
             {
               "titolo": "Coppa Italia: Bologna-Palermo",
@@ -10310,6 +8022,34 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Coppa Italia: Napoli-Fiorentina",
+              "categoria": "Calcio",
+              "sottocartella": "Coppa Italia",
+              "sport": "Calcio",
+              "competizione": "Coppa Italia",
+              "evento": "Napoli-Fiorentina",
+              "inizio": "2026-12-16T21:00:00+01:00",
+              "data": "16/12/2026",
+              "ora": "21:00",
+              "canali": [
+                {
+                  "nome": "Mediaset Infinity",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-16T21:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Italia 1",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-16T21:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         }
@@ -10317,109 +8057,33 @@
     },
     {
       "nome": "Basket",
-      "totale": 14,
+      "totale": 22,
       "sottocartelle": [
         {
-          "nome": "Eurocup",
-          "totale": 4,
-          "eventi": [
-            {
-              "titolo": "Eurocup: Napoli-Buducnost",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Napoli-Buducnost",
-              "inizio": "2026-12-09T20:00:00+01:00",
-              "data": "09/12/2026",
-              "ora": "20:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Mix",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T20:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurocup: Maxima Roma-Ankara",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Maxima Roma-Ankara",
-              "inizio": "2026-12-09T20:30:00+01:00",
-              "data": "09/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurocup: Balkan-BC Roma",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Balkan-BC Roma",
-              "inizio": "2026-12-15T18:00:00+01:00",
-              "data": "15/12/2026",
-              "ora": "18:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T18:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T18:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurocup: Derthona Tortona-Aris",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Derthona Tortona-Aris",
-              "inizio": "2026-12-15T19:30:00+01:00",
-              "data": "15/12/2026",
-              "ora": "19:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Mix",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T19:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
           "nome": "Eurolega",
-          "totale": 4,
+          "totale": 7,
           "eventi": [
+            {
+              "titolo": "Eurolega: Fenerbahce-Efes",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Fenerbahce-Efes",
+              "inizio": "2026-12-10T18:45:00+01:00",
+              "data": "10/12/2026",
+              "ora": "18:45",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-10T18:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
             {
               "titolo": "Eurolega: Olimpia Milano-Bayern Monaco",
               "categoria": "Basket",
@@ -10484,6 +8148,27 @@
               "fonte": "Virgilio Sport"
             },
             {
+              "titolo": "Eurolega: Fenerbahce-Hapoel Tel Aviv",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Fenerbahce-Hapoel Tel Aviv",
+              "inizio": "2026-12-15T19:45:00+01:00",
+              "data": "15/12/2026",
+              "ora": "19:45",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-15T19:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
               "titolo": "Eurolega: Virtus Bologna-Asvel",
               "categoria": "Basket",
               "sottocartella": "Eurolega",
@@ -10506,6 +8191,27 @@
                   "numero": "201",
                   "tipo": "diretta",
                   "orario": "2026-12-15T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurolega: Besiktas-Olimpia Milano",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Besiktas-Olimpia Milano",
+              "inizio": "2026-12-16T18:00:00+01:00",
+              "data": "16/12/2026",
+              "ora": "18:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-16T18:00",
                   "fonte": "virgilio"
                 }
               ],
@@ -10542,8 +8248,29 @@
         },
         {
           "nome": "NBA",
-          "totale": 3,
+          "totale": 7,
           "eventi": [
+            {
+              "titolo": "NBA: Miami Heat-New York Knicks",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Miami Heat-New York Knicks",
+              "inizio": "2026-12-12T02:30:00+01:00",
+              "data": "12/12/2026",
+              "ora": "02:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-12T02:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
             {
               "titolo": "NBA: Miami Heat-New York Knicks",
               "categoria": "Basket",
@@ -10589,6 +8316,13 @@
                   "tipo": "diretta",
                   "orario": "2026-12-14T01:00",
                   "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-14T01:00",
+                  "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
@@ -10609,6 +8343,76 @@
                   "numero": "201",
                   "tipo": "diretta",
                   "orario": "2026-12-15T01:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "NBA: Cleveland-San Antonio",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Cleveland-San Antonio",
+              "inizio": "2026-12-15T02:00:00+01:00",
+              "data": "15/12/2026",
+              "ora": "02:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-15T02:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "NBA: Cleveland-San Antonio",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Cleveland-San Antonio",
+              "inizio": "2026-12-16T02:00:00+01:00",
+              "data": "16/12/2026",
+              "ora": "02:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-16T02:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-16T02:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "NBA: Portland-Denver",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Portland-Denver",
+              "inizio": "2026-12-16T05:00:00+01:00",
+              "data": "16/12/2026",
+              "ora": "05:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-16T05:00",
                   "fonte": "virgilio"
                 }
               ],
@@ -10677,6 +8481,124 @@
               "fonte": "Virgilio Sport"
             }
           ]
+        },
+        {
+          "nome": "Eurocup",
+          "totale": 5,
+          "eventi": [
+            {
+              "titolo": "Eurocup: Balkan-BC Roma",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Balkan-BC Roma",
+              "inizio": "2026-12-15T18:00:00+01:00",
+              "data": "15/12/2026",
+              "ora": "18:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-15T18:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-15T18:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurocup: Derthona Tortona-Aris",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Derthona Tortona-Aris",
+              "inizio": "2026-12-15T19:30:00+01:00",
+              "data": "15/12/2026",
+              "ora": "19:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-15T19:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurocup: Napoli Basketball-WKS Slask Wroclaw",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Napoli Basketball-WKS Slask Wroclaw",
+              "inizio": "2026-12-15T20:00:00+01:00",
+              "data": "15/12/2026",
+              "ora": "20:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-15T20:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurocup: Ankara-Umana Reyer Venezia",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Ankara-Umana Reyer Venezia",
+              "inizio": "2026-12-16T17:30:00+01:00",
+              "data": "16/12/2026",
+              "ora": "17:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-16T17:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurocup: Maxima Roma-Tenerife",
+              "categoria": "Basket",
+              "sottocartella": "Eurocup",
+              "sport": "Basket",
+              "competizione": "Eurocup",
+              "evento": "Maxima Roma-Tenerife",
+              "inizio": "2026-12-16T20:30:00+01:00",
+              "data": "16/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-16T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
         }
       ]
     },
@@ -10685,78 +8607,9 @@
       "totale": 4,
       "sottocartelle": [
         {
-          "nome": "CEV Champions League",
-          "totale": 2,
-          "eventi": [
-            {
-              "titolo": "CEV Champions League: Perugia-Bucarest",
-              "categoria": "Volley",
-              "sottocartella": "CEV Champions League",
-              "sport": "Pallavolo maschile",
-              "competizione": "CEV Champions League",
-              "evento": "Perugia-Bucarest",
-              "inizio": "2026-12-09T20:30:00+01:00",
-              "data": "09/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "CEV Champions League: Verona-Tours Vb",
-              "categoria": "Volley",
-              "sottocartella": "CEV Champions League",
-              "sport": "Pallavolo maschile",
-              "competizione": "CEV Champions League",
-              "evento": "Verona-Tours Vb",
-              "inizio": "2026-12-09T20:30:00+01:00",
-              "data": "09/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Max",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
           "nome": "Serie A1 femminile",
-          "totale": 2,
+          "totale": 1,
           "eventi": [
-            {
-              "titolo": "Serie A1: Macerata-Novara",
-              "categoria": "Volley",
-              "sottocartella": "Serie A1 femminile",
-              "sport": "Pallavolo femminile",
-              "competizione": "Serie A1",
-              "evento": "Macerata-Novara",
-              "inizio": "2026-12-09T20:30:00+01:00",
-              "data": "09/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-09T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Serie A1: Chieri-Scandicci",
               "categoria": "Volley",
@@ -10773,6 +8626,82 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-12T20:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "CEV Champions League femminile",
+          "totale": 3,
+          "eventi": [
+            {
+              "titolo": "CEV Champions League: Rzeszow-Conegliano",
+              "categoria": "Volley",
+              "sottocartella": "CEV Champions League femminile",
+              "sport": "Pallavolo femminile",
+              "competizione": "CEV Champions League",
+              "evento": "Rzeszow-Conegliano",
+              "inizio": "2026-12-16T18:00:00+01:00",
+              "data": "16/12/2026",
+              "ora": "18:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-16T18:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-16T18:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "CEV Champions League: Novara-Dresdner",
+              "categoria": "Volley",
+              "sottocartella": "CEV Champions League femminile",
+              "sport": "Pallavolo femminile",
+              "competizione": "CEV Champions League",
+              "evento": "Novara-Dresdner",
+              "inizio": "2026-12-16T20:30:00+01:00",
+              "data": "16/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2026-12-16T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "CEV Champions League: Novara-Dresdner Sc",
+              "categoria": "Volley",
+              "sottocartella": "CEV Champions League femminile",
+              "sport": "Pallavolo femminile",
+              "competizione": "CEV Champions League",
+              "evento": "Novara-Dresdner Sc",
+              "inizio": "2026-12-16T20:30:00+01:00",
+              "data": "16/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-16T20:30",
                   "fonte": "virgilio"
                 }
               ],
@@ -10885,14 +8814,14 @@
               "ora": "13:00",
               "canali": [
                 {
-                  "nome": "Rai Sport",
+                  "nome": "Eurosport",
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-12T13:00",
                   "fonte": "virgilio"
                 },
                 {
-                  "nome": "Eurosport",
+                  "nome": "Rai Sport",
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-12T13:00",
