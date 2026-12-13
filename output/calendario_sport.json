@@ -1,44 +1,16 @@
 {
-  "aggiornato": "2026-12-13T00:10:21+01:00",
+  "aggiornato": "2026-12-13T06:58:12+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/campipaolo/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 115,
+  "totale": 113,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 33,
+      "totale": 32,
       "eventi": [
-        {
-          "titolo": "[Basket] NBA: Miami Heat-New York Knicks",
-          "categoria": "Basket",
-          "sottocartella": "NBA",
-          "sport": "Basket",
-          "competizione": "NBA",
-          "evento": "Miami Heat-New York Knicks",
-          "inizio": "2026-12-13T02:30:00+01:00",
-          "data": "13/12/2026",
-          "ora": "02:30",
-          "canali": [
-            {
-              "nome": "Sky Sport Basket",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-13T02:30",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "Sky Sport 1",
-              "numero": "201",
-              "tipo": "diretta",
-              "orario": "2026-12-13T02:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
         {
           "titolo": "[Altri sport] Coppa del Mondo – Val d’Isere: Slalom M (1a manche): 1a manche",
           "categoria": "Altri sport",
@@ -2965,7 +2937,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 75,
+      "totale": 74,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -6340,123 +6312,8 @@
         },
         {
           "nome": "Serie B",
-          "totale": 20,
+          "totale": 19,
           "eventi": [
-            {
-              "titolo": "Serie B: Cesena vs Palermo",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Cesena vs Palermo",
-              "inizio": "2026-12-12T22:30:00+01:00",
-              "data": "12/12/2026",
-              "ora": "22:30",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-12T22:30",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-12T22:30",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Brasile",
-                  "canali": [
-                    "SportyNet"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5Stars"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport 3 Live",
-                    "Blue Sport"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 9 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 9 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Телеканал Футбол"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 9 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport 3 Live",
-                    "Blue Sport"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "DCTV"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
             {
               "titolo": "Serie B: Pisa vs Ascoli",
               "categoria": "Calcio",
@@ -8278,40 +8135,115 @@
     },
     {
       "nome": "Basket",
-      "totale": 24,
+      "totale": 23,
       "sottocartelle": [
         {
-          "nome": "NBA",
-          "totale": 7,
+          "nome": "Serie A",
+          "totale": 3,
           "eventi": [
             {
-              "titolo": "NBA: Miami Heat-New York Knicks",
+              "titolo": "Serie A: Olimpia Milano-Reggio Emilia",
               "categoria": "Basket",
-              "sottocartella": "NBA",
+              "sottocartella": "Serie A",
               "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Miami Heat-New York Knicks",
-              "inizio": "2026-12-13T02:30:00+01:00",
+              "competizione": "Serie A",
+              "evento": "Olimpia Milano-Reggio Emilia",
+              "inizio": "2026-12-13T12:00:00+01:00",
               "data": "13/12/2026",
-              "ora": "02:30",
+              "ora": "12:00",
               "canali": [
                 {
                   "nome": "Sky Sport Basket",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-13T02:30",
+                  "orario": "2026-12-13T12:00",
                   "fonte": "virgilio"
                 },
                 {
                   "nome": "Sky Sport 1",
                   "numero": "201",
                   "tipo": "diretta",
-                  "orario": "2026-12-13T02:30",
+                  "orario": "2026-12-13T12:00",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
             },
+            {
+              "titolo": "Serie A: Virtus Bologna-Udine",
+              "categoria": "Basket",
+              "sottocartella": "Serie A",
+              "sport": "Basket",
+              "competizione": "Serie A",
+              "evento": "Virtus Bologna-Udine",
+              "inizio": "2026-12-13T18:15:00+01:00",
+              "data": "13/12/2026",
+              "ora": "18:15",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-13T18:15",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie A: Virtus Costa Bologna-APU Old Wild West Udine",
+              "categoria": "Basket",
+              "sottocartella": "Serie A",
+              "sport": "Basket",
+              "competizione": "Serie A",
+              "evento": "Virtus Costa Bologna-APU Old Wild West Udine",
+              "inizio": "2026-12-13T18:15:00+01:00",
+              "data": "13/12/2026",
+              "ora": "18:15",
+              "canali": [
+                {
+                  "nome": "Cielo",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-13T18:15",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Serie A1 femminile",
+          "totale": 1,
+          "eventi": [
+            {
+              "titolo": "Serie A1: La Molisana Magnolia Campobasso-Umana Reyer Venezia",
+              "categoria": "Basket",
+              "sottocartella": "Serie A1 femminile",
+              "sport": "Basket femminile",
+              "competizione": "Serie A1",
+              "evento": "La Molisana Magnolia Campobasso-Umana Reyer Venezia",
+              "inizio": "2026-12-13T20:45:00+01:00",
+              "data": "13/12/2026",
+              "ora": "20:45",
+              "canali": [
+                {
+                  "nome": "Rai Sport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-13T20:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "NBA",
+          "totale": 6,
+          "eventi": [
             {
               "titolo": "NBA: Orlando Magic-Philadelphia 76ers",
               "categoria": "Basket",
@@ -8447,109 +8379,6 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-17T03:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Serie A",
-          "totale": 3,
-          "eventi": [
-            {
-              "titolo": "Serie A: Olimpia Milano-Reggio Emilia",
-              "categoria": "Basket",
-              "sottocartella": "Serie A",
-              "sport": "Basket",
-              "competizione": "Serie A",
-              "evento": "Olimpia Milano-Reggio Emilia",
-              "inizio": "2026-12-13T12:00:00+01:00",
-              "data": "13/12/2026",
-              "ora": "12:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-13T12:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-13T12:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Serie A: Virtus Bologna-Udine",
-              "categoria": "Basket",
-              "sottocartella": "Serie A",
-              "sport": "Basket",
-              "competizione": "Serie A",
-              "evento": "Virtus Bologna-Udine",
-              "inizio": "2026-12-13T18:15:00+01:00",
-              "data": "13/12/2026",
-              "ora": "18:15",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-13T18:15",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Serie A: Virtus Costa Bologna-APU Old Wild West Udine",
-              "categoria": "Basket",
-              "sottocartella": "Serie A",
-              "sport": "Basket",
-              "competizione": "Serie A",
-              "evento": "Virtus Costa Bologna-APU Old Wild West Udine",
-              "inizio": "2026-12-13T18:15:00+01:00",
-              "data": "13/12/2026",
-              "ora": "18:15",
-              "canali": [
-                {
-                  "nome": "Cielo",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-13T18:15",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "Serie A1 femminile",
-          "totale": 1,
-          "eventi": [
-            {
-              "titolo": "Serie A1: La Molisana Magnolia Campobasso-Umana Reyer Venezia",
-              "categoria": "Basket",
-              "sottocartella": "Serie A1 femminile",
-              "sport": "Basket femminile",
-              "competizione": "Serie A1",
-              "evento": "La Molisana Magnolia Campobasso-Umana Reyer Venezia",
-              "inizio": "2026-12-13T20:45:00+01:00",
-              "data": "13/12/2026",
-              "ora": "20:45",
-              "canali": [
-                {
-                  "nome": "Rai Sport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-13T20:45",
                   "fonte": "virgilio"
                 }
               ],
