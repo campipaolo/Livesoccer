@@ -1,390 +1,294 @@
 {
-  "aggiornato": "2026-12-15T14:16:18+01:00",
+  "aggiornato": "2026-12-16T06:57:34+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/campipaolo/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 116,
+  "totale": 107,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 11,
+      "totale": 12,
       "eventi": [
         {
-          "titolo": "[Calcio] Primavera 1: Genoa-Cagliari",
-          "categoria": "Calcio",
-          "sottocartella": "Primavera 1",
-          "sport": "Calcio",
-          "competizione": "Primavera 1",
-          "evento": "Genoa-Cagliari",
-          "inizio": "2026-12-15T12:00:00+01:00",
-          "data": "15/12/2026",
-          "ora": "12:00",
+          "titolo": "[Basket] NBA: Portland-Denver",
+          "categoria": "Basket",
+          "sottocartella": "NBA",
+          "sport": "Basket",
+          "competizione": "NBA",
+          "evento": "Portland-Denver",
+          "inizio": "2026-12-16T05:00:00+01:00",
+          "data": "16/12/2026",
+          "ora": "05:00",
           "canali": [
             {
-              "nome": "Sportitalia",
+              "nome": "Sky Sport Basket",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-15T12:00",
+              "orario": "2026-12-16T05:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] Primavera 1: Monza-Empoli",
+          "titolo": "[Calcio] Primavera 1: Lecce-Como",
           "categoria": "Calcio",
           "sottocartella": "Primavera 1",
           "sport": "Calcio",
           "competizione": "Primavera 1",
-          "evento": "Monza-Empoli",
-          "inizio": "2026-12-15T14:00:00+01:00",
-          "data": "15/12/2026",
+          "evento": "Lecce-Como",
+          "inizio": "2026-12-16T11:00:00+01:00",
+          "data": "16/12/2026",
+          "ora": "11:00",
+          "canali": [
+            {
+              "nome": "Sportitalia",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-16T11:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Primavera 1: Cesena-Inter",
+          "categoria": "Calcio",
+          "sottocartella": "Primavera 1",
+          "sport": "Calcio",
+          "competizione": "Primavera 1",
+          "evento": "Cesena-Inter",
+          "inizio": "2026-12-16T14:00:00+01:00",
+          "data": "16/12/2026",
           "ora": "14:00",
           "canali": [
             {
               "nome": "Sportitalia",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-15T14:00",
+              "orario": "2026-12-16T14:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Basket] Eurocup: Balkan-BC Roma",
+          "titolo": "[Calcio] Primavera 1: Atalanta-Juventus",
+          "categoria": "Calcio",
+          "sottocartella": "Primavera 1",
+          "sport": "Calcio",
+          "competizione": "Primavera 1",
+          "evento": "Atalanta-Juventus",
+          "inizio": "2026-12-16T16:00:00+01:00",
+          "data": "16/12/2026",
+          "ora": "16:00",
+          "canali": [
+            {
+              "nome": "Sportitalia",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-16T16:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Basket] Eurocup: Ankara-Umana Reyer Venezia",
           "categoria": "Basket",
           "sottocartella": "Eurocup",
           "sport": "Basket",
           "competizione": "Eurocup",
-          "evento": "Balkan-BC Roma",
-          "inizio": "2026-12-15T18:00:00+01:00",
-          "data": "15/12/2026",
+          "evento": "Ankara-Umana Reyer Venezia",
+          "inizio": "2026-12-16T17:30:00+01:00",
+          "data": "16/12/2026",
+          "ora": "17:30",
+          "canali": [
+            {
+              "nome": "Sky Sport Arena",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-16T17:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Basket] Eurolega: Besiktas-Olimpia Milano",
+          "categoria": "Basket",
+          "sottocartella": "Eurolega",
+          "sport": "Basket",
+          "competizione": "Eurolega",
+          "evento": "Besiktas-Olimpia Milano",
+          "inizio": "2026-12-16T18:00:00+01:00",
+          "data": "16/12/2026",
           "ora": "18:00",
           "canali": [
             {
               "nome": "Sky Sport Basket",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-15T18:00",
+              "orario": "2026-12-16T18:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Primavera 1: Milan-Parma",
+          "categoria": "Calcio",
+          "sottocartella": "Primavera 1",
+          "sport": "Calcio",
+          "competizione": "Primavera 1",
+          "evento": "Milan-Parma",
+          "inizio": "2026-12-16T18:00:00+01:00",
+          "data": "16/12/2026",
+          "ora": "18:00",
+          "canali": [
+            {
+              "nome": "Sportitalia",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-16T18:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Volley] CEV Champions League: Rzeszow-Conegliano",
+          "categoria": "Volley",
+          "sottocartella": "CEV Champions League femminile",
+          "sport": "Pallavolo femminile",
+          "competizione": "CEV Champions League",
+          "evento": "Rzeszow-Conegliano",
+          "inizio": "2026-12-16T18:00:00+01:00",
+          "data": "16/12/2026",
+          "ora": "18:00",
+          "canali": [
+            {
+              "nome": "Sky Sport Max",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-16T18:00",
               "fonte": "virgilio"
             },
             {
               "nome": "Sky Sport 1",
               "numero": "201",
               "tipo": "diretta",
-              "orario": "2026-12-15T18:00",
+              "orario": "2026-12-16T18:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] Serie B: Pisa vs Ascoli",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Pisa vs Ascoli",
-          "inizio": "2026-12-15T18:00:00+01:00",
-          "data": "15/12/2026",
-          "ora": "18:00",
+          "titolo": "[Basket] Serie A2: Fortitudo Bologna-Pesaro",
+          "categoria": "Basket",
+          "sottocartella": "Serie A2",
+          "sport": "Basket",
+          "competizione": "Serie A2",
+          "evento": "Fortitudo Bologna-Pesaro",
+          "inizio": "2026-12-16T20:00:00+01:00",
+          "data": "16/12/2026",
+          "ora": "20:00",
           "canali": [
             {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-15T18:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "LAB Channel",
+              "nome": "Rai Sport",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-15T18:00",
-              "fonte": "livesoccer"
+              "orario": "2026-12-16T20:00",
+              "fonte": "virgilio"
             }
           ],
-          "canali_mondo": [],
-          "fonte": "LiveSoccerTV"
+          "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Basket] Eurocup: Derthona Tortona-Aris",
+          "titolo": "[Basket] Eurocup: Maxima Roma-Tenerife",
           "categoria": "Basket",
           "sottocartella": "Eurocup",
           "sport": "Basket",
           "competizione": "Eurocup",
-          "evento": "Derthona Tortona-Aris",
-          "inizio": "2026-12-15T19:30:00+01:00",
-          "data": "15/12/2026",
-          "ora": "19:30",
-          "canali": [
-            {
-              "nome": "Sky Sport Mix",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-15T19:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Basket] Eurolega: Fenerbahce-Hapoel Tel Aviv",
-          "categoria": "Basket",
-          "sottocartella": "Eurolega",
-          "sport": "Basket",
-          "competizione": "Eurolega",
-          "evento": "Fenerbahce-Hapoel Tel Aviv",
-          "inizio": "2026-12-15T19:45:00+01:00",
-          "data": "15/12/2026",
-          "ora": "19:45",
-          "canali": [
-            {
-              "nome": "Sky Sport Max",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-15T19:45",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Basket] Eurocup: Napoli Basketball-WKS Slask Wroclaw",
-          "categoria": "Basket",
-          "sottocartella": "Eurocup",
-          "sport": "Basket",
-          "competizione": "Eurocup",
-          "evento": "Napoli Basketball-WKS Slask Wroclaw",
-          "inizio": "2026-12-15T20:00:00+01:00",
-          "data": "15/12/2026",
-          "ora": "20:00",
-          "canali": [
-            {
-              "nome": "Sky Sport Arena",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-15T20:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Serie B: Cesena vs Palermo",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Cesena vs Palermo",
-          "inizio": "2026-12-15T20:00:00+01:00",
-          "data": "15/12/2026",
-          "ora": "20:00",
-          "canali": [
-            {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-15T20:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "LAB Channel",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-15T20:00",
-              "fonte": "livesoccer"
-            }
-          ],
-          "canali_mondo": [
-            {
-              "paese": "Brasile",
-              "canali": [
-                "SportyNet"
-              ]
-            },
-            {
-              "paese": "Gran Bretagna",
-              "canali": [
-                "DCTV"
-              ]
-            },
-            {
-              "paese": "Irlanda",
-              "canali": [
-                "DCTV"
-              ]
-            },
-            {
-              "paese": "Israele",
-              "canali": [
-                "5Stars"
-              ]
-            },
-            {
-              "paese": "Italia",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "Liechtenstein",
-              "canali": [
-                "Blue Sport 3 Live",
-                "Blue Sport"
-              ]
-            },
-            {
-              "paese": "Macedonia",
-              "canali": [
-                "Arena Sport 9 Serbia",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Montenegro",
-              "canali": [
-                "Arena Sport 9 Serbia",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Russia",
-              "canali": [
-                "Телеканал Футбол"
-              ]
-            },
-            {
-              "paese": "San Marino",
-              "canali": [
-                "DAZN Italia",
-                "LAB Channel"
-              ]
-            },
-            {
-              "paese": "Serbia",
-              "canali": [
-                "Arena Sport 9 Serbia",
-                "Arena Cloud"
-              ]
-            },
-            {
-              "paese": "Svizzera",
-              "canali": [
-                "Blue Sport 3 Live",
-                "Blue Sport"
-              ]
-            },
-            {
-              "paese": "USA",
-              "canali": [
-                "DCTV"
-              ]
-            }
-          ],
-          "fonte": "LiveSoccerTV"
-        },
-        {
-          "titolo": "[Basket] Eurolega: Virtus Bologna-Asvel",
-          "categoria": "Basket",
-          "sottocartella": "Eurolega",
-          "sport": "Basket",
-          "competizione": "Eurolega",
-          "evento": "Virtus Bologna-Asvel",
-          "inizio": "2026-12-15T20:30:00+01:00",
-          "data": "15/12/2026",
+          "evento": "Maxima Roma-Tenerife",
+          "inizio": "2026-12-16T20:30:00+01:00",
+          "data": "16/12/2026",
           "ora": "20:30",
           "canali": [
             {
               "nome": "Sky Sport Basket",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-15T20:30",
+              "orario": "2026-12-16T20:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Volley] CEV Champions League: Novara-Dresdner",
+          "categoria": "Volley",
+          "sottocartella": "CEV Champions League femminile",
+          "sport": "Pallavolo femminile",
+          "competizione": "CEV Champions League",
+          "evento": "Novara-Dresdner",
+          "inizio": "2026-12-16T20:30:00+01:00",
+          "data": "16/12/2026",
+          "ora": "20:30",
+          "canali": [
+            {
+              "nome": "Sky Sport Max",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2026-12-16T20:30",
               "fonte": "virgilio"
             },
             {
               "nome": "Sky Sport 1",
               "numero": "201",
               "tipo": "diretta",
-              "orario": "2026-12-15T20:30",
+              "orario": "2026-12-16T20:30",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
         },
         {
-          "titolo": "[Calcio] Coppa Italia: Bologna-Palermo",
+          "titolo": "[Calcio] Coppa Italia: Napoli-Fiorentina",
           "categoria": "Calcio",
           "sottocartella": "Coppa Italia",
           "sport": "Calcio",
           "competizione": "Coppa Italia",
-          "evento": "Bologna-Palermo",
-          "inizio": "2026-12-15T21:00:00+01:00",
-          "data": "15/12/2026",
+          "evento": "Napoli-Fiorentina",
+          "inizio": "2026-12-16T21:00:00+01:00",
+          "data": "16/12/2026",
           "ora": "21:00",
           "canali": [
             {
               "nome": "Mediaset Infinity",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-15T21:00",
+              "orario": "2026-12-16T21:00",
               "fonte": "virgilio"
             },
             {
               "nome": "Italia 1",
               "numero": "",
               "tipo": "diretta",
-              "orario": "2026-12-15T21:00",
+              "orario": "2026-12-16T21:00",
               "fonte": "virgilio"
             }
           ],
           "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Calcio] Serie B: Südtirol vs Verona",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Südtirol vs Verona",
-          "inizio": "2026-12-15T22:00:00+01:00",
-          "data": "15/12/2026",
-          "ora": "22:00",
-          "canali": [
-            {
-              "nome": "Fox Soccer Plus",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-15T22:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "fuboTV",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-15T22:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "FOX One",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-15T22:00",
-              "fonte": "livesoccer"
-            }
-          ],
-          "canali_mondo": [],
-          "fonte": "LiveSoccerTV"
         }
       ]
     },
     {
       "nome": "Calcio",
-      "totale": 73,
+      "totale": 67,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -6259,188 +6163,8 @@
         },
         {
           "nome": "Serie B",
-          "totale": 19,
+          "totale": 16,
           "eventi": [
-            {
-              "titolo": "Serie B: Pisa vs Ascoli",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Pisa vs Ascoli",
-              "inizio": "2026-12-15T18:00:00+01:00",
-              "data": "15/12/2026",
-              "ora": "18:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-15T18:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T18:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Cesena vs Palermo",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Cesena vs Palermo",
-              "inizio": "2026-12-15T20:00:00+01:00",
-              "data": "15/12/2026",
-              "ora": "20:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-15T20:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T20:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [
-                {
-                  "paese": "Brasile",
-                  "canali": [
-                    "SportyNet"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5Stars"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport 3 Live",
-                    "Blue Sport"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 9 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 9 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Телеканал Футбол"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 9 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport 3 Live",
-                    "Blue Sport"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "DCTV"
-                  ]
-                }
-              ],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Südtirol vs Verona",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Südtirol vs Verona",
-              "inizio": "2026-12-15T22:00:00+01:00",
-              "data": "15/12/2026",
-              "ora": "22:00",
-              "canali": [
-                {
-                  "nome": "Fox Soccer Plus",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T22:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "fuboTV",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T22:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "FOX One",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T22:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
             {
               "titolo": "Serie B: Verona vs Cremonese",
               "categoria": "Calcio",
@@ -7523,50 +7247,8 @@
         },
         {
           "nome": "Primavera 1",
-          "totale": 11,
+          "totale": 9,
           "eventi": [
-            {
-              "titolo": "Primavera 1: Genoa-Cagliari",
-              "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
-              "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Genoa-Cagliari",
-              "inizio": "2026-12-15T12:00:00+01:00",
-              "data": "15/12/2026",
-              "ora": "12:00",
-              "canali": [
-                {
-                  "nome": "Sportitalia",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T12:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Primavera 1: Monza-Empoli",
-              "categoria": "Calcio",
-              "sottocartella": "Primavera 1",
-              "sport": "Calcio",
-              "competizione": "Primavera 1",
-              "evento": "Monza-Empoli",
-              "inizio": "2026-12-15T14:00:00+01:00",
-              "data": "15/12/2026",
-              "ora": "14:00",
-              "canali": [
-                {
-                  "nome": "Sportitalia",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T14:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Primavera 1: Lecce-Como",
               "categoria": "Calcio",
@@ -7760,36 +7442,8 @@
         },
         {
           "nome": "Coppa Italia",
-          "totale": 2,
+          "totale": 1,
           "eventi": [
-            {
-              "titolo": "Coppa Italia: Bologna-Palermo",
-              "categoria": "Calcio",
-              "sottocartella": "Coppa Italia",
-              "sport": "Calcio",
-              "competizione": "Coppa Italia",
-              "evento": "Bologna-Palermo",
-              "inizio": "2026-12-15T21:00:00+01:00",
-              "data": "15/12/2026",
-              "ora": "21:00",
-              "canali": [
-                {
-                  "nome": "Mediaset Infinity",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T21:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Italia 1",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T21:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Coppa Italia: Napoli-Fiorentina",
               "categoria": "Calcio",
@@ -8218,82 +7872,88 @@
     },
     {
       "nome": "Basket",
-      "totale": 22,
+      "totale": 16,
       "sottocartelle": [
         {
-          "nome": "Eurocup",
-          "totale": 5,
+          "nome": "NBA",
+          "totale": 3,
           "eventi": [
             {
-              "titolo": "Eurocup: Balkan-BC Roma",
+              "titolo": "NBA: Portland-Denver",
               "categoria": "Basket",
-              "sottocartella": "Eurocup",
+              "sottocartella": "NBA",
               "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Balkan-BC Roma",
-              "inizio": "2026-12-15T18:00:00+01:00",
-              "data": "15/12/2026",
-              "ora": "18:00",
+              "competizione": "NBA",
+              "evento": "Portland-Denver",
+              "inizio": "2026-12-16T05:00:00+01:00",
+              "data": "16/12/2026",
+              "ora": "05:00",
               "canali": [
                 {
                   "nome": "Sky Sport Basket",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-15T18:00",
+                  "orario": "2026-12-16T05:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "NBA: Minnesota Timberwolves-Los Angeles Lakers",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Minnesota Timberwolves-Los Angeles Lakers",
+              "inizio": "2026-12-17T03:30:00+01:00",
+              "data": "17/12/2026",
+              "ora": "03:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-17T03:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "NBA: Toronto Raptors-Houston Rockets",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Toronto Raptors-Houston Rockets",
+              "inizio": "2026-12-20T21:30:00+01:00",
+              "data": "20/12/2026",
+              "ora": "21:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-20T21:30",
                   "fonte": "virgilio"
                 },
                 {
                   "nome": "Sky Sport 1",
                   "numero": "201",
                   "tipo": "diretta",
-                  "orario": "2026-12-15T18:00",
+                  "orario": "2026-12-20T21:30",
                   "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurocup: Derthona Tortona-Aris",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Derthona Tortona-Aris",
-              "inizio": "2026-12-15T19:30:00+01:00",
-              "data": "15/12/2026",
-              "ora": "19:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Mix",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T19:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurocup: Napoli Basketball-WKS Slask Wroclaw",
-              "categoria": "Basket",
-              "sottocartella": "Eurocup",
-              "sport": "Basket",
-              "competizione": "Eurocup",
-              "evento": "Napoli Basketball-WKS Slask Wroclaw",
-              "inizio": "2026-12-15T20:00:00+01:00",
-              "data": "15/12/2026",
-              "ora": "20:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Arena",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T20:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
+            }
+          ]
+        },
+        {
+          "nome": "Eurocup",
+          "totale": 2,
+          "eventi": [
             {
               "titolo": "Eurocup: Ankara-Umana Reyer Venezia",
               "categoria": "Basket",
@@ -8340,57 +8000,8 @@
         },
         {
           "nome": "Eurolega",
-          "totale": 8,
+          "totale": 6,
           "eventi": [
-            {
-              "titolo": "Eurolega: Fenerbahce-Hapoel Tel Aviv",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Fenerbahce-Hapoel Tel Aviv",
-              "inizio": "2026-12-15T19:45:00+01:00",
-              "data": "15/12/2026",
-              "ora": "19:45",
-              "canali": [
-                {
-                  "nome": "Sky Sport Max",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T19:45",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Eurolega: Virtus Bologna-Asvel",
-              "categoria": "Basket",
-              "sottocartella": "Eurolega",
-              "sport": "Basket",
-              "competizione": "Eurolega",
-              "evento": "Virtus Bologna-Asvel",
-              "inizio": "2026-12-15T20:30:00+01:00",
-              "data": "15/12/2026",
-              "ora": "20:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T20:30",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-15T20:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Eurolega: Besiktas-Olimpia Milano",
               "categoria": "Basket",
@@ -8526,110 +8137,6 @@
                   "numero": "201",
                   "tipo": "diretta",
                   "orario": "2026-12-18T20:45",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            }
-          ]
-        },
-        {
-          "nome": "NBA",
-          "totale": 4,
-          "eventi": [
-            {
-              "titolo": "NBA: Cleveland-San Antonio",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Cleveland-San Antonio",
-              "inizio": "2026-12-16T02:00:00+01:00",
-              "data": "16/12/2026",
-              "ora": "02:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T02:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T02:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "NBA: Portland-Denver",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Portland-Denver",
-              "inizio": "2026-12-16T05:00:00+01:00",
-              "data": "16/12/2026",
-              "ora": "05:00",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-16T05:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "NBA: Minnesota Timberwolves-Los Angeles Lakers",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Minnesota Timberwolves-Los Angeles Lakers",
-              "inizio": "2026-12-17T03:30:00+01:00",
-              "data": "17/12/2026",
-              "ora": "03:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-17T03:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "NBA: Toronto Raptors-Houston Rockets",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Toronto Raptors-Houston Rockets",
-              "inizio": "2026-12-20T21:30:00+01:00",
-              "data": "20/12/2026",
-              "ora": "21:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport Basket",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-20T21:30",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-20T21:30",
                   "fonte": "virgilio"
                 }
               ],
@@ -8936,11 +8443,11 @@
     },
     {
       "nome": "Altri sport",
-      "totale": 15,
+      "totale": 18,
       "sottocartelle": [
         {
           "nome": "Sci alpino",
-          "totale": 10,
+          "totale": 12,
           "eventi": [
             {
               "titolo": "Coppa del Mondo: Saint Moritz. Super G F",
@@ -9071,6 +8578,13 @@
                   "tipo": "diretta",
                   "orario": "2026-12-20T09:30",
                   "fonte": "virgilio"
+                },
+                {
+                  "nome": "HBO Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-20T09:30",
+                  "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
@@ -9092,6 +8606,13 @@
                   "tipo": "diretta",
                   "orario": "2026-12-20T10:30",
                   "fonte": "virgilio"
+                },
+                {
+                  "nome": "HBO Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-20T10:30",
+                  "fonte": "virgilio"
                 }
               ],
               "fonte": "Virgilio Sport"
@@ -9109,6 +8630,13 @@
               "canali": [
                 {
                   "nome": "Eurosport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-20T12:30",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "HBO Max",
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-20T12:30",
@@ -9136,6 +8664,13 @@
                   "fonte": "virgilio"
                 },
                 {
+                  "nome": "HBO Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-20T13:30",
+                  "fonte": "virgilio"
+                },
+                {
                   "nome": "Rai Sport",
                   "numero": "",
                   "tipo": "diretta",
@@ -9152,15 +8687,22 @@
               "sport": "Sci alpino",
               "competizione": "Coppa del Mondo – Alta Badia",
               "evento": "Slalom M (1a manche): 1a manche",
-              "inizio": "2026-12-21T17:30:00+01:00",
+              "inizio": "2026-12-21T17:45:00+01:00",
               "data": "21/12/2026",
-              "ora": "17:30",
+              "ora": "17:45",
               "canali": [
                 {
                   "nome": "Eurosport",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-21T17:30",
+                  "orario": "2026-12-21T17:45",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "HBO Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-21T17:45",
                   "fonte": "virgilio"
                 },
                 {
@@ -9180,15 +8722,22 @@
               "sport": "Sci alpino",
               "competizione": "Coppa del Mondo – Alta Badia",
               "evento": "Slalom M (2a manche): 2a manche",
-              "inizio": "2026-12-21T20:30:00+01:00",
+              "inizio": "2026-12-21T21:00:00+01:00",
               "data": "21/12/2026",
-              "ora": "20:30",
+              "ora": "21:00",
               "canali": [
                 {
                   "nome": "Eurosport",
                   "numero": "",
                   "tipo": "diretta",
-                  "orario": "2026-12-21T20:30",
+                  "orario": "2026-12-21T21:00",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "HBO Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-21T21:00",
                   "fonte": "virgilio"
                 },
                 {
@@ -9196,6 +8745,76 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-21T21:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Coppa del Mondo – Courchevel: Slalom F (1a manche): 1a manche",
+              "categoria": "Altri sport",
+              "sottocartella": "Sci alpino",
+              "sport": "Sci alpino",
+              "competizione": "Coppa del Mondo – Courchevel",
+              "evento": "Slalom F (1a manche): 1a manche",
+              "inizio": "2026-12-22T17:30:00+01:00",
+              "data": "22/12/2026",
+              "ora": "17:30",
+              "canali": [
+                {
+                  "nome": "Eurosport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-22T17:30",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "HBO Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-22T17:30",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Rai Sport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-22T17:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Coppa del Mondo – Courchevel: Slalom F (2a manche): 2a manche",
+              "categoria": "Altri sport",
+              "sottocartella": "Sci alpino",
+              "sport": "Sci alpino",
+              "competizione": "Coppa del Mondo – Courchevel",
+              "evento": "Slalom F (2a manche): 2a manche",
+              "inizio": "2026-12-22T20:30:00+01:00",
+              "data": "22/12/2026",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Eurosport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-22T20:30",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "HBO Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-22T20:30",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Rai Sport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-22T20:30",
                   "fonte": "virgilio"
                 }
               ],
@@ -9313,6 +8932,33 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-20T15:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
+        },
+        {
+          "nome": "Pallanuoto maschile",
+          "totale": 1,
+          "eventi": [
+            {
+              "titolo": "Coppa Italia: Finale",
+              "categoria": "Altri sport",
+              "sottocartella": "Pallanuoto maschile",
+              "sport": "Pallanuoto maschile",
+              "competizione": "Coppa Italia",
+              "evento": "Finale",
+              "inizio": "2026-12-22T19:00:00+01:00",
+              "data": "22/12/2026",
+              "ora": "19:00",
+              "canali": [
+                {
+                  "nome": "Rai Sport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-22T19:00",
                   "fonte": "virgilio"
                 }
               ],
