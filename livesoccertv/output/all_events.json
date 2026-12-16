@@ -103,7 +103,8 @@
         {
           "paese": "Austria",
           "canali": [
-            "DAZN Austria"
+            "DAZN Austria",
+            "DAZN1 Germany"
           ]
         },
         {
@@ -344,7 +345,8 @@
         {
           "paese": "Germania",
           "canali": [
-            "DAZN Deutschland"
+            "DAZN Deutschland",
+            "DAZN1 Germany"
           ]
         },
         {
@@ -1421,7 +1423,8 @@
         {
           "paese": "Austria",
           "canali": [
-            "DAZN Austria"
+            "DAZN Austria",
+            "DAZN1 Germany"
           ]
         },
         {
@@ -1658,7 +1661,8 @@
         {
           "paese": "Germania",
           "canali": [
-            "DAZN Deutschland"
+            "DAZN Deutschland",
+            "DAZN1 Germany"
           ]
         },
         {
@@ -2432,7 +2436,8 @@
         {
           "paese": "Austria",
           "canali": [
-            "DAZN Austria"
+            "DAZN Austria",
+            "DAZN1 Germany"
           ]
         },
         {
@@ -2673,7 +2678,8 @@
         {
           "paese": "Germania",
           "canali": [
-            "DAZN Deutschland"
+            "DAZN Deutschland",
+            "DAZN1 Germany"
           ]
         },
         {
@@ -3346,94 +3352,7 @@
           "stream": false
         }
       ],
-      "canali_mondo": [
-        {
-          "paese": "Bielorussia",
-          "canali": [
-            "Sporttv"
-          ]
-        },
-        {
-          "paese": "Gran Bretagna",
-          "canali": [
-            "DCTV"
-          ]
-        },
-        {
-          "paese": "Irlanda",
-          "canali": [
-            "DCTV"
-          ]
-        },
-        {
-          "paese": "Israele",
-          "canali": [
-            "5Gold"
-          ]
-        },
-        {
-          "paese": "Italia",
-          "canali": [
-            "DAZN Italia",
-            "LAB Channel"
-          ]
-        },
-        {
-          "paese": "Liechtenstein",
-          "canali": [
-            "Blue Sport",
-            "Blue Sport 6 Live"
-          ]
-        },
-        {
-          "paese": "Macedonia",
-          "canali": [
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Montenegro",
-          "canali": [
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Russia",
-          "canali": [
-            "Телеканал Футбол"
-          ]
-        },
-        {
-          "paese": "San Marino",
-          "canali": [
-            "DAZN Italia",
-            "LAB Channel"
-          ]
-        },
-        {
-          "paese": "Serbia",
-          "canali": [
-            "Arena Sport 6 Serbia",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Svizzera",
-          "canali": [
-            "Blue Sport",
-            "Blue Sport 6 Live"
-          ]
-        },
-        {
-          "paese": "USA",
-          "canali": [
-            "Fox Soccer Plus",
-            "fuboTV",
-            "DCTV",
-            "FOX One"
-          ]
-        }
-      ]
+      "canali_mondo": []
     },
     {
       "id": "5654036",
@@ -4028,6 +3947,7 @@
         {
           "paese": "Messico",
           "canali": [
+            "ESPN2 Mexico",
             "Disney+ Premium Mexico"
           ]
         },
@@ -5283,6 +5203,7 @@
         {
           "paese": "Messico",
           "canali": [
+            "ESPN2 Mexico",
             "Disney+ Premium Mexico"
           ]
         },
@@ -6381,6 +6302,7 @@
         {
           "paese": "Messico",
           "canali": [
+            "ESPN2 Mexico",
             "Disney+ Premium Mexico"
           ]
         },
@@ -6910,6 +6832,37 @@
       "match_url": "https://www.livesoccertv.com/it/match/verona-vs-cremonese/aonkz#5850934",
       "channels": [
         {
+          "name": "Fox Soccer Plus",
+          "url": "https://www.livesoccertv.com/it/channels/fox-soccer-plus/",
+          "stream": true
+        },
+        {
+          "name": "fuboTV",
+          "url": "https://www.livesoccertv.com/it/channels/fubo-tv/",
+          "stream": true
+        },
+        {
+          "name": "FOX One",
+          "url": "https://www.livesoccertv.com/it/channels/fox-one/",
+          "stream": false
+        }
+      ],
+      "canali_mondo": []
+    },
+    {
+      "id": "5851396",
+      "competition": "Serie B",
+      "home": "Verona",
+      "away": "Cremonese",
+      "title": "Verona vs Cremonese",
+      "kickoff": "2026-12-20T19:00:00+01:00",
+      "date": "2026-12-20",
+      "time": "19:00",
+      "status": "upcoming",
+      "score": "",
+      "match_url": "https://www.livesoccertv.com/it/match/verona-vs-cremonese/aonkz#5851396",
+      "channels": [
+        {
           "name": "DAZN Italia",
           "url": "",
           "stream": false
@@ -7010,32 +6963,6 @@
       ]
     },
     {
-      "id": "5851396",
-      "competition": "Serie B",
-      "home": "Verona",
-      "away": "Cremonese",
-      "title": "Verona vs Cremonese",
-      "kickoff": "2026-12-20T19:00:00+01:00",
-      "date": "2026-12-20",
-      "time": "19:00",
-      "status": "upcoming",
-      "score": "",
-      "match_url": "https://www.livesoccertv.com/it/match/verona-vs-cremonese/aonkz#5851396",
-      "channels": [
-        {
-          "name": "DAZN Italia",
-          "url": "",
-          "stream": false
-        },
-        {
-          "name": "LAB Channel",
-          "url": "",
-          "stream": false
-        }
-      ],
-      "canali_mondo": []
-    },
-    {
       "id": "5851397",
       "competition": "Serie B",
       "home": "Benevento",
@@ -7059,7 +6986,77 @@
           "stream": false
         }
       ],
-      "canali_mondo": []
+      "canali_mondo": [
+        {
+          "paese": "Bosnia ed Erzegovina",
+          "canali": [
+            "Moja TV",
+            "Arena Sport 5",
+            "Arena Cloud"
+          ]
+        },
+        {
+          "paese": "Gran Bretagna",
+          "canali": [
+            "DCTV"
+          ]
+        },
+        {
+          "paese": "Irlanda",
+          "canali": [
+            "DCTV"
+          ]
+        },
+        {
+          "paese": "Israele",
+          "canali": [
+            "5Plus"
+          ]
+        },
+        {
+          "paese": "Italia",
+          "canali": [
+            "DAZN Italia",
+            "LAB Channel"
+          ]
+        },
+        {
+          "paese": "Liechtenstein",
+          "canali": [
+            "Blue Sport",
+            "Blue Sport 2 Live"
+          ]
+        },
+        {
+          "paese": "Russia",
+          "canali": [
+            "Телеканал Футбол"
+          ]
+        },
+        {
+          "paese": "San Marino",
+          "canali": [
+            "DAZN Italia",
+            "LAB Channel"
+          ]
+        },
+        {
+          "paese": "Svizzera",
+          "canali": [
+            "Blue Sport",
+            "Blue Sport 2 Live"
+          ]
+        },
+        {
+          "paese": "USA",
+          "canali": [
+            "Fox Soccer Plus",
+            "fuboTV",
+            "DCTV",
+            "FOX One"
+          ]
+        }
+      ]
     },
     {
       "id": "5851399",
@@ -7085,7 +7082,63 @@
           "stream": false
         }
       ],
-      "canali_mondo": []
+      "canali_mondo": [
+        {
+          "paese": "Gran Bretagna",
+          "canali": [
+            "DCTV"
+          ]
+        },
+        {
+          "paese": "Irlanda",
+          "canali": [
+            "DCTV"
+          ]
+        },
+        {
+          "paese": "Italia",
+          "canali": [
+            "DAZN Italia",
+            "LAB Channel"
+          ]
+        },
+        {
+          "paese": "Liechtenstein",
+          "canali": [
+            "Blue Sport",
+            "Blue Sport 4 Live"
+          ]
+        },
+        {
+          "paese": "Russia",
+          "canali": [
+            "Телеканал Футбол"
+          ]
+        },
+        {
+          "paese": "San Marino",
+          "canali": [
+            "DAZN Italia",
+            "LAB Channel"
+          ]
+        },
+        {
+          "paese": "Svizzera",
+          "canali": [
+            "Blue Sport",
+            "Blue Sport 4 Live"
+          ]
+        },
+        {
+          "paese": "USA",
+          "canali": [
+            "Fox Soccer Plus",
+            "fuboTV",
+            "DCTV",
+            "FOX One"
+          ]
+        }
+      ]
     },
     {
       "id": "5851916",
