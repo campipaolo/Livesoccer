@@ -1,52 +1,16 @@
 {
-  "aggiornato": "2026-12-22T12:06:25+01:00",
+  "aggiornato": "2026-12-22T19:55:01+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/campipaolo/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 74,
+  "totale": 75,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 10,
+      "totale": 9,
       "eventi": [
-        {
-          "titolo": "[Calcio] Serie B: Palermo vs Virtus Entella",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Palermo vs Virtus Entella",
-          "inizio": "2026-12-22T12:00:00+01:00",
-          "data": "22/12/2026",
-          "ora": "12:00",
-          "canali": [
-            {
-              "nome": "Fox Soccer Plus",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-22T12:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "fuboTV",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-22T12:00",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "FOX One",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-22T12:00",
-              "fonte": "livesoccer"
-            }
-          ],
-          "canali_mondo": [],
-          "fonte": "LiveSoccerTV"
-        },
         {
           "titolo": "[Altri sport] Coppa del Mondo – Courchevel: Slalom F (1a manche): 1a manche",
           "categoria": "Altri sport",
@@ -275,7 +239,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 36,
+      "totale": 37,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -3926,44 +3890,8 @@
         },
         {
           "nome": "Serie B",
-          "totale": 18,
+          "totale": 19,
           "eventi": [
-            {
-              "titolo": "Serie B: Palermo vs Virtus Entella",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Palermo vs Virtus Entella",
-              "inizio": "2026-12-22T12:00:00+01:00",
-              "data": "22/12/2026",
-              "ora": "12:00",
-              "canali": [
-                {
-                  "nome": "Fox Soccer Plus",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-22T12:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "fuboTV",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-22T12:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "FOX One",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-22T12:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
             {
               "titolo": "Serie B: Palermo vs Virtus Entella",
               "categoria": "Calcio",
@@ -4689,65 +4617,28 @@
               "ora": "23:30",
               "canali": [
                 {
-                  "nome": "DAZN Italia",
+                  "nome": "Fox Soccer Plus",
                   "numero": "",
-                  "tipo": "streaming",
+                  "tipo": "diretta",
                   "orario": "2026-12-27T23:30",
                   "fonte": "livesoccer"
                 },
                 {
-                  "nome": "LAB Channel",
+                  "nome": "fuboTV",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-27T23:30",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "FOX One",
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-27T23:30",
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 2P",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -4979,6 +4870,64 @@
                   ]
                 }
               ],
+              "fonte": "LiveSoccerTV"
+            },
+            {
+              "titolo": "Serie B: Cesena vs Pisa",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Cesena vs Pisa",
+              "inizio": "2026-12-29T03:30:00+01:00",
+              "data": "29/12/2026",
+              "ora": "03:30",
+              "canali": [
+                {
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-29T03:30",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T03:30",
+                  "fonte": "livesoccer"
+                }
+              ],
+              "canali_mondo": [],
+              "fonte": "LiveSoccerTV"
+            },
+            {
+              "titolo": "Serie B: Sampdoria vs Verona",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Sampdoria vs Verona",
+              "inizio": "2026-12-29T05:30:00+01:00",
+              "data": "29/12/2026",
+              "ora": "05:30",
+              "canali": [
+                {
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2026-12-29T05:30",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T05:30",
+                  "fonte": "livesoccer"
+                }
+              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             }
           ]
