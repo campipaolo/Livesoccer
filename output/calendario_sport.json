@@ -1,37 +1,16 @@
 {
-  "aggiornato": "2026-12-25T06:13:19+01:00",
+  "aggiornato": "2026-12-25T11:36:44+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/campipaolo/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 85,
+  "totale": 84,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 7,
+      "totale": 6,
       "eventi": [
-        {
-          "titolo": "[Basket] NBA: Golden State Warriors-Denver Nuggets",
-          "categoria": "Basket",
-          "sottocartella": "NBA",
-          "sport": "Basket",
-          "competizione": "NBA",
-          "evento": "Golden State Warriors-Denver Nuggets",
-          "inizio": "2026-12-25T04:30:00+01:00",
-          "data": "25/12/2026",
-          "ora": "04:30",
-          "canali": [
-            {
-              "nome": "Sky Sport 1",
-              "numero": "201",
-              "tipo": "diretta",
-              "orario": "2026-12-25T04:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
         {
           "titolo": "[Basket] NBA: New York Knicks-San Antonio Spurs",
           "categoria": "Basket",
@@ -5527,33 +5506,12 @@
     },
     {
       "nome": "Basket",
-      "totale": 28,
+      "totale": 27,
       "sottocartelle": [
         {
           "nome": "NBA",
-          "totale": 17,
+          "totale": 16,
           "eventi": [
-            {
-              "titolo": "NBA: Golden State Warriors-Denver Nuggets",
-              "categoria": "Basket",
-              "sottocartella": "NBA",
-              "sport": "Basket",
-              "competizione": "NBA",
-              "evento": "Golden State Warriors-Denver Nuggets",
-              "inizio": "2026-12-25T04:30:00+01:00",
-              "data": "25/12/2026",
-              "ora": "04:30",
-              "canali": [
-                {
-                  "nome": "Sky Sport 1",
-                  "numero": "201",
-                  "tipo": "diretta",
-                  "orario": "2026-12-25T04:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "NBA: New York Knicks-San Antonio Spurs",
               "categoria": "Basket",
