@@ -467,37 +467,6 @@
       "match_url": "https://www.livesoccertv.com/it/match/cesena-vs-pisa/8nh2y#5859146",
       "channels": [
         {
-          "name": "Fox Soccer Plus",
-          "url": "https://www.livesoccertv.com/it/channels/fox-soccer-plus/",
-          "stream": true
-        },
-        {
-          "name": "fuboTV",
-          "url": "https://www.livesoccertv.com/it/channels/fubo-tv/",
-          "stream": true
-        },
-        {
-          "name": "FOX One",
-          "url": "https://www.livesoccertv.com/it/channels/fox-one/",
-          "stream": false
-        }
-      ],
-      "canali_mondo": []
-    },
-    {
-      "id": "5859147",
-      "competition": "Serie B",
-      "home": "Sampdoria",
-      "away": "Verona",
-      "title": "Sampdoria vs Verona",
-      "kickoff": "2026-12-28T03:30:00+01:00",
-      "date": "2026-12-28",
-      "time": "03:30",
-      "status": "upcoming",
-      "score": "",
-      "match_url": "https://www.livesoccertv.com/it/match/sampdoria-vs-verona/4eg7m#5859147",
-      "channels": [
-        {
           "name": "DAZN Italia",
           "url": "",
           "stream": false
@@ -509,6 +478,12 @@
         }
       ],
       "canali_mondo": [
+        {
+          "paese": "Bielorussia",
+          "canali": [
+            "Sporttv"
+          ]
+        },
         {
           "paese": "Bosnia ed Erzegovina",
           "canali": [
@@ -532,7 +507,7 @@
         {
           "paese": "Israele",
           "canali": [
-            "5Stars"
+            "5 Live"
           ]
         },
         {
@@ -545,8 +520,8 @@
         {
           "paese": "Liechtenstein",
           "canali": [
-            "Blue Sport 3 Live",
-            "Blue Sport"
+            "Blue Sport",
+            "Blue Sport 2 Live"
           ]
         },
         {
@@ -587,8 +562,8 @@
         {
           "paese": "Svizzera",
           "canali": [
-            "Blue Sport 3 Live",
-            "Blue Sport"
+            "Blue Sport",
+            "Blue Sport 2 Live"
           ]
         },
         {
@@ -601,6 +576,32 @@
           ]
         }
       ]
+    },
+    {
+      "id": "5859147",
+      "competition": "Serie B",
+      "home": "Sampdoria",
+      "away": "Verona",
+      "title": "Sampdoria vs Verona",
+      "kickoff": "2026-12-28T03:30:00+01:00",
+      "date": "2026-12-28",
+      "time": "03:30",
+      "status": "upcoming",
+      "score": "",
+      "match_url": "https://www.livesoccertv.com/it/match/sampdoria-vs-verona/4eg7m#5859147",
+      "channels": [
+        {
+          "name": "DAZN Italia",
+          "url": "",
+          "stream": false
+        },
+        {
+          "name": "LAB Channel",
+          "url": "",
+          "stream": false
+        }
+      ],
+      "canali_mondo": []
     },
     {
       "id": "5859518",
@@ -626,93 +627,7 @@
           "stream": false
         }
       ],
-      "canali_mondo": [
-        {
-          "paese": "Bosnia ed Erzegovina",
-          "canali": [
-            "Moja TV",
-            "Arena Sport 2P",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Gran Bretagna",
-          "canali": [
-            "DCTV"
-          ]
-        },
-        {
-          "paese": "Irlanda",
-          "canali": [
-            "DCTV"
-          ]
-        },
-        {
-          "paese": "Israele",
-          "canali": [
-            "5 Live"
-          ]
-        },
-        {
-          "paese": "Italia",
-          "canali": [
-            "DAZN Italia",
-            "LAB Channel"
-          ]
-        },
-        {
-          "paese": "Liechtenstein",
-          "canali": [
-            "Blue Sport",
-            "Blue Sport 1 Live"
-          ]
-        },
-        {
-          "paese": "Macedonia",
-          "canali": [
-            "Arena Sport 2 Serbia",
-            "MaxTV Go",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Montenegro",
-          "canali": [
-            "Arena Sport 2 Serbia",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "San Marino",
-          "canali": [
-            "DAZN Italia",
-            "LAB Channel"
-          ]
-        },
-        {
-          "paese": "Serbia",
-          "canali": [
-            "Arena Sport 2 Serbia",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Svizzera",
-          "canali": [
-            "Blue Sport",
-            "Blue Sport 1 Live"
-          ]
-        },
-        {
-          "paese": "USA",
-          "canali": [
-            "Fox Soccer Plus",
-            "fuboTV",
-            "DCTV",
-            "FOX One"
-          ]
-        }
-      ]
+      "canali_mondo": []
     },
     {
       "id": "5859519",
@@ -852,13 +767,18 @@
       "match_url": "https://www.livesoccertv.com/it/match/sampdoria-vs-verona/4eg7m#5859520",
       "channels": [
         {
-          "name": "DAZN Italia",
-          "url": "",
-          "stream": false
+          "name": "Fox Soccer Plus",
+          "url": "https://www.livesoccertv.com/it/channels/fox-soccer-plus/",
+          "stream": true
         },
         {
-          "name": "LAB Channel",
-          "url": "",
+          "name": "fuboTV",
+          "url": "https://www.livesoccertv.com/it/channels/fubo-tv/",
+          "stream": true
+        },
+        {
+          "name": "FOX One",
+          "url": "https://www.livesoccertv.com/it/channels/fox-one/",
           "stream": false
         }
       ],
@@ -1000,7 +920,105 @@
           "stream": false
         }
       ],
-      "canali_mondo": []
+      "canali_mondo": [
+        {
+          "paese": "Bielorussia",
+          "canali": [
+            "Sporttv"
+          ]
+        },
+        {
+          "paese": "Bosnia ed Erzegovina",
+          "canali": [
+            "Moja TV",
+            "Arena Sport 2P",
+            "Arena Cloud"
+          ]
+        },
+        {
+          "paese": "Gran Bretagna",
+          "canali": [
+            "DCTV"
+          ]
+        },
+        {
+          "paese": "Irlanda",
+          "canali": [
+            "DCTV"
+          ]
+        },
+        {
+          "paese": "Israele",
+          "canali": [
+            "5 Live"
+          ]
+        },
+        {
+          "paese": "Italia",
+          "canali": [
+            "DAZN Italia",
+            "LAB Channel"
+          ]
+        },
+        {
+          "paese": "Liechtenstein",
+          "canali": [
+            "Blue Sport",
+            "Blue Sport 2 Live"
+          ]
+        },
+        {
+          "paese": "Macedonia",
+          "canali": [
+            "Arena Sport 2 Serbia",
+            "MaxTV Go",
+            "Arena Cloud"
+          ]
+        },
+        {
+          "paese": "Montenegro",
+          "canali": [
+            "Arena Sport 2 Serbia",
+            "Arena Cloud"
+          ]
+        },
+        {
+          "paese": "Russia",
+          "canali": [
+            "Телеканал Футбол"
+          ]
+        },
+        {
+          "paese": "San Marino",
+          "canali": [
+            "DAZN Italia",
+            "LAB Channel"
+          ]
+        },
+        {
+          "paese": "Serbia",
+          "canali": [
+            "Arena Sport 2 Serbia",
+            "Arena Cloud"
+          ]
+        },
+        {
+          "paese": "Svizzera",
+          "canali": [
+            "Blue Sport",
+            "Blue Sport 2 Live"
+          ]
+        },
+        {
+          "paese": "USA",
+          "canali": [
+            "Fox Soccer Plus",
+            "fuboTV",
+            "DCTV",
+            "FOX One"
+          ]
+        }
+      ]
     },
     {
       "id": "5860429",
@@ -1394,7 +1412,8 @@
           "paese": "Canada",
           "canali": [
             "DAZN Canada",
-            "fuboTV Canada"
+            "fuboTV Canada",
+            "Fubo Sports Network 2 Canada"
           ]
         },
         {
@@ -1808,6 +1827,12 @@
           "paese": "Polonia",
           "canali": [
             "Eleven Sports 3 Poland"
+          ]
+        },
+        {
+          "paese": "Portogallo",
+          "canali": [
+            "Sport TV1"
           ]
         },
         {
@@ -2370,7 +2395,8 @@
           "paese": "Canada",
           "canali": [
             "DAZN Canada",
-            "fuboTV Canada"
+            "fuboTV Canada",
+            "Fubo Sports Network 3 Canada"
           ]
         },
         {
@@ -2789,6 +2815,12 @@
           ]
         },
         {
+          "paese": "Portogallo",
+          "canali": [
+            "Sport TV1"
+          ]
+        },
+        {
           "paese": "Porto Rico",
           "canali": [
             "Peacock",
@@ -3134,7 +3166,8 @@
           "paese": "Canada",
           "canali": [
             "DAZN Canada",
-            "fuboTV Canada"
+            "fuboTV Canada",
+            "Fubo Sports Network 4 Canada"
           ]
         },
         {
@@ -3532,6 +3565,12 @@
           ]
         },
         {
+          "paese": "Portogallo",
+          "canali": [
+            "Sport TV4"
+          ]
+        },
+        {
           "paese": "Porto Rico",
           "canali": [
             "Peacock",
@@ -3876,7 +3915,8 @@
             "DAZN Canada",
             "TLN",
             "fuboTV Canada",
-            "VIVA"
+            "VIVA",
+            "Fubo Sports Network 5 Canada"
           ]
         },
         {
@@ -4296,6 +4336,12 @@
           ]
         },
         {
+          "paese": "Portogallo",
+          "canali": [
+            "Sport TV1"
+          ]
+        },
+        {
           "paese": "Porto Rico",
           "canali": [
             "Peacock",
@@ -4658,7 +4704,8 @@
             "DAZN Canada",
             "TLN",
             "fuboTV Canada",
-            "VIVA"
+            "VIVA",
+            "Fubo Sports Network 6 Canada"
           ]
         },
         {
@@ -5074,6 +5121,12 @@
           "paese": "Polonia",
           "canali": [
             "Eleven Sports 1 Poland"
+          ]
+        },
+        {
+          "paese": "Portogallo",
+          "canali": [
+            "Sport TV2"
           ]
         },
         {

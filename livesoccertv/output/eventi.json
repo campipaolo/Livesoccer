@@ -328,22 +328,16 @@
       "data": "2026-12-28",
       "ora": "01:30",
       "canali": [
-        "Fox Soccer Plus",
-        "fuboTV",
-        "FOX One"
-      ],
-      "canali_mondo": []
-    },
-    {
-      "competizione": "Serie B",
-      "titolo": "Sampdoria vs Verona",
-      "data": "2026-12-28",
-      "ora": "03:30",
-      "canali": [
         "DAZN Italia",
         "LAB Channel"
       ],
       "canali_mondo": [
+        {
+          "paese": "Bielorussia",
+          "canali": [
+            "Sporttv"
+          ]
+        },
         {
           "paese": "Bosnia ed Erzegovina",
           "canali": [
@@ -367,7 +361,7 @@
         {
           "paese": "Israele",
           "canali": [
-            "5Stars"
+            "5 Live"
           ]
         },
         {
@@ -380,8 +374,8 @@
         {
           "paese": "Liechtenstein",
           "canali": [
-            "Blue Sport 3 Live",
-            "Blue Sport"
+            "Blue Sport",
+            "Blue Sport 2 Live"
           ]
         },
         {
@@ -422,8 +416,8 @@
         {
           "paese": "Svizzera",
           "canali": [
-            "Blue Sport 3 Live",
-            "Blue Sport"
+            "Blue Sport",
+            "Blue Sport 2 Live"
           ]
         },
         {
@@ -439,6 +433,17 @@
     },
     {
       "competizione": "Serie B",
+      "titolo": "Sampdoria vs Verona",
+      "data": "2026-12-28",
+      "ora": "03:30",
+      "canali": [
+        "DAZN Italia",
+        "LAB Channel"
+      ],
+      "canali_mondo": []
+    },
+    {
+      "competizione": "Serie B",
       "titolo": "Modena vs Palermo",
       "data": "2026-12-29",
       "ora": "01:30",
@@ -446,93 +451,7 @@
         "DAZN Italia",
         "LAB Channel"
       ],
-      "canali_mondo": [
-        {
-          "paese": "Bosnia ed Erzegovina",
-          "canali": [
-            "Moja TV",
-            "Arena Sport 2P",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Gran Bretagna",
-          "canali": [
-            "DCTV"
-          ]
-        },
-        {
-          "paese": "Irlanda",
-          "canali": [
-            "DCTV"
-          ]
-        },
-        {
-          "paese": "Israele",
-          "canali": [
-            "5 Live"
-          ]
-        },
-        {
-          "paese": "Italia",
-          "canali": [
-            "DAZN Italia",
-            "LAB Channel"
-          ]
-        },
-        {
-          "paese": "Liechtenstein",
-          "canali": [
-            "Blue Sport",
-            "Blue Sport 1 Live"
-          ]
-        },
-        {
-          "paese": "Macedonia",
-          "canali": [
-            "Arena Sport 2 Serbia",
-            "MaxTV Go",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Montenegro",
-          "canali": [
-            "Arena Sport 2 Serbia",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "San Marino",
-          "canali": [
-            "DAZN Italia",
-            "LAB Channel"
-          ]
-        },
-        {
-          "paese": "Serbia",
-          "canali": [
-            "Arena Sport 2 Serbia",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Svizzera",
-          "canali": [
-            "Blue Sport",
-            "Blue Sport 1 Live"
-          ]
-        },
-        {
-          "paese": "USA",
-          "canali": [
-            "Fox Soccer Plus",
-            "fuboTV",
-            "DCTV",
-            "FOX One"
-          ]
-        }
-      ]
+      "canali_mondo": []
     },
     {
       "competizione": "Serie B",
@@ -649,8 +568,9 @@
       "data": "2026-12-29",
       "ora": "05:30",
       "canali": [
-        "DAZN Italia",
-        "LAB Channel"
+        "Fox Soccer Plus",
+        "fuboTV",
+        "FOX One"
       ],
       "canali_mondo": []
     },
@@ -760,7 +680,105 @@
         "DAZN Italia",
         "LAB Channel"
       ],
-      "canali_mondo": []
+      "canali_mondo": [
+        {
+          "paese": "Bielorussia",
+          "canali": [
+            "Sporttv"
+          ]
+        },
+        {
+          "paese": "Bosnia ed Erzegovina",
+          "canali": [
+            "Moja TV",
+            "Arena Sport 2P",
+            "Arena Cloud"
+          ]
+        },
+        {
+          "paese": "Gran Bretagna",
+          "canali": [
+            "DCTV"
+          ]
+        },
+        {
+          "paese": "Irlanda",
+          "canali": [
+            "DCTV"
+          ]
+        },
+        {
+          "paese": "Israele",
+          "canali": [
+            "5 Live"
+          ]
+        },
+        {
+          "paese": "Italia",
+          "canali": [
+            "DAZN Italia",
+            "LAB Channel"
+          ]
+        },
+        {
+          "paese": "Liechtenstein",
+          "canali": [
+            "Blue Sport",
+            "Blue Sport 2 Live"
+          ]
+        },
+        {
+          "paese": "Macedonia",
+          "canali": [
+            "Arena Sport 2 Serbia",
+            "MaxTV Go",
+            "Arena Cloud"
+          ]
+        },
+        {
+          "paese": "Montenegro",
+          "canali": [
+            "Arena Sport 2 Serbia",
+            "Arena Cloud"
+          ]
+        },
+        {
+          "paese": "Russia",
+          "canali": [
+            "Телеканал Футбол"
+          ]
+        },
+        {
+          "paese": "San Marino",
+          "canali": [
+            "DAZN Italia",
+            "LAB Channel"
+          ]
+        },
+        {
+          "paese": "Serbia",
+          "canali": [
+            "Arena Sport 2 Serbia",
+            "Arena Cloud"
+          ]
+        },
+        {
+          "paese": "Svizzera",
+          "canali": [
+            "Blue Sport",
+            "Blue Sport 2 Live"
+          ]
+        },
+        {
+          "paese": "USA",
+          "canali": [
+            "Fox Soccer Plus",
+            "fuboTV",
+            "DCTV",
+            "FOX One"
+          ]
+        }
+      ]
     },
     {
       "competizione": "Serie B",
@@ -1109,7 +1127,8 @@
           "paese": "Canada",
           "canali": [
             "DAZN Canada",
-            "fuboTV Canada"
+            "fuboTV Canada",
+            "Fubo Sports Network 2 Canada"
           ]
         },
         {
@@ -1523,6 +1542,12 @@
           "paese": "Polonia",
           "canali": [
             "Eleven Sports 3 Poland"
+          ]
+        },
+        {
+          "paese": "Portogallo",
+          "canali": [
+            "Sport TV1"
           ]
         },
         {
@@ -1995,7 +2020,8 @@
           "paese": "Canada",
           "canali": [
             "DAZN Canada",
-            "fuboTV Canada"
+            "fuboTV Canada",
+            "Fubo Sports Network 3 Canada"
           ]
         },
         {
@@ -2414,6 +2440,12 @@
           ]
         },
         {
+          "paese": "Portogallo",
+          "canali": [
+            "Sport TV1"
+          ]
+        },
+        {
           "paese": "Porto Rico",
           "canali": [
             "Peacock",
@@ -2740,7 +2772,8 @@
           "paese": "Canada",
           "canali": [
             "DAZN Canada",
-            "fuboTV Canada"
+            "fuboTV Canada",
+            "Fubo Sports Network 4 Canada"
           ]
         },
         {
@@ -3138,6 +3171,12 @@
           ]
         },
         {
+          "paese": "Portogallo",
+          "canali": [
+            "Sport TV4"
+          ]
+        },
+        {
           "paese": "Porto Rico",
           "canali": [
             "Peacock",
@@ -3467,7 +3506,8 @@
             "DAZN Canada",
             "TLN",
             "fuboTV Canada",
-            "VIVA"
+            "VIVA",
+            "Fubo Sports Network 5 Canada"
           ]
         },
         {
@@ -3887,6 +3927,12 @@
           ]
         },
         {
+          "paese": "Portogallo",
+          "canali": [
+            "Sport TV1"
+          ]
+        },
+        {
           "paese": "Porto Rico",
           "canali": [
             "Peacock",
@@ -4230,7 +4276,8 @@
             "DAZN Canada",
             "TLN",
             "fuboTV Canada",
-            "VIVA"
+            "VIVA",
+            "Fubo Sports Network 6 Canada"
           ]
         },
         {
@@ -4646,6 +4693,12 @@
           "paese": "Polonia",
           "canali": [
             "Eleven Sports 1 Poland"
+          ]
+        },
+        {
+          "paese": "Portogallo",
+          "canali": [
+            "Sport TV2"
           ]
         },
         {
