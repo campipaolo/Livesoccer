@@ -1,5 +1,5 @@
 {
-  "aggiornato": "2026-12-27T02:15:57+01:00",
+  "aggiornato": "2026-12-27T09:21:19+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/campipaolo/Livesoccer/master/livesoccertv/output/eventi.json",
@@ -927,6 +927,12 @@
                   ]
                 },
                 {
+                  "paese": "Australia",
+                  "canali": [
+                    "beIN SPORTS 3"
+                  ]
+                },
+                {
                   "paese": "Austria",
                   "canali": [
                     "DAZN Austria"
@@ -1050,7 +1056,8 @@
                 {
                   "paese": "Croazia",
                   "canali": [
-                    "Arena Sport 2 Croatia"
+                    "Arena Sport 2 Croatia",
+                    "MAXtv To Go"
                   ]
                 },
                 {
@@ -1177,6 +1184,7 @@
                 {
                   "paese": "Hong Kong",
                   "canali": [
+                    "beIN Sports 1 Hong Kong",
                     "beIN Sports Connect Hong Kong",
                     "M Plus Live"
                   ]
@@ -1413,13 +1421,15 @@
                 {
                   "paese": "Polonia",
                   "canali": [
+                    "Canal+",
                     "Eleven Sports 3 Poland"
                   ]
                 },
                 {
                   "paese": "Portogallo",
                   "canali": [
-                    "Sport TV1"
+                    "Sport TV1",
+                    "Sport TV Multiscreen"
                   ]
                 },
                 {
@@ -1714,6 +1724,12 @@
                   ]
                 },
                 {
+                  "paese": "Australia",
+                  "canali": [
+                    "beIN SPORTS 3"
+                  ]
+                },
+                {
                   "paese": "Austria",
                   "canali": [
                     "DAZN Austria"
@@ -1838,7 +1854,8 @@
                 {
                   "paese": "Croazia",
                   "canali": [
-                    "Arena Sport 3 Croatia"
+                    "Arena Sport 3 Croatia",
+                    "MAXtv To Go"
                   ]
                 },
                 {
@@ -1973,6 +1990,7 @@
                 {
                   "paese": "Hong Kong",
                   "canali": [
+                    "beIN Sports 1 Hong Kong",
                     "beIN Sports Connect Hong Kong",
                     "M Plus Live"
                   ]
@@ -2203,13 +2221,15 @@
                 {
                   "paese": "Polonia",
                   "canali": [
-                    "Eleven Sports 2 Poland"
+                    "Eleven Sports 2 Poland",
+                    "Canal+"
                   ]
                 },
                 {
                   "paese": "Portogallo",
                   "canali": [
-                    "Sport TV1"
+                    "Sport TV1",
+                    "Sport TV Multiscreen"
                   ]
                 },
                 {
@@ -2437,9 +2457,23 @@
                   "fonte": "livesoccer"
                 },
                 {
+                  "nome": "SKY Go Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2027-01-02T15:00",
+                  "fonte": "livesoccer"
+                },
+                {
                   "nome": "Sky Sport Calcio",
                   "numero": "",
                   "tipo": "diretta",
+                  "orario": "2027-01-02T15:00",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "NOW TV",
+                  "numero": "",
+                  "tipo": "streaming",
                   "orario": "2027-01-02T15:00",
                   "fonte": "livesoccer"
                 },
@@ -2501,6 +2535,12 @@
                   "paese": "Aruba",
                   "canali": [
                     "Disney+ Premium Caribbean"
+                  ]
+                },
+                {
+                  "paese": "Australia",
+                  "canali": [
+                    "beIN Sports Connect"
                   ]
                 },
                 {
@@ -2621,6 +2661,7 @@
                 {
                   "paese": "Croazia",
                   "canali": [
+                    "MAXtv To Go",
                     "Arena Sport 6 Croatia"
                   ]
                 },
@@ -2742,6 +2783,7 @@
                   "paese": "Hong Kong",
                   "canali": [
                     "beIN Sports Connect Hong Kong",
+                    "beIN Sports 3 Hong Kong",
                     "M Plus Live"
                   ]
                 },
@@ -2789,7 +2831,9 @@
                   "canali": [
                     "DAZN Italia",
                     "Sky Sport 251",
-                    "Sky Sport Calcio"
+                    "SKY Go Italia",
+                    "Sky Sport Calcio",
+                    "NOW TV"
                   ]
                 },
                 {
@@ -2965,13 +3009,15 @@
                 {
                   "paese": "Polonia",
                   "canali": [
+                    "Canal+",
                     "Eleven Sports 3 Poland"
                   ]
                 },
                 {
                   "paese": "Portogallo",
                   "canali": [
-                    "Sport TV4"
+                    "Sport TV4",
+                    "Sport TV Multiscreen"
                   ]
                 },
                 {
@@ -3018,7 +3064,9 @@
                   "canali": [
                     "DAZN Italia",
                     "Sky Sport 251",
-                    "Sky Sport Calcio"
+                    "SKY Go Italia",
+                    "Sky Sport Calcio",
+                    "NOW TV"
                   ]
                 },
                 {
@@ -3255,6 +3303,12 @@
                   ]
                 },
                 {
+                  "paese": "Australia",
+                  "canali": [
+                    "beIN SPORTS 3"
+                  ]
+                },
+                {
                   "paese": "Austria",
                   "canali": [
                     "DAZN Austria"
@@ -3380,7 +3434,8 @@
                 {
                   "paese": "Croazia",
                   "canali": [
-                    "Arena Sport 2 Croatia"
+                    "Arena Sport 2 Croatia",
+                    "MAXtv To Go"
                   ]
                 },
                 {
@@ -3515,6 +3570,7 @@
                 {
                   "paese": "Hong Kong",
                   "canali": [
+                    "beIN Sports 1 Hong Kong",
                     "beIN Sports Connect Hong Kong",
                     "M Plus Live"
                   ]
@@ -3746,13 +3802,15 @@
                 {
                   "paese": "Polonia",
                   "canali": [
-                    "Eleven Sports 1 Poland"
+                    "Eleven Sports 1 Poland",
+                    "Canal+"
                   ]
                 },
                 {
                   "paese": "Portogallo",
                   "canali": [
-                    "Sport TV1"
+                    "Sport TV1",
+                    "Sport TV Multiscreen"
                   ]
                 },
                 {
@@ -3987,9 +4045,23 @@
                   "fonte": "livesoccer"
                 },
                 {
+                  "nome": "SKY Go Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2027-01-02T20:45",
+                  "fonte": "livesoccer"
+                },
+                {
                   "nome": "Sky Sport Calcio",
                   "numero": "",
                   "tipo": "diretta",
+                  "orario": "2027-01-02T20:45",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "NOW TV",
+                  "numero": "",
+                  "tipo": "streaming",
                   "orario": "2027-01-02T20:45",
                   "fonte": "livesoccer"
                 },
@@ -4059,6 +4131,12 @@
                   "paese": "Aruba",
                   "canali": [
                     "Disney+ Premium Caribbean"
+                  ]
+                },
+                {
+                  "paese": "Australia",
+                  "canali": [
+                    "beIN SPORTS 3"
                   ]
                 },
                 {
@@ -4188,7 +4266,8 @@
                 {
                   "paese": "Croazia",
                   "canali": [
-                    "Arena Sport 1 Croatia"
+                    "Arena Sport 1 Croatia",
+                    "MAXtv To Go"
                   ]
                 },
                 {
@@ -4319,6 +4398,7 @@
                 {
                   "paese": "Hong Kong",
                   "canali": [
+                    "beIN Sports 1 Hong Kong",
                     "beIN Sports Connect Hong Kong",
                     "M Plus Live"
                   ]
@@ -4369,7 +4449,9 @@
                   "canali": [
                     "DAZN Italia",
                     "Sky Sport 251",
-                    "Sky Sport Calcio"
+                    "SKY Go Italia",
+                    "Sky Sport Calcio",
+                    "NOW TV"
                   ]
                 },
                 {
@@ -4553,13 +4635,15 @@
                 {
                   "paese": "Polonia",
                   "canali": [
-                    "Eleven Sports 1 Poland"
+                    "Eleven Sports 1 Poland",
+                    "Canal+"
                   ]
                 },
                 {
                   "paese": "Portogallo",
                   "canali": [
-                    "Sport TV2"
+                    "Sport TV2",
+                    "Sport TV Multiscreen"
                   ]
                 },
                 {
@@ -4608,7 +4692,9 @@
                   "canali": [
                     "DAZN Italia",
                     "Sky Sport 251",
-                    "Sky Sport Calcio"
+                    "SKY Go Italia",
+                    "Sky Sport Calcio",
+                    "NOW TV"
                   ]
                 },
                 {
@@ -4650,7 +4736,8 @@
                 {
                   "paese": "Spagna",
                   "canali": [
-                    "DAZN Spain"
+                    "DAZN Spain",
+                    "Vamos"
                   ]
                 },
                 {
@@ -5496,14 +5583,21 @@
               "ora": "01:30",
               "canali": [
                 {
-                  "nome": "DAZN Italia",
+                  "nome": "Fox Soccer Plus",
                   "numero": "",
-                  "tipo": "streaming",
+                  "tipo": "diretta",
                   "orario": "2026-12-29T01:30",
                   "fonte": "livesoccer"
                 },
                 {
-                  "nome": "LAB Channel",
+                  "nome": "fuboTV",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-29T01:30",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "FOX One",
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-29T01:30",
@@ -5539,105 +5633,7 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Bielorussia",
-                  "canali": [
-                    "Sporttv"
-                  ]
-                },
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 2P",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5 Live"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 2 Live"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "MaxTV Go",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Телеканал Футбол"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 2 Live"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -5652,21 +5648,14 @@
               "ora": "05:30",
               "canali": [
                 {
-                  "nome": "Fox Soccer Plus",
+                  "nome": "DAZN Italia",
                   "numero": "",
-                  "tipo": "diretta",
+                  "tipo": "streaming",
                   "orario": "2026-12-29T05:30",
                   "fonte": "livesoccer"
                 },
                 {
-                  "nome": "fuboTV",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-29T05:30",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "FOX One",
+                  "nome": "LAB Channel",
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-29T05:30",
@@ -5702,93 +5691,7 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 2P",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5 Live"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 1 Live"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "MaxTV Go",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 1 Live"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -5944,99 +5847,7 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 2P",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5Stars"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport 3 Live",
-                    "Blue Sport"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "MaxTV Go",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Телеканал Футбол"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport 3 Live",
-                    "Blue Sport"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -6065,105 +5876,7 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Bielorussia",
-                  "canali": [
-                    "Sporttv"
-                  ]
-                },
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 2P",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5 Live"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 2 Live"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "MaxTV Go",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Телеканал Футбол"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 2 Live"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             }
           ]
