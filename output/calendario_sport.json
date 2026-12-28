@@ -1,109 +1,12 @@
 {
-  "aggiornato": "2026-12-28T08:57:37+01:00",
+  "aggiornato": "2026-12-28T19:42:01+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/campipaolo/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 93,
+  "totale": 92,
   "cartelle": [
-    {
-      "nome": "Oggi",
-      "totale": 3,
-      "eventi": [
-        {
-          "titolo": "[Altri sport] Coppa del Mondo – Gosau: Slalom Gigante F (1a manche): 1a manche",
-          "categoria": "Altri sport",
-          "sottocartella": "Sci alpino",
-          "sport": "Sci alpino",
-          "competizione": "Coppa del Mondo – Gosau",
-          "evento": "Slalom Gigante F (1a manche): 1a manche",
-          "inizio": "2026-12-28T10:00:00+01:00",
-          "data": "28/12/2026",
-          "ora": "10:00",
-          "canali": [
-            {
-              "nome": "Eurosport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-28T10:00",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "HBO Max",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-28T10:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Altri sport] Coppa del Mondo: Bormio. Discesa Libera M",
-          "categoria": "Altri sport",
-          "sottocartella": "Sci alpino",
-          "sport": "Sci alpino",
-          "competizione": "Coppa del Mondo",
-          "evento": "Bormio. Discesa Libera M",
-          "inizio": "2026-12-28T11:30:00+01:00",
-          "data": "28/12/2026",
-          "ora": "11:30",
-          "canali": [
-            {
-              "nome": "Eurosport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-28T11:30",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "HBO Max",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-28T11:30",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "Rai 2",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-28T11:30",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        },
-        {
-          "titolo": "[Altri sport] Coppa del Mondo – Gosau: Slalom Gigante F (2a manche): 2a manche",
-          "categoria": "Altri sport",
-          "sottocartella": "Sci alpino",
-          "sport": "Sci alpino",
-          "competizione": "Coppa del Mondo – Gosau",
-          "evento": "Slalom Gigante F (2a manche): 2a manche",
-          "inizio": "2026-12-28T13:00:00+01:00",
-          "data": "28/12/2026",
-          "ora": "13:00",
-          "canali": [
-            {
-              "nome": "Eurosport",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-28T13:00",
-              "fonte": "virgilio"
-            },
-            {
-              "nome": "HBO Max",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-28T13:00",
-              "fonte": "virgilio"
-            }
-          ],
-          "fonte": "Virgilio Sport"
-        }
-      ]
-    },
     {
       "nome": "Motori",
       "totale": 6,
@@ -208,7 +111,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 52,
+      "totale": 54,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -303,7 +206,8 @@
                 {
                   "paese": "Australia",
                   "canali": [
-                    "beIN SPORTS 3"
+                    "beIN SPORTS 3",
+                    "beIN Sports Connect"
                   ]
                 },
                 {
@@ -358,6 +262,12 @@
                   ]
                 },
                 {
+                  "paese": "Bosnia ed Erzegovina",
+                  "canali": [
+                    "Arena Sport 2P"
+                  ]
+                },
+                {
                   "paese": "Brasile",
                   "canali": [
                     "Disney+ Premium Brazil"
@@ -367,6 +277,12 @@
                   "paese": "Isole Vergini britanniche",
                   "canali": [
                     "Disney+ Premium Caribbean"
+                  ]
+                },
+                {
+                  "paese": "Brunei",
+                  "canali": [
+                    "Astro Go"
                   ]
                 },
                 {
@@ -558,6 +474,7 @@
                 {
                   "paese": "Hong Kong",
                   "canali": [
+                    "Now Player",
                     "beIN Sports 1 Hong Kong",
                     "beIN Sports Connect Hong Kong",
                     "M Plus Live"
@@ -585,6 +502,12 @@
                   "paese": "Indonesia",
                   "canali": [
                     "Vidio"
+                  ]
+                },
+                {
+                  "paese": "Internazionale",
+                  "canali": [
+                    "DAZN International"
                   ]
                 },
                 {
@@ -636,6 +559,13 @@
                   ]
                 },
                 {
+                  "paese": "Corea del Sud",
+                  "canali": [
+                    "SPOTV NOW",
+                    "SPOTV Prime"
+                  ]
+                },
+                {
                   "paese": "Kosovo",
                   "canali": [
                     "Tring Sport 1",
@@ -678,9 +608,22 @@
                   ]
                 },
                 {
+                  "paese": "Malesia",
+                  "canali": [
+                    "Astro Go",
+                    "Astro Football"
+                  ]
+                },
+                {
                   "paese": "Maldive",
                   "canali": [
                     "ZEE5"
+                  ]
+                },
+                {
+                  "paese": "Malta",
+                  "canali": [
+                    "TSN3 Malta"
                   ]
                 },
                 {
@@ -737,6 +680,7 @@
                 {
                   "paese": "Paesi Bassi",
                   "canali": [
+                    "Ziggo Go",
                     "Ziggo Sport 2"
                   ]
                 },
@@ -817,7 +761,8 @@
                   "canali": [
                     "Peacock",
                     "UNIVERSO",
-                    "Disney+ Premium Caribbean"
+                    "Disney+ Premium Caribbean",
+                    "NAICOM"
                   ]
                 },
                 {
@@ -829,8 +774,15 @@
                   ]
                 },
                 {
+                  "paese": "Romania",
+                  "canali": [
+                    "Digi Sport 1 Romania"
+                  ]
+                },
+                {
                   "paese": "Russia",
                   "canali": [
+                    "Sportbox.ru",
                     "Матч! Футбол 1",
                     "matchtv.ru"
                   ]
@@ -963,6 +915,12 @@
                   ]
                 },
                 {
+                  "paese": "Thailandia",
+                  "canali": [
+                    "True Premier Football HD 3"
+                  ]
+                },
+                {
                   "paese": "Trinidad e Tobago",
                   "canali": [
                     "Disney+ Premium Caribbean"
@@ -1007,6 +965,7 @@
                   "paese": "USA",
                   "canali": [
                     "Paramount+",
+                    "fuboTV",
                     "Peacock",
                     "UNIVERSO"
                   ]
@@ -1122,7 +1081,8 @@
                 {
                   "paese": "Australia",
                   "canali": [
-                    "beIN SPORTS 3"
+                    "beIN SPORTS 3",
+                    "beIN Sports Connect"
                   ]
                 },
                 {
@@ -1177,6 +1137,12 @@
                   ]
                 },
                 {
+                  "paese": "Bosnia ed Erzegovina",
+                  "canali": [
+                    "Arena Sport 2P"
+                  ]
+                },
+                {
                   "paese": "Brasile",
                   "canali": [
                     "Disney+ Premium Brazil",
@@ -1187,6 +1153,12 @@
                   "paese": "Isole Vergini britanniche",
                   "canali": [
                     "Disney+ Premium Caribbean"
+                  ]
+                },
+                {
+                  "paese": "Brunei",
+                  "canali": [
+                    "Astro Go"
                   ]
                 },
                 {
@@ -1386,6 +1358,7 @@
                 {
                   "paese": "Hong Kong",
                   "canali": [
+                    "Now Player",
                     "beIN Sports 1 Hong Kong",
                     "beIN Sports Connect Hong Kong",
                     "M Plus Live"
@@ -1413,6 +1386,12 @@
                   "paese": "Indonesia",
                   "canali": [
                     "Vidio"
+                  ]
+                },
+                {
+                  "paese": "Internazionale",
+                  "canali": [
+                    "DAZN International"
                   ]
                 },
                 {
@@ -1470,6 +1449,13 @@
                   ]
                 },
                 {
+                  "paese": "Corea del Sud",
+                  "canali": [
+                    "SPOTV NOW",
+                    "SPOTV Prime"
+                  ]
+                },
+                {
                   "paese": "Kuwait",
                   "canali": [
                     "STARZPLAY",
@@ -1505,9 +1491,22 @@
                   ]
                 },
                 {
+                  "paese": "Malesia",
+                  "canali": [
+                    "Astro Go",
+                    "Astro Football"
+                  ]
+                },
+                {
                   "paese": "Maldive",
                   "canali": [
                     "ZEE5"
+                  ]
+                },
+                {
+                  "paese": "Malta",
+                  "canali": [
+                    "TSN3 Malta"
                   ]
                 },
                 {
@@ -1565,6 +1564,7 @@
                 {
                   "paese": "Paesi Bassi",
                   "canali": [
+                    "Ziggo Go",
                     "Ziggo Sport 2"
                   ]
                 },
@@ -1645,7 +1645,8 @@
                   "canali": [
                     "Peacock",
                     "UNIVERSO",
-                    "Disney+ Premium Caribbean"
+                    "Disney+ Premium Caribbean",
+                    "NAICOM"
                   ]
                 },
                 {
@@ -1657,8 +1658,15 @@
                   ]
                 },
                 {
+                  "paese": "Romania",
+                  "canali": [
+                    "Digi Sport 1 Romania"
+                  ]
+                },
+                {
                   "paese": "Russia",
                   "canali": [
+                    "Sportbox.ru",
                     "Матч! Футбол 1",
                     "matchtv.ru"
                   ]
@@ -1784,6 +1792,12 @@
                   ]
                 },
                 {
+                  "paese": "Thailandia",
+                  "canali": [
+                    "True Premier Football HD 3"
+                  ]
+                },
+                {
                   "paese": "Trinidad e Tobago",
                   "canali": [
                     "Disney+ Premium Caribbean"
@@ -1828,6 +1842,7 @@
                   "paese": "USA",
                   "canali": [
                     "Paramount+",
+                    "fuboTV",
                     "Peacock",
                     "UNIVERSO"
                   ]
@@ -2019,6 +2034,12 @@
                   ]
                 },
                 {
+                  "paese": "Bosnia ed Erzegovina",
+                  "canali": [
+                    "Arena Sport 5P"
+                  ]
+                },
+                {
                   "paese": "Brasile",
                   "canali": [
                     "ESPN2 Brazil",
@@ -2029,6 +2050,12 @@
                   "paese": "Isole Vergini britanniche",
                   "canali": [
                     "Disney+ Premium Caribbean"
+                  ]
+                },
+                {
+                  "paese": "Brunei",
+                  "canali": [
+                    "Astro Go"
                   ]
                 },
                 {
@@ -2231,6 +2258,12 @@
                   ]
                 },
                 {
+                  "paese": "Internazionale",
+                  "canali": [
+                    "DAZN International"
+                  ]
+                },
+                {
                   "paese": "Iran",
                   "canali": [
                     "Thmanyah"
@@ -2282,6 +2315,13 @@
                   ]
                 },
                 {
+                  "paese": "Corea del Sud",
+                  "canali": [
+                    "SPOTV NOW",
+                    "SPOTV Prime 2"
+                  ]
+                },
+                {
                   "paese": "Kuwait",
                   "canali": [
                     "STARZPLAY",
@@ -2317,9 +2357,22 @@
                   ]
                 },
                 {
+                  "paese": "Malesia",
+                  "canali": [
+                    "Astro Go",
+                    "Astro Stadium"
+                  ]
+                },
+                {
                   "paese": "Maldive",
                   "canali": [
                     "ZEE5"
+                  ]
+                },
+                {
+                  "paese": "Malta",
+                  "canali": [
+                    "TSN6 Malta"
                   ]
                 },
                 {
@@ -2461,8 +2514,15 @@
                   ]
                 },
                 {
+                  "paese": "Romania",
+                  "canali": [
+                    "Digi Sport 3 Romania"
+                  ]
+                },
+                {
                   "paese": "Russia",
                   "canali": [
+                    "Sportbox.ru",
                     "Матч! Футбол 3",
                     "matchtv.ru"
                   ]
@@ -2576,6 +2636,12 @@
                     "STARZPLAY",
                     "Shasha",
                     "Thmanyah"
+                  ]
+                },
+                {
+                  "paese": "Thailandia",
+                  "canali": [
+                    "True Premier Football HD 4"
                   ]
                 },
                 {
@@ -2738,7 +2804,8 @@
                 {
                   "paese": "Australia",
                   "canali": [
-                    "beIN SPORTS 3"
+                    "beIN SPORTS 3",
+                    "beIN Sports Connect"
                   ]
                 },
                 {
@@ -2793,6 +2860,12 @@
                   ]
                 },
                 {
+                  "paese": "Bosnia ed Erzegovina",
+                  "canali": [
+                    "Arena Sport 2P"
+                  ]
+                },
+                {
                   "paese": "Brasile",
                   "canali": [
                     "Disney+ Premium Brazil"
@@ -2802,6 +2875,12 @@
                   "paese": "Isole Vergini britanniche",
                   "canali": [
                     "Disney+ Premium Caribbean"
+                  ]
+                },
+                {
+                  "paese": "Brunei",
+                  "canali": [
+                    "Astro Go"
                   ]
                 },
                 {
@@ -3003,6 +3082,7 @@
                 {
                   "paese": "Hong Kong",
                   "canali": [
+                    "Now Player",
                     "beIN Sports 1 Hong Kong",
                     "beIN Sports Connect Hong Kong",
                     "M Plus Live"
@@ -3030,6 +3110,12 @@
                   "paese": "Indonesia",
                   "canali": [
                     "Vidio"
+                  ]
+                },
+                {
+                  "paese": "Internazionale",
+                  "canali": [
+                    "DAZN International"
                   ]
                 },
                 {
@@ -3087,6 +3173,13 @@
                   ]
                 },
                 {
+                  "paese": "Corea del Sud",
+                  "canali": [
+                    "SPOTV NOW",
+                    "SPOTV Prime"
+                  ]
+                },
+                {
                   "paese": "Kosovo",
                   "canali": [
                     "Tring Sport 1",
@@ -3129,9 +3222,22 @@
                   ]
                 },
                 {
+                  "paese": "Malesia",
+                  "canali": [
+                    "Astro Go",
+                    "Astro Football"
+                  ]
+                },
+                {
                   "paese": "Maldive",
                   "canali": [
                     "ZEE5"
+                  ]
+                },
+                {
+                  "paese": "Malta",
+                  "canali": [
+                    "TSN3 Malta"
                   ]
                 },
                 {
@@ -3189,6 +3295,7 @@
                 {
                   "paese": "Paesi Bassi",
                   "canali": [
+                    "Ziggo Go",
                     "Ziggo Sport"
                   ]
                 },
@@ -3269,7 +3376,8 @@
                   "canali": [
                     "Peacock",
                     "Telemundo",
-                    "Disney+ Premium Caribbean"
+                    "Disney+ Premium Caribbean",
+                    "NAICOM"
                   ]
                 },
                 {
@@ -3281,8 +3389,15 @@
                   ]
                 },
                 {
+                  "paese": "Romania",
+                  "canali": [
+                    "Digi Sport 1 Romania"
+                  ]
+                },
+                {
                   "paese": "Russia",
                   "canali": [
+                    "Sportbox.ru",
                     "Матч! Футбол 1",
                     "matchtv.ru"
                   ]
@@ -3415,6 +3530,12 @@
                   ]
                 },
                 {
+                  "paese": "Thailandia",
+                  "canali": [
+                    "True Premier Football HD 3"
+                  ]
+                },
+                {
                   "paese": "Trinidad e Tobago",
                   "canali": [
                     "Disney+ Premium Caribbean"
@@ -3459,6 +3580,7 @@
                   "paese": "USA",
                   "canali": [
                     "Paramount+",
+                    "fuboTV",
                     "Peacock",
                     "Telemundo"
                   ]
@@ -3603,7 +3725,8 @@
                 {
                   "paese": "Australia",
                   "canali": [
-                    "beIN SPORTS 3"
+                    "beIN SPORTS 3",
+                    "beIN Sports Connect"
                   ]
                 },
                 {
@@ -3658,6 +3781,12 @@
                   ]
                 },
                 {
+                  "paese": "Bosnia ed Erzegovina",
+                  "canali": [
+                    "Arena Sport 2P"
+                  ]
+                },
+                {
                   "paese": "Brasile",
                   "canali": [
                     "Disney+ Premium Brazil",
@@ -3668,6 +3797,12 @@
                   "paese": "Isole Vergini britanniche",
                   "canali": [
                     "Disney+ Premium Caribbean"
+                  ]
+                },
+                {
+                  "paese": "Brunei",
+                  "canali": [
+                    "Astro Go"
                   ]
                 },
                 {
@@ -3715,7 +3850,8 @@
                 {
                   "paese": "Taipei cinese",
                   "canali": [
-                    "eltaott.tv"
+                    "eltaott.tv",
+                    "ELTA Sports 2"
                   ]
                 },
                 {
@@ -3865,6 +4001,7 @@
                 {
                   "paese": "Hong Kong",
                   "canali": [
+                    "Now Player",
                     "beIN Sports 1 Hong Kong",
                     "beIN Sports Connect Hong Kong",
                     "M Plus Live"
@@ -3892,6 +4029,12 @@
                   "paese": "Indonesia",
                   "canali": [
                     "Vidio"
+                  ]
+                },
+                {
+                  "paese": "Internazionale",
+                  "canali": [
+                    "DAZN International"
                   ]
                 },
                 {
@@ -3954,6 +4097,13 @@
                   ]
                 },
                 {
+                  "paese": "Corea del Sud",
+                  "canali": [
+                    "SPOTV NOW",
+                    "SPOTV Prime"
+                  ]
+                },
+                {
                   "paese": "Kosovo",
                   "canali": [
                     "Tring Sport 1",
@@ -3996,9 +4146,22 @@
                   ]
                 },
                 {
+                  "paese": "Malesia",
+                  "canali": [
+                    "Astro Go",
+                    "Astro Football"
+                  ]
+                },
+                {
                   "paese": "Maldive",
                   "canali": [
                     "ZEE5"
+                  ]
+                },
+                {
+                  "paese": "Malta",
+                  "canali": [
+                    "TSN3 Malta"
                   ]
                 },
                 {
@@ -4056,6 +4219,7 @@
                 {
                   "paese": "Paesi Bassi",
                   "canali": [
+                    "Ziggo Go",
                     "Ziggo Sport 2"
                   ]
                 },
@@ -4150,8 +4314,15 @@
                   ]
                 },
                 {
+                  "paese": "Romania",
+                  "canali": [
+                    "Digi Sport 2 Romania"
+                  ]
+                },
+                {
                   "paese": "Russia",
                   "canali": [
+                    "Sportbox.ru",
                     "Матч! Футбол 1",
                     "matchtv.ru"
                   ]
@@ -4236,6 +4407,7 @@
                   "paese": "Spagna",
                   "canali": [
                     "DAZN Spain",
+                    "Movistar+",
                     "Vamos"
                   ]
                 },
@@ -4285,6 +4457,12 @@
                     "STARZPLAY",
                     "Shasha",
                     "Thmanyah"
+                  ]
+                },
+                {
+                  "paese": "Thailandia",
+                  "canali": [
+                    "True Premier Football HD 3"
                   ]
                 },
                 {
@@ -4484,7 +4662,7 @@
         },
         {
           "nome": "Serie B",
-          "totale": 12,
+          "totale": 14,
           "eventi": [
             {
               "titolo": "Serie B: Modena vs Palermo",
@@ -4633,105 +4811,7 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Bielorussia",
-                  "canali": [
-                    "Sporttv"
-                  ]
-                },
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 2P",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5 Live"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 2 Live"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "MaxTV Go",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Телеканал Футбол"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 2 Live"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -4760,99 +4840,7 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 2P",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5Stars"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport 3 Live",
-                    "Blue Sport"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "MaxTV Go",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Телеканал Футбол"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport 3 Live",
-                    "Blue Sport"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -4867,113 +4855,28 @@
               "ora": "22:00",
               "canali": [
                 {
-                  "nome": "DAZN Italia",
+                  "nome": "Fox Soccer Plus",
                   "numero": "",
-                  "tipo": "streaming",
+                  "tipo": "diretta",
                   "orario": "2026-12-30T22:00",
                   "fonte": "livesoccer"
                 },
                 {
-                  "nome": "LAB Channel",
+                  "nome": "fuboTV",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2026-12-30T22:00",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "FOX One",
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2026-12-30T22:00",
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 2P",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Brasile",
-                  "canali": [
-                    "SportyNet"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5 Live"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 1 Live"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "MaxTV Go",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 1 Live"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -5002,105 +4905,7 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Bielorussia",
-                  "canali": [
-                    "Sporttv"
-                  ]
-                },
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 2P",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5 Live"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 2 Live"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "MaxTV Go",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Телеканал Футбол"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 2 Live"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -5129,99 +4934,7 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
-                {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 2P",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5Stars"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport 3 Live",
-                    "Blue Sport"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "MaxTV Go",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Телеканал Футбол"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport 3 Live",
-                    "Blue Sport"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
-                }
-              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -5250,105 +4963,65 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [
+              "canali_mondo": [],
+              "fonte": "LiveSoccerTV"
+            },
+            {
+              "titolo": "Serie B: Sampdoria vs Verona",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Sampdoria vs Verona",
+              "inizio": "2027-01-01T20:00:00+01:00",
+              "data": "01/01/2027",
+              "ora": "20:00",
+              "canali": [
                 {
-                  "paese": "Bielorussia",
-                  "canali": [
-                    "Sporttv"
-                  ]
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2027-01-01T20:00",
+                  "fonte": "livesoccer"
                 },
                 {
-                  "paese": "Bosnia ed Erzegovina",
-                  "canali": [
-                    "Moja TV",
-                    "Arena Sport 2P",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Gran Bretagna",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Irlanda",
-                  "canali": [
-                    "DCTV"
-                  ]
-                },
-                {
-                  "paese": "Israele",
-                  "canali": [
-                    "5 Live"
-                  ]
-                },
-                {
-                  "paese": "Italia",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Liechtenstein",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 2 Live"
-                  ]
-                },
-                {
-                  "paese": "Macedonia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "MaxTV Go",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Montenegro",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Russia",
-                  "canali": [
-                    "Телеканал Футбол"
-                  ]
-                },
-                {
-                  "paese": "San Marino",
-                  "canali": [
-                    "DAZN Italia",
-                    "LAB Channel"
-                  ]
-                },
-                {
-                  "paese": "Serbia",
-                  "canali": [
-                    "Arena Sport 2 Serbia",
-                    "Arena Cloud"
-                  ]
-                },
-                {
-                  "paese": "Svizzera",
-                  "canali": [
-                    "Blue Sport",
-                    "Blue Sport 2 Live"
-                  ]
-                },
-                {
-                  "paese": "USA",
-                  "canali": [
-                    "Fox Soccer Plus",
-                    "fuboTV",
-                    "DCTV",
-                    "FOX One"
-                  ]
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-01T20:00",
+                  "fonte": "livesoccer"
                 }
               ],
+              "canali_mondo": [],
+              "fonte": "LiveSoccerTV"
+            },
+            {
+              "titolo": "Serie B: Modena vs Palermo",
+              "categoria": "Calcio",
+              "sottocartella": "Serie B",
+              "sport": "Calcio",
+              "competizione": "Serie B",
+              "evento": "Modena vs Palermo",
+              "inizio": "2027-01-01T22:00:00+01:00",
+              "data": "01/01/2027",
+              "ora": "22:00",
+              "canali": [
+                {
+                  "nome": "DAZN Italia",
+                  "numero": "",
+                  "tipo": "streaming",
+                  "orario": "2027-01-01T22:00",
+                  "fonte": "livesoccer"
+                },
+                {
+                  "nome": "LAB Channel",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-01T22:00",
+                  "fonte": "livesoccer"
+                }
+              ],
+              "canali_mondo": [],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -5753,7 +5426,22 @@
                   "fonte": "livesoccer"
                 }
               ],
-              "canali_mondo": [],
+              "canali_mondo": [
+                {
+                  "paese": "Italia",
+                  "canali": [
+                    "SKY Go Italia",
+                    "NOW TV"
+                  ]
+                },
+                {
+                  "paese": "San Marino",
+                  "canali": [
+                    "SKY Go Italia",
+                    "NOW TV"
+                  ]
+                }
+              ],
               "fonte": "LiveSoccerTV"
             },
             {
@@ -6907,103 +6595,12 @@
     },
     {
       "nome": "Altri sport",
-      "totale": 13,
+      "totale": 10,
       "sottocartelle": [
         {
           "nome": "Sci alpino",
-          "totale": 10,
+          "totale": 7,
           "eventi": [
-            {
-              "titolo": "Coppa del Mondo – Gosau: Slalom Gigante F (1a manche): 1a manche",
-              "categoria": "Altri sport",
-              "sottocartella": "Sci alpino",
-              "sport": "Sci alpino",
-              "competizione": "Coppa del Mondo – Gosau",
-              "evento": "Slalom Gigante F (1a manche): 1a manche",
-              "inizio": "2026-12-28T10:00:00+01:00",
-              "data": "28/12/2026",
-              "ora": "10:00",
-              "canali": [
-                {
-                  "nome": "Eurosport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-28T10:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "HBO Max",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-28T10:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Coppa del Mondo: Bormio. Discesa Libera M",
-              "categoria": "Altri sport",
-              "sottocartella": "Sci alpino",
-              "sport": "Sci alpino",
-              "competizione": "Coppa del Mondo",
-              "evento": "Bormio. Discesa Libera M",
-              "inizio": "2026-12-28T11:30:00+01:00",
-              "data": "28/12/2026",
-              "ora": "11:30",
-              "canali": [
-                {
-                  "nome": "Eurosport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-28T11:30",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "HBO Max",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-28T11:30",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "Rai 2",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-28T11:30",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
-            {
-              "titolo": "Coppa del Mondo – Gosau: Slalom Gigante F (2a manche): 2a manche",
-              "categoria": "Altri sport",
-              "sottocartella": "Sci alpino",
-              "sport": "Sci alpino",
-              "competizione": "Coppa del Mondo – Gosau",
-              "evento": "Slalom Gigante F (2a manche): 2a manche",
-              "inizio": "2026-12-28T13:00:00+01:00",
-              "data": "28/12/2026",
-              "ora": "13:00",
-              "canali": [
-                {
-                  "nome": "Eurosport",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-28T13:00",
-                  "fonte": "virgilio"
-                },
-                {
-                  "nome": "HBO Max",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-28T13:00",
-                  "fonte": "virgilio"
-                }
-              ],
-              "fonte": "Virgilio Sport"
-            },
             {
               "titolo": "Coppa del Mondo – Gosau: Slalom F (1a manche): 1a manche",
               "categoria": "Altri sport",
