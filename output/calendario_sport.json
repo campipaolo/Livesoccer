@@ -1,45 +1,16 @@
 {
-  "aggiornato": "2026-12-29T08:10:30+01:00",
+  "aggiornato": "2026-12-29T11:33:30+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/campipaolo/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 89,
+  "totale": 82,
   "cartelle": [
     {
       "nome": "Oggi",
-      "totale": 12,
+      "totale": 11,
       "eventi": [
-        {
-          "titolo": "[Calcio] Serie B: Sampdoria vs Verona",
-          "categoria": "Calcio",
-          "sottocartella": "Serie B",
-          "sport": "Calcio",
-          "competizione": "Serie B",
-          "evento": "Sampdoria vs Verona",
-          "inizio": "2026-12-29T05:30:00+01:00",
-          "data": "29/12/2026",
-          "ora": "05:30",
-          "canali": [
-            {
-              "nome": "DAZN Italia",
-              "numero": "",
-              "tipo": "streaming",
-              "orario": "2026-12-29T05:30",
-              "fonte": "livesoccer"
-            },
-            {
-              "nome": "LAB Channel",
-              "numero": "",
-              "tipo": "diretta",
-              "orario": "2026-12-29T05:30",
-              "fonte": "livesoccer"
-            }
-          ],
-          "canali_mondo": [],
-          "fonte": "LiveSoccerTV"
-        },
         {
           "titolo": "[Altri sport] Coppa del Mondo – Gosau: Slalom F (1a manche): 1a manche",
           "categoria": "Altri sport",
@@ -405,7 +376,7 @@
     },
     {
       "nome": "Calcio",
-      "totale": 52,
+      "totale": 45,
       "sottocartelle": [
         {
           "nome": "Serie A",
@@ -488,7 +459,16 @@
                 {
                   "paese": "Argentina",
                   "canali": [
+                    "ESPN2 Argentina",
                     "Disney+ Premium Argentina"
+                  ]
+                },
+                {
+                  "paese": "Armenia",
+                  "canali": [
+                    "Fast Sports 2",
+                    "FAST TV",
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -511,6 +491,12 @@
                   ]
                 },
                 {
+                  "paese": "Azerbaigian",
+                  "canali": [
+                    "Q Sport 1 League"
+                  ]
+                },
+                {
                   "paese": "Bahrain",
                   "canali": [
                     "STARZPLAY",
@@ -529,6 +515,13 @@
                   "paese": "Barbados",
                   "canali": [
                     "Disney+ Premium Caribbean"
+                  ]
+                },
+                {
+                  "paese": "Bielorussia",
+                  "canali": [
+                    "Q Sport 1 League",
+                    "Sport TV Belarus"
                   ]
                 },
                 {
@@ -558,7 +551,9 @@
                 {
                   "paese": "Bosnia ed Erzegovina",
                   "canali": [
-                    "Arena Sport 2P"
+                    "Moja TV",
+                    "Arena Sport 2P",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -724,6 +719,12 @@
                   ]
                 },
                 {
+                  "paese": "Georgia",
+                  "canali": [
+                    "Q Sport 1 League"
+                  ]
+                },
+                {
                   "paese": "Germania",
                   "canali": [
                     "DAZN Deutschland"
@@ -853,6 +854,12 @@
                   ]
                 },
                 {
+                  "paese": "Kazakistan",
+                  "canali": [
+                    "Q Sport 1 League"
+                  ]
+                },
+                {
                   "paese": "Corea del Sud",
                   "canali": [
                     "SPOTV NOW",
@@ -872,6 +879,12 @@
                     "STARZPLAY",
                     "Shasha",
                     "Thmanyah"
+                  ]
+                },
+                {
+                  "paese": "Kirghizistan",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -905,7 +918,8 @@
                   "paese": "Malesia",
                   "canali": [
                     "Astro Go",
-                    "Astro Football"
+                    "Astro Football",
+                    "sooka"
                   ]
                 },
                 {
@@ -917,6 +931,7 @@
                 {
                   "paese": "Malta",
                   "canali": [
+                    "GO TV Anywhere",
                     "TSN3 Malta"
                   ]
                 },
@@ -943,6 +958,12 @@
                   "paese": "Messico",
                   "canali": [
                     "Disney+ Premium Mexico"
+                  ]
+                },
+                {
+                  "paese": "Moldavia",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -1070,7 +1091,8 @@
                 {
                   "paese": "Romania",
                   "canali": [
-                    "Digi Sport 1 Romania"
+                    "Digi Sport 1 Romania",
+                    "Digi Online"
                   ]
                 },
                 {
@@ -1209,8 +1231,15 @@
                   ]
                 },
                 {
+                  "paese": "Tajikistan",
+                  "canali": [
+                    "Q Sport 1 League"
+                  ]
+                },
+                {
                   "paese": "Thailandia",
                   "canali": [
+                    "True ID",
                     "True Premier Football HD 3"
                   ]
                 },
@@ -1233,6 +1262,12 @@
                   "paese": "Turchia",
                   "canali": [
                     "S Sport+"
+                  ]
+                },
+                {
+                  "paese": "Turkmenistan",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -1262,6 +1297,12 @@
                     "fuboTV",
                     "Peacock",
                     "UNIVERSO"
+                  ]
+                },
+                {
+                  "paese": "Uzbekistan",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -1363,7 +1404,15 @@
                 {
                   "paese": "Argentina",
                   "canali": [
+                    "ESPN2 Argentina",
                     "Disney+ Premium Argentina"
+                  ]
+                },
+                {
+                  "paese": "Armenia",
+                  "canali": [
+                    "Fast Sports 2",
+                    "FAST TV"
                   ]
                 },
                 {
@@ -1407,6 +1456,12 @@
                   ]
                 },
                 {
+                  "paese": "Bielorussia",
+                  "canali": [
+                    "Sport TV Belarus"
+                  ]
+                },
+                {
                   "paese": "Belgio",
                   "canali": [
                     "DAZN Belgium"
@@ -1433,7 +1488,9 @@
                 {
                   "paese": "Bosnia ed Erzegovina",
                   "canali": [
-                    "Arena Sport 2P"
+                    "Moja TV",
+                    "Arena Sport 2P",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -1492,6 +1549,7 @@
                 {
                   "paese": "Cina",
                   "canali": [
+                    "CCTV-5 Sports",
                     "Migu"
                   ]
                 },
@@ -1788,7 +1846,8 @@
                   "paese": "Malesia",
                   "canali": [
                     "Astro Go",
-                    "Astro Football"
+                    "Astro Football",
+                    "sooka"
                   ]
                 },
                 {
@@ -1800,6 +1859,7 @@
                 {
                   "paese": "Malta",
                   "canali": [
+                    "GO TV Anywhere",
                     "TSN3 Malta"
                   ]
                 },
@@ -1954,7 +2014,8 @@
                 {
                   "paese": "Romania",
                   "canali": [
-                    "Digi Sport 1 Romania"
+                    "Digi Sport 1 Romania",
+                    "Digi Online"
                   ]
                 },
                 {
@@ -2088,6 +2149,7 @@
                 {
                   "paese": "Thailandia",
                   "canali": [
+                    "True ID",
                     "True Premier Football HD 3"
                   ]
                 },
@@ -2265,6 +2327,12 @@
                   ]
                 },
                 {
+                  "paese": "Armenia",
+                  "canali": [
+                    "Q Sport 1 League"
+                  ]
+                },
+                {
                   "paese": "Aruba",
                   "canali": [
                     "Disney+ Premium Caribbean"
@@ -2280,6 +2348,12 @@
                   "paese": "Austria",
                   "canali": [
                     "DAZN Austria"
+                  ]
+                },
+                {
+                  "paese": "Azerbaigian",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -2301,6 +2375,12 @@
                   "paese": "Barbados",
                   "canali": [
                     "Disney+ Premium Caribbean"
+                  ]
+                },
+                {
+                  "paese": "Bielorussia",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -2330,7 +2410,8 @@
                 {
                   "paese": "Bosnia ed Erzegovina",
                   "canali": [
-                    "Arena Sport 5P"
+                    "Arena Sport 5P",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -2465,6 +2546,13 @@
                   ]
                 },
                 {
+                  "paese": "Estonia",
+                  "canali": [
+                    "Go3 Sport 2",
+                    "Go3 Extra Sports Estonia"
+                  ]
+                },
+                {
                   "paese": "Isole Faroe",
                   "canali": [
                     "TV2 Play Denmark"
@@ -2481,6 +2569,12 @@
                   "paese": "Francia",
                   "canali": [
                     "DAZN France"
+                  ]
+                },
+                {
+                  "paese": "Georgia",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -2609,6 +2703,12 @@
                   ]
                 },
                 {
+                  "paese": "Kazakistan",
+                  "canali": [
+                    "Q Sport 1 League"
+                  ]
+                },
+                {
                   "paese": "Corea del Sud",
                   "canali": [
                     "SPOTV NOW",
@@ -2621,6 +2721,19 @@
                     "STARZPLAY",
                     "Shasha",
                     "Thmanyah"
+                  ]
+                },
+                {
+                  "paese": "Kirghizistan",
+                  "canali": [
+                    "Q Sport 1 League"
+                  ]
+                },
+                {
+                  "paese": "Lettonia",
+                  "canali": [
+                    "Go3 Sport 2",
+                    "Go3 Extra Sports Latvia"
                   ]
                 },
                 {
@@ -2645,6 +2758,13 @@
                   ]
                 },
                 {
+                  "paese": "Lituania",
+                  "canali": [
+                    "Go3 Sport 2",
+                    "Go3 Extra Sports Lithuania"
+                  ]
+                },
+                {
                   "paese": "Macao",
                   "canali": [
                     "M Plus Live"
@@ -2654,7 +2774,8 @@
                   "paese": "Malesia",
                   "canali": [
                     "Astro Go",
-                    "Astro Stadium"
+                    "Astro Stadium",
+                    "sooka"
                   ]
                 },
                 {
@@ -2666,7 +2787,8 @@
                 {
                   "paese": "Malta",
                   "canali": [
-                    "TSN6 Malta"
+                    "TSN6 Malta",
+                    "GO TV Anywhere"
                   ]
                 },
                 {
@@ -2692,6 +2814,12 @@
                   "paese": "Messico",
                   "canali": [
                     "Disney+ Premium Mexico"
+                  ]
+                },
+                {
+                  "paese": "Moldavia",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -2810,7 +2938,8 @@
                 {
                   "paese": "Romania",
                   "canali": [
-                    "Digi Sport 3 Romania"
+                    "Digi Sport 3 Romania",
+                    "Digi Online"
                   ]
                 },
                 {
@@ -2933,8 +3062,15 @@
                   ]
                 },
                 {
+                  "paese": "Tajikistan",
+                  "canali": [
+                    "Q Sport 1 League"
+                  ]
+                },
+                {
                   "paese": "Thailandia",
                   "canali": [
+                    "True ID",
                     "True Premier Football HD 4"
                   ]
                 },
@@ -2957,6 +3093,12 @@
                   "paese": "Turchia",
                   "canali": [
                     "S Sport+"
+                  ]
+                },
+                {
+                  "paese": "Turkmenistan",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -2984,6 +3126,12 @@
                   "canali": [
                     "Paramount+",
                     "Peacock"
+                  ]
+                },
+                {
+                  "paese": "Uzbekistan",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -3086,7 +3234,16 @@
                 {
                   "paese": "Argentina",
                   "canali": [
+                    "ESPN2 Argentina",
                     "Disney+ Premium Argentina"
+                  ]
+                },
+                {
+                  "paese": "Armenia",
+                  "canali": [
+                    "Fast Sports",
+                    "FAST TV",
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -3106,6 +3263,12 @@
                   "paese": "Austria",
                   "canali": [
                     "DAZN Austria"
+                  ]
+                },
+                {
+                  "paese": "Azerbaigian",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -3130,9 +3293,18 @@
                   ]
                 },
                 {
+                  "paese": "Bielorussia",
+                  "canali": [
+                    "Q Sport 1 League",
+                    "Sport TV Belarus"
+                  ]
+                },
+                {
                   "paese": "Belgio",
                   "canali": [
-                    "DAZN Belgium"
+                    "DAZN2 Belgium",
+                    "DAZN Belgium",
+                    "Proximus Pickx"
                   ]
                 },
                 {
@@ -3156,7 +3328,9 @@
                 {
                   "paese": "Bosnia ed Erzegovina",
                   "canali": [
-                    "Arena Sport 2P"
+                    "Moja TV",
+                    "Arena Sport 2P",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -3306,6 +3480,13 @@
                   ]
                 },
                 {
+                  "paese": "Estonia",
+                  "canali": [
+                    "Go3 Sport 2",
+                    "Go3 Extra Sports Estonia"
+                  ]
+                },
+                {
                   "paese": "Isole Faroe",
                   "canali": [
                     "TV2 Sport Denmark",
@@ -3323,6 +3504,12 @@
                   "paese": "Francia",
                   "canali": [
                     "DAZN France"
+                  ]
+                },
+                {
+                  "paese": "Georgia",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -3467,6 +3654,12 @@
                   ]
                 },
                 {
+                  "paese": "Kazakistan",
+                  "canali": [
+                    "Q Sport 1 League"
+                  ]
+                },
+                {
                   "paese": "Corea del Sud",
                   "canali": [
                     "SPOTV NOW",
@@ -3486,6 +3679,19 @@
                     "STARZPLAY",
                     "Shasha",
                     "Thmanyah"
+                  ]
+                },
+                {
+                  "paese": "Kirghizistan",
+                  "canali": [
+                    "Q Sport 1 League"
+                  ]
+                },
+                {
+                  "paese": "Lettonia",
+                  "canali": [
+                    "Go3 Sport 2",
+                    "Go3 Extra Sports Latvia"
                   ]
                 },
                 {
@@ -3510,6 +3716,19 @@
                   ]
                 },
                 {
+                  "paese": "Lituania",
+                  "canali": [
+                    "Go3 Sport 2",
+                    "Go3 Extra Sports Lithuania"
+                  ]
+                },
+                {
+                  "paese": "Lussemburgo",
+                  "canali": [
+                    "DAZN2 Belgium"
+                  ]
+                },
+                {
                   "paese": "Macao",
                   "canali": [
                     "M Plus Live"
@@ -3519,7 +3738,8 @@
                   "paese": "Malesia",
                   "canali": [
                     "Astro Go",
-                    "Astro Football"
+                    "Astro Football",
+                    "sooka"
                   ]
                 },
                 {
@@ -3531,6 +3751,7 @@
                 {
                   "paese": "Malta",
                   "canali": [
+                    "GO TV Anywhere",
                     "TSN3 Malta"
                   ]
                 },
@@ -3558,6 +3779,12 @@
                   "canali": [
                     "ESPN Mexico",
                     "Disney+ Premium Mexico"
+                  ]
+                },
+                {
+                  "paese": "Moldavia",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -3685,7 +3912,8 @@
                 {
                   "paese": "Romania",
                   "canali": [
-                    "Digi Sport 1 Romania"
+                    "Digi Sport 1 Romania",
+                    "Digi Online"
                   ]
                 },
                 {
@@ -3824,8 +4052,15 @@
                   ]
                 },
                 {
+                  "paese": "Tajikistan",
+                  "canali": [
+                    "Q Sport 1 League"
+                  ]
+                },
+                {
                   "paese": "Thailandia",
                   "canali": [
+                    "True ID",
                     "True Premier Football HD 3"
                   ]
                 },
@@ -3848,6 +4083,12 @@
                   "paese": "Turchia",
                   "canali": [
                     "S Sport+"
+                  ]
+                },
+                {
+                  "paese": "Turkmenistan",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -3877,6 +4118,12 @@
                     "fuboTV",
                     "Peacock",
                     "Telemundo"
+                  ]
+                },
+                {
+                  "paese": "Uzbekistan",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -4007,7 +4254,16 @@
                 {
                   "paese": "Argentina",
                   "canali": [
+                    "ESPN2 Argentina",
                     "Disney+ Premium Argentina"
+                  ]
+                },
+                {
+                  "paese": "Armenia",
+                  "canali": [
+                    "Fast Sports 1",
+                    "FAST TV",
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -4027,6 +4283,12 @@
                   "paese": "Austria",
                   "canali": [
                     "DAZN Austria"
+                  ]
+                },
+                {
+                  "paese": "Azerbaigian",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -4051,9 +4313,18 @@
                   ]
                 },
                 {
+                  "paese": "Bielorussia",
+                  "canali": [
+                    "Q Sport 1 League",
+                    "Sport TV Belarus"
+                  ]
+                },
+                {
                   "paese": "Belgio",
                   "canali": [
-                    "DAZN Belgium"
+                    "DAZN2 Belgium",
+                    "DAZN Belgium",
+                    "Proximus Pickx"
                   ]
                 },
                 {
@@ -4077,7 +4348,9 @@
                 {
                   "paese": "Bosnia ed Erzegovina",
                   "canali": [
-                    "Arena Sport 2P"
+                    "Moja TV",
+                    "Arena Sport 2P",
+                    "Arena Cloud"
                   ]
                 },
                 {
@@ -4229,6 +4502,13 @@
                   ]
                 },
                 {
+                  "paese": "Estonia",
+                  "canali": [
+                    "Go3 Sport 2",
+                    "Go3 Extra Sports Estonia"
+                  ]
+                },
+                {
                   "paese": "Isole Faroe",
                   "canali": [
                     "TV2 Play Denmark",
@@ -4246,6 +4526,12 @@
                   "paese": "Francia",
                   "canali": [
                     "DAZN France"
+                  ]
+                },
+                {
+                  "paese": "Georgia",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -4391,6 +4677,12 @@
                   ]
                 },
                 {
+                  "paese": "Kazakistan",
+                  "canali": [
+                    "Q Sport 1 League"
+                  ]
+                },
+                {
                   "paese": "Corea del Sud",
                   "canali": [
                     "SPOTV NOW",
@@ -4410,6 +4702,19 @@
                     "STARZPLAY",
                     "Shasha",
                     "Thmanyah"
+                  ]
+                },
+                {
+                  "paese": "Kirghizistan",
+                  "canali": [
+                    "Q Sport 1 League"
+                  ]
+                },
+                {
+                  "paese": "Lettonia",
+                  "canali": [
+                    "Go3 Sport 2",
+                    "Go3 Extra Sports Latvia"
                   ]
                 },
                 {
@@ -4434,6 +4739,19 @@
                   ]
                 },
                 {
+                  "paese": "Lituania",
+                  "canali": [
+                    "Go3 Sport 2",
+                    "Go3 Extra Sports Lithuania"
+                  ]
+                },
+                {
+                  "paese": "Lussemburgo",
+                  "canali": [
+                    "DAZN2 Belgium"
+                  ]
+                },
+                {
                   "paese": "Macao",
                   "canali": [
                     "M Plus Live"
@@ -4443,7 +4761,8 @@
                   "paese": "Malesia",
                   "canali": [
                     "Astro Go",
-                    "Astro Football"
+                    "Astro Football",
+                    "sooka"
                   ]
                 },
                 {
@@ -4455,6 +4774,7 @@
                 {
                   "paese": "Malta",
                   "canali": [
+                    "GO TV Anywhere",
                     "TSN3 Malta"
                   ]
                 },
@@ -4482,6 +4802,12 @@
                   "canali": [
                     "ESPN Mexico",
                     "Disney+ Premium Mexico"
+                  ]
+                },
+                {
+                  "paese": "Moldavia",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -4610,7 +4936,8 @@
                 {
                   "paese": "Romania",
                   "canali": [
-                    "Digi Sport 2 Romania"
+                    "Digi Sport 2 Romania",
+                    "Digi Online"
                   ]
                 },
                 {
@@ -4754,8 +5081,15 @@
                   ]
                 },
                 {
+                  "paese": "Tajikistan",
+                  "canali": [
+                    "Q Sport 1 League"
+                  ]
+                },
+                {
                   "paese": "Thailandia",
                   "canali": [
+                    "True ID",
                     "True Premier Football HD 3"
                   ]
                 },
@@ -4778,6 +5112,12 @@
                   "paese": "Turchia",
                   "canali": [
                     "S Sport+"
+                  ]
+                },
+                {
+                  "paese": "Turkmenistan",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -4808,6 +5148,12 @@
                     "fuboTV",
                     "Peacock",
                     "Telemundo"
+                  ]
+                },
+                {
+                  "paese": "Uzbekistan",
+                  "canali": [
+                    "Q Sport 1 League"
                   ]
                 },
                 {
@@ -4956,218 +5302,8 @@
         },
         {
           "nome": "Serie B",
-          "totale": 12,
+          "totale": 5,
           "eventi": [
-            {
-              "titolo": "Serie B: Sampdoria vs Verona",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Sampdoria vs Verona",
-              "inizio": "2026-12-29T05:30:00+01:00",
-              "data": "29/12/2026",
-              "ora": "05:30",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-29T05:30",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-29T05:30",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Modena vs Palermo",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Modena vs Palermo",
-              "inizio": "2026-12-30T22:00:00+01:00",
-              "data": "30/12/2026",
-              "ora": "22:00",
-              "canali": [
-                {
-                  "nome": "Fox Soccer Plus",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-30T22:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "fuboTV",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-30T22:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "FOX One",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-30T22:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Cesena vs Pisa",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Cesena vs Pisa",
-              "inizio": "2026-12-31T00:00:00+01:00",
-              "data": "31/12/2026",
-              "ora": "00:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-31T00:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-31T00:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Sampdoria vs Verona",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Sampdoria vs Verona",
-              "inizio": "2026-12-31T02:00:00+01:00",
-              "data": "31/12/2026",
-              "ora": "02:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2026-12-31T02:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2026-12-31T02:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Cesena vs Pisa",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Cesena vs Pisa",
-              "inizio": "2027-01-01T18:00:00+01:00",
-              "data": "01/01/2027",
-              "ora": "18:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2027-01-01T18:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2027-01-01T18:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Sampdoria vs Verona",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Sampdoria vs Verona",
-              "inizio": "2027-01-01T20:00:00+01:00",
-              "data": "01/01/2027",
-              "ora": "20:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2027-01-01T20:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2027-01-01T20:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
-            {
-              "titolo": "Serie B: Modena vs Palermo",
-              "categoria": "Calcio",
-              "sottocartella": "Serie B",
-              "sport": "Calcio",
-              "competizione": "Serie B",
-              "evento": "Modena vs Palermo",
-              "inizio": "2027-01-01T22:00:00+01:00",
-              "data": "01/01/2027",
-              "ora": "22:00",
-              "canali": [
-                {
-                  "nome": "DAZN Italia",
-                  "numero": "",
-                  "tipo": "streaming",
-                  "orario": "2027-01-01T22:00",
-                  "fonte": "livesoccer"
-                },
-                {
-                  "nome": "LAB Channel",
-                  "numero": "",
-                  "tipo": "diretta",
-                  "orario": "2027-01-01T22:00",
-                  "fonte": "livesoccer"
-                }
-              ],
-              "canali_mondo": [],
-              "fonte": "LiveSoccerTV"
-            },
             {
               "titolo": "Serie B: Calcio Padova vs Cremonese",
               "categoria": "Calcio",
