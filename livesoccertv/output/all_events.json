@@ -92,13 +92,18 @@
       "match_url": "https://www.livesoccertv.com/it/match/cesena-vs-pisa/8nh2y#5861300",
       "channels": [
         {
-          "name": "DAZN Italia",
-          "url": "",
-          "stream": false
+          "name": "Fox Soccer Plus",
+          "url": "https://www.livesoccertv.com/it/channels/fox-soccer-plus/",
+          "stream": true
         },
         {
-          "name": "LAB Channel",
-          "url": "",
+          "name": "fuboTV",
+          "url": "https://www.livesoccertv.com/it/channels/fubo-tv/",
+          "stream": true
+        },
+        {
+          "name": "FOX One",
+          "url": "https://www.livesoccertv.com/it/channels/fox-one/",
           "stream": false
         }
       ],
@@ -118,18 +123,13 @@
       "match_url": "https://www.livesoccertv.com/it/match/sampdoria-vs-verona/4eg7m#5861301",
       "channels": [
         {
-          "name": "Fox Soccer Plus",
-          "url": "https://www.livesoccertv.com/it/channels/fox-soccer-plus/",
-          "stream": true
+          "name": "DAZN Italia",
+          "url": "",
+          "stream": false
         },
         {
-          "name": "fuboTV",
-          "url": "https://www.livesoccertv.com/it/channels/fubo-tv/",
-          "stream": true
-        },
-        {
-          "name": "FOX One",
-          "url": "https://www.livesoccertv.com/it/channels/fox-one/",
+          "name": "LAB Channel",
+          "url": "",
           "stream": false
         }
       ],
@@ -695,7 +695,8 @@
         {
           "paese": "Macedonia",
           "canali": [
-            "Arena 2 Premium"
+            "Arena 2 Premium",
+            "Arena Cloud"
           ]
         },
         {
@@ -759,7 +760,8 @@
         {
           "paese": "Montenegro",
           "canali": [
-            "Arena 2 Premium"
+            "Arena 2 Premium",
+            "Arena Cloud"
           ]
         },
         {
@@ -936,7 +938,8 @@
         {
           "paese": "Serbia",
           "canali": [
-            "Arena 2 Premium"
+            "Arena 2 Premium",
+            "Arena Cloud"
           ]
         },
         {
@@ -1058,7 +1061,8 @@
           "paese": "Turchia",
           "canali": [
             "S Sport+",
-            "S Sport 2"
+            "S Sport 2",
+            "Disney+ Premium Turkey"
           ]
         },
         {
@@ -1076,6 +1080,7 @@
         {
           "paese": "Ucraina",
           "canali": [
+            "Megogo",
             "MEGOGO Football 1"
           ]
         },
@@ -1858,7 +1863,8 @@
         {
           "paese": "Macedonia",
           "canali": [
-            "Arena 2 Premium"
+            "Arena 2 Premium",
+            "Arena Cloud"
           ]
         },
         {
@@ -1917,7 +1923,8 @@
         {
           "paese": "Montenegro",
           "canali": [
-            "Arena 2 Premium"
+            "Arena 2 Premium",
+            "Arena Cloud"
           ]
         },
         {
@@ -2094,7 +2101,8 @@
         {
           "paese": "Serbia",
           "canali": [
-            "Arena 2 Premium"
+            "Arena 2 Premium",
+            "Arena Cloud"
           ]
         },
         {
@@ -2203,7 +2211,8 @@
           "paese": "Turchia",
           "canali": [
             "S Sport+",
-            "S Sport 2"
+            "S Sport 2",
+            "Disney+ Premium Turkey"
           ]
         },
         {
@@ -2215,6 +2224,7 @@
         {
           "paese": "Ucraina",
           "canali": [
+            "Megogo",
             "MEGOGO Football 1"
           ]
         },
@@ -2797,7 +2807,9 @@
         {
           "paese": "Macedonia",
           "canali": [
-            "Arena Sport 3 Serbia"
+            "Arena Sport 3 Serbia",
+            "MaxTV Go",
+            "Arena Cloud"
           ]
         },
         {
@@ -2861,7 +2873,8 @@
         {
           "paese": "Montenegro",
           "canali": [
-            "Arena Sport 3 Serbia"
+            "Arena Sport 3 Serbia",
+            "Arena Cloud"
           ]
         },
         {
@@ -3032,7 +3045,8 @@
         {
           "paese": "Serbia",
           "canali": [
-            "Arena Sport 3 Serbia"
+            "Arena Sport 3 Serbia",
+            "Arena Cloud"
           ]
         },
         {
@@ -3777,7 +3791,8 @@
         {
           "paese": "Macedonia",
           "canali": [
-            "Arena 2 Premium"
+            "Arena 2 Premium",
+            "Arena Cloud"
           ]
         },
         {
@@ -3842,7 +3857,8 @@
         {
           "paese": "Montenegro",
           "canali": [
-            "Arena 2 Premium"
+            "Arena 2 Premium",
+            "Arena Cloud"
           ]
         },
         {
@@ -4019,7 +4035,8 @@
         {
           "paese": "Serbia",
           "canali": [
-            "Arena 2 Premium"
+            "Arena 2 Premium",
+            "Arena Cloud"
           ]
         },
         {
@@ -4141,7 +4158,8 @@
           "paese": "Turchia",
           "canali": [
             "S Sport+",
-            "S Sport 2"
+            "S Sport 2",
+            "Disney+ Premium Turkey"
           ]
         },
         {
@@ -4159,6 +4177,7 @@
         {
           "paese": "Ucraina",
           "canali": [
+            "Megogo",
             "MEGOGO Football 1"
           ]
         },
@@ -4812,7 +4831,8 @@
         {
           "paese": "Macedonia",
           "canali": [
-            "Arena 2 Premium"
+            "Arena 2 Premium",
+            "Arena Cloud"
           ]
         },
         {
@@ -4877,7 +4897,8 @@
         {
           "paese": "Montenegro",
           "canali": [
-            "Arena 2 Premium"
+            "Arena 2 Premium",
+            "Arena Cloud"
           ]
         },
         {
@@ -5058,7 +5079,8 @@
         {
           "paese": "Serbia",
           "canali": [
-            "Arena 2 Premium"
+            "Arena 2 Premium",
+            "Arena Cloud"
           ]
         },
         {
@@ -5182,7 +5204,8 @@
           "paese": "Turchia",
           "canali": [
             "S Sport+",
-            "S Sport 2"
+            "S Sport 2",
+            "Disney+ Premium Turkey"
           ]
         },
         {
@@ -5346,7 +5369,9 @@
           "paese": "USA",
           "canali": [
             "Fox Soccer Plus",
-            "DCTV"
+            "fuboTV",
+            "DCTV",
+            "FOX One"
           ]
         }
       ]
