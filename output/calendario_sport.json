@@ -1,12 +1,351 @@
 {
-  "aggiornato": "2026-12-31T19:32:09+01:00",
+  "aggiornato": "2027-01-01T00:38:08+01:00",
   "fonti": {
     "motori": "Fuori Traiettoria, Dizzle0987/motorsport-calendar, palinsesto TV8",
     "calcio_italiano": "https://raw.githubusercontent.com/campipaolo/Livesoccer/master/livesoccertv/output/eventi.json",
     "altri_sport": "https://sport.virgilio.it/guida-tv/"
   },
-  "totale": 113,
+  "totale": 129,
   "cartelle": [
+    {
+      "nome": "Oggi",
+      "totale": 5,
+      "eventi": [
+        {
+          "titolo": "[Calcio] Saudi League: Al Nassr-Al Hilal",
+          "categoria": "Calcio",
+          "sottocartella": "Saudi League",
+          "sport": "Calcio",
+          "competizione": "Saudi League",
+          "evento": "Al Nassr-Al Hilal",
+          "inizio": "2027-01-01T17:30:00+01:00",
+          "data": "01/01/2027",
+          "ora": "17:30",
+          "canali": [
+            {
+              "nome": "Sportitalia",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2027-01-01T17:30",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Serie B: Cesena vs Pisa",
+          "categoria": "Calcio",
+          "sottocartella": "Serie B",
+          "sport": "Calcio",
+          "competizione": "Serie B",
+          "evento": "Cesena vs Pisa",
+          "inizio": "2027-01-01T18:00:00+01:00",
+          "data": "01/01/2027",
+          "ora": "18:00",
+          "canali": [
+            {
+              "nome": "DAZN Italia",
+              "numero": "",
+              "tipo": "streaming",
+              "orario": "2027-01-01T18:00",
+              "fonte": "livesoccer"
+            },
+            {
+              "nome": "LAB Channel",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2027-01-01T18:00",
+              "fonte": "livesoccer"
+            }
+          ],
+          "canali_mondo": [
+            {
+              "paese": "Bielorussia",
+              "canali": [
+                "Sporttv"
+              ]
+            },
+            {
+              "paese": "Bosnia ed Erzegovina",
+              "canali": [
+                "Moja TV",
+                "Arena Sport 2P",
+                "Arena Cloud"
+              ]
+            },
+            {
+              "paese": "Gran Bretagna",
+              "canali": [
+                "DCTV"
+              ]
+            },
+            {
+              "paese": "Irlanda",
+              "canali": [
+                "DCTV"
+              ]
+            },
+            {
+              "paese": "Israele",
+              "canali": [
+                "5 Live"
+              ]
+            },
+            {
+              "paese": "Italia",
+              "canali": [
+                "DAZN Italia",
+                "LAB Channel"
+              ]
+            },
+            {
+              "paese": "Liechtenstein",
+              "canali": [
+                "Blue Sport",
+                "Blue Sport 2 Live"
+              ]
+            },
+            {
+              "paese": "Macedonia",
+              "canali": [
+                "Arena Sport 2 Serbia",
+                "MaxTV Go",
+                "Arena Cloud"
+              ]
+            },
+            {
+              "paese": "Montenegro",
+              "canali": [
+                "Arena Sport 2 Serbia",
+                "Arena Cloud"
+              ]
+            },
+            {
+              "paese": "Russia",
+              "canali": [
+                "Телеканал Футбол"
+              ]
+            },
+            {
+              "paese": "San Marino",
+              "canali": [
+                "DAZN Italia",
+                "LAB Channel"
+              ]
+            },
+            {
+              "paese": "Serbia",
+              "canali": [
+                "Arena Sport 2 Serbia",
+                "Arena Cloud"
+              ]
+            },
+            {
+              "paese": "Svizzera",
+              "canali": [
+                "Blue Sport",
+                "Blue Sport 2 Live"
+              ]
+            },
+            {
+              "paese": "USA",
+              "canali": [
+                "Fox Soccer Plus",
+                "fuboTV",
+                "DCTV",
+                "FOX One"
+              ]
+            }
+          ],
+          "fonte": "LiveSoccerTV"
+        },
+        {
+          "titolo": "[Calcio] Serie B: Sampdoria vs Verona",
+          "categoria": "Calcio",
+          "sottocartella": "Serie B",
+          "sport": "Calcio",
+          "competizione": "Serie B",
+          "evento": "Sampdoria vs Verona",
+          "inizio": "2027-01-01T20:00:00+01:00",
+          "data": "01/01/2027",
+          "ora": "20:00",
+          "canali": [
+            {
+              "nome": "DAZN Italia",
+              "numero": "",
+              "tipo": "streaming",
+              "orario": "2027-01-01T20:00",
+              "fonte": "livesoccer"
+            },
+            {
+              "nome": "LAB Channel",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2027-01-01T20:00",
+              "fonte": "livesoccer"
+            }
+          ],
+          "canali_mondo": [
+            {
+              "paese": "Bosnia ed Erzegovina",
+              "canali": [
+                "Moja TV",
+                "Arena Sport 2P",
+                "Arena Cloud"
+              ]
+            },
+            {
+              "paese": "Gran Bretagna",
+              "canali": [
+                "DCTV"
+              ]
+            },
+            {
+              "paese": "Irlanda",
+              "canali": [
+                "DCTV"
+              ]
+            },
+            {
+              "paese": "Israele",
+              "canali": [
+                "5Stars"
+              ]
+            },
+            {
+              "paese": "Italia",
+              "canali": [
+                "DAZN Italia",
+                "LAB Channel"
+              ]
+            },
+            {
+              "paese": "Liechtenstein",
+              "canali": [
+                "Blue Sport 3 Live",
+                "Blue Sport"
+              ]
+            },
+            {
+              "paese": "Macedonia",
+              "canali": [
+                "Arena Sport 2 Serbia",
+                "MaxTV Go",
+                "Arena Cloud"
+              ]
+            },
+            {
+              "paese": "Montenegro",
+              "canali": [
+                "Arena Sport 2 Serbia",
+                "Arena Cloud"
+              ]
+            },
+            {
+              "paese": "Russia",
+              "canali": [
+                "Телеканал Футбол"
+              ]
+            },
+            {
+              "paese": "San Marino",
+              "canali": [
+                "DAZN Italia",
+                "LAB Channel"
+              ]
+            },
+            {
+              "paese": "Serbia",
+              "canali": [
+                "Arena Sport 2 Serbia",
+                "Arena Cloud"
+              ]
+            },
+            {
+              "paese": "Svizzera",
+              "canali": [
+                "Blue Sport 3 Live",
+                "Blue Sport"
+              ]
+            },
+            {
+              "paese": "USA",
+              "canali": [
+                "Fox Soccer Plus",
+                "fuboTV",
+                "DCTV",
+                "FOX One"
+              ]
+            }
+          ],
+          "fonte": "LiveSoccerTV"
+        },
+        {
+          "titolo": "[Calcio] Premier League: Leeds United-Everton",
+          "categoria": "Calcio",
+          "sottocartella": "Premier League",
+          "sport": "Calcio",
+          "competizione": "Premier League",
+          "evento": "Leeds United-Everton",
+          "inizio": "2027-01-01T21:00:00+01:00",
+          "data": "01/01/2027",
+          "ora": "21:00",
+          "canali": [
+            {
+              "nome": "Sky Sport Calcio",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2027-01-01T21:00",
+              "fonte": "virgilio"
+            },
+            {
+              "nome": "Sky Sport 1",
+              "numero": "201",
+              "tipo": "diretta",
+              "orario": "2027-01-01T21:00",
+              "fonte": "virgilio"
+            }
+          ],
+          "fonte": "Virgilio Sport"
+        },
+        {
+          "titolo": "[Calcio] Serie B: Modena vs Palermo",
+          "categoria": "Calcio",
+          "sottocartella": "Serie B",
+          "sport": "Calcio",
+          "competizione": "Serie B",
+          "evento": "Modena vs Palermo",
+          "inizio": "2027-01-01T22:00:00+01:00",
+          "data": "01/01/2027",
+          "ora": "22:00",
+          "canali": [
+            {
+              "nome": "Fox Soccer Plus",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2027-01-01T22:00",
+              "fonte": "livesoccer"
+            },
+            {
+              "nome": "fuboTV",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2027-01-01T22:00",
+              "fonte": "livesoccer"
+            },
+            {
+              "nome": "FOX One",
+              "numero": "",
+              "tipo": "diretta",
+              "orario": "2027-01-01T22:00",
+              "fonte": "livesoccer"
+            }
+          ],
+          "canali_mondo": [],
+          "fonte": "LiveSoccerTV"
+        }
+      ]
+    },
     {
       "nome": "Motori",
       "totale": 6,
@@ -111,11 +450,11 @@
     },
     {
       "nome": "Calcio",
-      "totale": 68,
+      "totale": 74,
       "sottocartelle": [
         {
           "nome": "Serie A",
-          "totale": 18,
+          "totale": 20,
           "eventi": [
             {
               "titolo": "Serie A: Cagliari vs Genoa",
@@ -6354,6 +6693,48 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie A: Sassuolo-Udinese",
+              "categoria": "Calcio",
+              "sottocartella": "Serie A",
+              "sport": "Calcio",
+              "competizione": "Serie A",
+              "evento": "Sassuolo-Udinese",
+              "inizio": "2027-01-07T18:30:00+01:00",
+              "data": "07/01/2027",
+              "ora": "18:30",
+              "canali": [
+                {
+                  "nome": "DAZN",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T18:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie A: Napoli-Cagliari",
+              "categoria": "Calcio",
+              "sottocartella": "Serie A",
+              "sport": "Calcio",
+              "competizione": "Serie A",
+              "evento": "Napoli-Cagliari",
+              "inizio": "2027-01-07T20:45:00+01:00",
+              "data": "07/01/2027",
+              "ora": "20:45",
+              "canali": [
+                {
+                  "nome": "DAZN",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T20:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         },
@@ -7397,7 +7778,7 @@
         },
         {
           "nome": "Premier League",
-          "totale": 11,
+          "totale": 12,
           "eventi": [
             {
               "titolo": "Premier League: Leeds United-Everton",
@@ -7643,12 +8024,33 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Premier League: Manchester United-Newcastle",
+              "categoria": "Calcio",
+              "sottocartella": "Premier League",
+              "sport": "Calcio",
+              "competizione": "Premier League",
+              "evento": "Manchester United-Newcastle",
+              "inizio": "2027-01-07T21:00:00+01:00",
+              "data": "07/01/2027",
+              "ora": "21:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Calcio",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T21:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         },
         {
           "nome": "Primavera 1",
-          "totale": 8,
+          "totale": 11,
           "eventi": [
             {
               "titolo": "Primavera 1: Juventus-Bologna",
@@ -7817,6 +8219,69 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Primavera 1: Inter-Lecce",
+              "categoria": "Calcio",
+              "sottocartella": "Primavera 1",
+              "sport": "Calcio",
+              "competizione": "Primavera 1",
+              "evento": "Inter-Lecce",
+              "inizio": "2027-01-07T12:00:00+01:00",
+              "data": "07/01/2027",
+              "ora": "12:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T12:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Primavera 1: Torino-Genoa",
+              "categoria": "Calcio",
+              "sottocartella": "Primavera 1",
+              "sport": "Calcio",
+              "competizione": "Primavera 1",
+              "evento": "Torino-Genoa",
+              "inizio": "2027-01-07T14:00:00+01:00",
+              "data": "07/01/2027",
+              "ora": "14:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T14:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Primavera 1: Sassuolo-Juventus",
+              "categoria": "Calcio",
+              "sottocartella": "Primavera 1",
+              "sport": "Calcio",
+              "competizione": "Primavera 1",
+              "evento": "Sassuolo-Juventus",
+              "inizio": "2027-01-07T16:00:00+01:00",
+              "data": "07/01/2027",
+              "ora": "16:00",
+              "canali": [
+                {
+                  "nome": "Sportitalia",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T16:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         },
@@ -7900,11 +8365,11 @@
     },
     {
       "nome": "Tennis",
-      "totale": 8,
+      "totale": 10,
       "sottocartelle": [
         {
           "nome": "ATP & WTA",
-          "totale": 8,
+          "totale": 10,
           "eventi": [
             {
               "titolo": "ATP & WTA",
@@ -8087,6 +8552,48 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "ATP & WTA",
+              "categoria": "Tennis",
+              "sottocartella": "ATP & WTA",
+              "sport": "Tennis",
+              "competizione": "ATP & WTA",
+              "evento": "ATP & WTA",
+              "inizio": "2027-01-07T01:00:00+01:00",
+              "data": "07/01/2027",
+              "ora": "01:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Tennis",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T01:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "ATP & WTA",
+              "categoria": "Tennis",
+              "sottocartella": "ATP & WTA",
+              "sport": "Tennis",
+              "competizione": "ATP & WTA",
+              "evento": "ATP & WTA",
+              "inizio": "2027-01-07T08:00:00+01:00",
+              "data": "07/01/2027",
+              "ora": "08:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T08:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         }
@@ -8094,11 +8601,11 @@
     },
     {
       "nome": "Basket",
-      "totale": 11,
+      "totale": 15,
       "sottocartelle": [
         {
           "nome": "NBA",
-          "totale": 5,
+          "totale": 6,
           "eventi": [
             {
               "titolo": "NBA: Houston Rockets-Dallas Mavericks",
@@ -8214,6 +8721,27 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2027-01-06T04:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "NBA: Golden State Warriors-New York Knicks",
+              "categoria": "Basket",
+              "sottocartella": "NBA",
+              "sport": "Basket",
+              "competizione": "NBA",
+              "evento": "Golden State Warriors-New York Knicks",
+              "inizio": "2027-01-07T04:00:00+01:00",
+              "data": "07/01/2027",
+              "ora": "04:00",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T04:00",
                   "fonte": "virgilio"
                 }
               ],
@@ -8379,12 +8907,95 @@
               "fonte": "Virgilio Sport"
             }
           ]
+        },
+        {
+          "nome": "Eurolega",
+          "totale": 3,
+          "eventi": [
+            {
+              "titolo": "Eurolega: Efes-Fenerbahce",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Efes-Fenerbahce",
+              "inizio": "2027-01-07T18:30:00+01:00",
+              "data": "07/01/2027",
+              "ora": "18:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T18:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurolega: Olimpia Milano-Hapoel Tel Aviv",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Olimpia Milano-Hapoel Tel Aviv",
+              "inizio": "2027-01-07T20:30:00+01:00",
+              "data": "07/01/2027",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Basket",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T20:30",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport 1",
+                  "numero": "201",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Eurolega: Real Madrid-Olympiacos",
+              "categoria": "Basket",
+              "sottocartella": "Eurolega",
+              "sport": "Basket",
+              "competizione": "Eurolega",
+              "evento": "Real Madrid-Olympiacos",
+              "inizio": "2027-01-07T20:45:00+01:00",
+              "data": "07/01/2027",
+              "ora": "20:45",
+              "canali": [
+                {
+                  "nome": "Sky Sport Mix",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T20:45",
+                  "fonte": "virgilio"
+                },
+                {
+                  "nome": "Sky Sport Max",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T20:45",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            }
+          ]
         }
       ]
     },
     {
       "nome": "Volley",
-      "totale": 5,
+      "totale": 7,
       "sottocartelle": [
         {
           "nome": "SuperLega",
@@ -8415,7 +9026,7 @@
         },
         {
           "nome": "CEV Champions League",
-          "totale": 3,
+          "totale": 4,
           "eventi": [
             {
               "titolo": "CEV Champions League: Montpellier-Perugia",
@@ -8479,12 +9090,33 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "CEV Champions League: Trentino-Warszawa",
+              "categoria": "Volley",
+              "sottocartella": "CEV Champions League",
+              "sport": "Pallavolo maschile",
+              "competizione": "CEV Champions League",
+              "evento": "Trentino-Warszawa",
+              "inizio": "2027-01-07T20:30:00+01:00",
+              "data": "07/01/2027",
+              "ora": "20:30",
+              "canali": [
+                {
+                  "nome": "Sky Sport Arena",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T20:30",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         },
         {
           "nome": "Serie A1 femminile",
-          "totale": 1,
+          "totale": 2,
           "eventi": [
             {
               "titolo": "Serie A1: Conegliano-Chieri",
@@ -8506,6 +9138,27 @@
                 }
               ],
               "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Serie A1: San Giovanni in Marignano-Novara",
+              "categoria": "Volley",
+              "sottocartella": "Serie A1 femminile",
+              "sport": "Pallavolo femminile",
+              "competizione": "Serie A1",
+              "evento": "San Giovanni in Marignano-Novara",
+              "inizio": "2027-01-07T20:00:00+01:00",
+              "data": "07/01/2027",
+              "ora": "20:00",
+              "canali": [
+                {
+                  "nome": "Rai Sport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T20:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
             }
           ]
         }
@@ -8513,7 +9166,7 @@
     },
     {
       "nome": "Altri sport",
-      "totale": 15,
+      "totale": 17,
       "sottocartelle": [
         {
           "nome": "Sci alpino",
@@ -8844,7 +9497,7 @@
         },
         {
           "nome": "Curling",
-          "totale": 4,
+          "totale": 6,
           "eventi": [
             {
               "titolo": "Mondiale Doppio Misto Lohja: Corea del Sud-Italia",
@@ -8925,6 +9578,48 @@
                   "numero": "",
                   "tipo": "diretta",
                   "orario": "2027-01-06T13:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Mondiale Doppio Misto Lohja: Giappone-Italia",
+              "categoria": "Altri sport",
+              "sottocartella": "Curling",
+              "sport": "Curling",
+              "competizione": "Mondiale Doppio Misto Lohja 2027",
+              "evento": "Giappone-Italia",
+              "inizio": "2027-01-07T08:00:00+01:00",
+              "data": "07/01/2027",
+              "ora": "08:00",
+              "canali": [
+                {
+                  "nome": "Rai Sport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T08:00",
+                  "fonte": "virgilio"
+                }
+              ],
+              "fonte": "Virgilio Sport"
+            },
+            {
+              "titolo": "Mondiale Doppio Misto Lohja: Italia-Paesi Bassi",
+              "categoria": "Altri sport",
+              "sottocartella": "Curling",
+              "sport": "Curling",
+              "competizione": "Mondiale Doppio Misto Lohja 2027",
+              "evento": "Italia-Paesi Bassi",
+              "inizio": "2027-01-07T15:00:00+01:00",
+              "data": "07/01/2027",
+              "ora": "15:00",
+              "canali": [
+                {
+                  "nome": "Rai Sport",
+                  "numero": "",
+                  "tipo": "diretta",
+                  "orario": "2027-01-07T15:00",
                   "fonte": "virgilio"
                 }
               ],
