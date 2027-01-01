@@ -858,6 +858,12 @@
           ]
         },
         {
+          "paese": "Kenya",
+          "canali": [
+            "Azam Sports 3 HD"
+          ]
+        },
+        {
           "paese": "Corea del Sud",
           "canali": [
             "SPOTV NOW",
@@ -919,6 +925,12 @@
           "canali": [
             "Arena 2 Premium",
             "Arena Cloud"
+          ]
+        },
+        {
+          "paese": "Malawi",
+          "canali": [
+            "Azam Sports 3 HD"
           ]
         },
         {
@@ -1127,6 +1139,12 @@
           ]
         },
         {
+          "paese": "Ruanda",
+          "canali": [
+            "Azam Sports 3 HD"
+          ]
+        },
+        {
           "paese": "Saint Barthelemy",
           "canali": [
             "Disney+ Premium Caribbean"
@@ -1269,6 +1287,12 @@
           ]
         },
         {
+          "paese": "Tanzania",
+          "canali": [
+            "Azam Sports 3 HD"
+          ]
+        },
+        {
           "paese": "Thailandia",
           "canali": [
             "True ID",
@@ -1308,6 +1332,12 @@
           "paese": "U.S. Virgin Islands",
           "canali": [
             "Disney+ Premium Caribbean"
+          ]
+        },
+        {
+          "paese": "Uganda",
+          "canali": [
+            "Azam Sports 3 HD"
           ]
         },
         {
@@ -1366,6 +1396,18 @@
             "STARZPLAY",
             "Shasha",
             "Thmanyah"
+          ]
+        },
+        {
+          "paese": "Zambia",
+          "canali": [
+            "Azam Sports 3 HD"
+          ]
+        },
+        {
+          "paese": "Zimbabwe",
+          "canali": [
+            "Azam Sports 3 HD"
           ]
         }
       ]
@@ -1433,37 +1475,6 @@
       "channels": [
         {
           "name": "Sky Sport 253",
-          "url": "https://www.livesoccertv.com/it/channels/sky-calcio-3/",
-          "stream": false
-        },
-        {
-          "name": "SKY Go Italia",
-          "url": "https://www.livesoccertv.com/it/channels/sky-go-italia/",
-          "stream": false
-        },
-        {
-          "name": "NOW TV",
-          "url": "https://www.livesoccertv.com/it/channels/now-tv-italy/",
-          "stream": false
-        }
-      ],
-      "canali_mondo": []
-    },
-    {
-      "id": "5720849",
-      "competition": "Serie C",
-      "home": "Pianese",
-      "away": "Campobasso",
-      "title": "Pianese vs Campobasso",
-      "kickoff": "2027-01-02T14:30:00+01:00",
-      "date": "2027-01-02",
-      "time": "14:30",
-      "status": "upcoming",
-      "score": "",
-      "match_url": "https://www.livesoccertv.com/it/match/campobasso-vs-pianese/gkq8z#5720849",
-      "channels": [
-        {
-          "name": "Sky Sport 256",
           "url": "",
           "stream": false
         },
@@ -1482,7 +1493,7 @@
         {
           "paese": "Italia",
           "canali": [
-            "Sky Sport 256",
+            "Sky Sport 253",
             "SKY Go Italia",
             "NOW TV"
           ]
@@ -1490,12 +1501,43 @@
         {
           "paese": "San Marino",
           "canali": [
-            "Sky Sport 256",
+            "Sky Sport 253",
             "SKY Go Italia",
             "NOW TV"
           ]
         }
       ]
+    },
+    {
+      "id": "5720849",
+      "competition": "Serie C",
+      "home": "Pianese",
+      "away": "Campobasso",
+      "title": "Pianese vs Campobasso",
+      "kickoff": "2027-01-02T14:30:00+01:00",
+      "date": "2027-01-02",
+      "time": "14:30",
+      "status": "upcoming",
+      "score": "",
+      "match_url": "https://www.livesoccertv.com/it/match/campobasso-vs-pianese/gkq8z#5720849",
+      "channels": [
+        {
+          "name": "Sky Sport 256",
+          "url": "https://www.livesoccertv.com/it/channels/sky-calcio-6/",
+          "stream": false
+        },
+        {
+          "name": "SKY Go Italia",
+          "url": "https://www.livesoccertv.com/it/channels/sky-go-italia/",
+          "stream": false
+        },
+        {
+          "name": "NOW TV",
+          "url": "https://www.livesoccertv.com/it/channels/now-tv-italy/",
+          "stream": false
+        }
+      ],
+      "canali_mondo": []
     },
     {
       "id": "5720853",
@@ -3377,6 +3419,12 @@
           "canali": [
             "STARZPLAY",
             "Shasha"
+          ]
+        },
+        {
+          "paese": "Sudafrica",
+          "canali": [
+            "SuperSport Football"
           ]
         },
         {
@@ -6386,7 +6434,8 @@
           "paese": "Romania",
           "canali": [
             "Digi Sport 1 Romania",
-            "Digi Online"
+            "Digi Online",
+            "Prima Sport 1"
           ]
         },
         {
