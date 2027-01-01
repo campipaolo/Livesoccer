@@ -9,7 +9,7 @@
       "kickoff": "2027-01-01T18:00:00+01:00",
       "date": "2027-01-01",
       "time": "18:00",
-      "status": "upcoming",
+      "status": "finished",
       "score": "",
       "match_url": "https://www.livesoccertv.com/it/match/cesena-vs-pisa/8nh2y#5861300",
       "channels": [
@@ -133,7 +133,7 @@
       "kickoff": "2027-01-01T20:00:00+01:00",
       "date": "2027-01-01",
       "time": "20:00",
-      "status": "upcoming",
+      "status": "finished",
       "score": "",
       "match_url": "https://www.livesoccertv.com/it/match/sampdoria-vs-verona/4eg7m#5861301",
       "channels": [
@@ -251,7 +251,7 @@
       "kickoff": "2027-01-01T22:00:00+01:00",
       "date": "2027-01-01",
       "time": "22:00",
-      "status": "upcoming",
+      "status": "live",
       "score": "",
       "match_url": "https://www.livesoccertv.com/it/match/palermo-vs-modena/36e23#5861302",
       "channels": [
@@ -800,7 +800,8 @@
         {
           "paese": "Iran",
           "canali": [
-            "Thmanyah"
+            "Thmanyah",
+            "Persiana Sports 3"
           ]
         },
         {
@@ -1369,7 +1370,8 @@
             "Peacock",
             "Telemundo Deportes En Vivo",
             "UNIVERSO",
-            "UNIVERSO NOW"
+            "UNIVERSO NOW",
+            "CBS Sports Golazo"
           ]
         },
         {
@@ -1427,38 +1429,21 @@
       "channels": [
         {
           "name": "Sky Sport 255",
-          "url": "",
+          "url": "https://www.livesoccertv.com/it/channels/sky-calcio-5/",
           "stream": false
         },
         {
           "name": "SKY Go Italia",
-          "url": "",
+          "url": "https://www.livesoccertv.com/it/channels/sky-go-italia/",
           "stream": false
         },
         {
           "name": "NOW TV",
-          "url": "",
+          "url": "https://www.livesoccertv.com/it/channels/now-tv-italy/",
           "stream": false
         }
       ],
-      "canali_mondo": [
-        {
-          "paese": "Italia",
-          "canali": [
-            "Sky Sport 255",
-            "SKY Go Italia",
-            "NOW TV"
-          ]
-        },
-        {
-          "paese": "San Marino",
-          "canali": [
-            "Sky Sport 255",
-            "SKY Go Italia",
-            "NOW TV"
-          ]
-        }
-      ]
+      "canali_mondo": []
     },
     {
       "id": "5720471",
@@ -1523,21 +1508,38 @@
       "channels": [
         {
           "name": "Sky Sport 256",
-          "url": "https://www.livesoccertv.com/it/channels/sky-calcio-6/",
+          "url": "",
           "stream": false
         },
         {
           "name": "SKY Go Italia",
-          "url": "https://www.livesoccertv.com/it/channels/sky-go-italia/",
+          "url": "",
           "stream": false
         },
         {
           "name": "NOW TV",
-          "url": "https://www.livesoccertv.com/it/channels/now-tv-italy/",
+          "url": "",
           "stream": false
         }
       ],
-      "canali_mondo": []
+      "canali_mondo": [
+        {
+          "paese": "Italia",
+          "canali": [
+            "Sky Sport 256",
+            "SKY Go Italia",
+            "NOW TV"
+          ]
+        },
+        {
+          "paese": "San Marino",
+          "canali": [
+            "Sky Sport 256",
+            "SKY Go Italia",
+            "NOW TV"
+          ]
+        }
+      ]
     },
     {
       "id": "5720853",
@@ -1687,7 +1689,15 @@
           "paese": "Andorra",
           "canali": [
             "DAZN Spain",
-            "DAZN France"
+            "DAZN France",
+            "ZAP"
+          ]
+        },
+        {
+          "paese": "Angola",
+          "canali": [
+            "ZAP",
+            "ZSPORTS 2"
           ]
         },
         {
@@ -1831,6 +1841,12 @@
             "DAZN Canada",
             "fuboTV Canada",
             "Fubo Sports Network 3 Canada"
+          ]
+        },
+        {
+          "paese": "Capo Verde",
+          "canali": [
+            "ZAP"
           ]
         },
         {
@@ -2021,6 +2037,12 @@
           ]
         },
         {
+          "paese": "Guinea-Bissau",
+          "canali": [
+            "ZAP"
+          ]
+        },
+        {
           "paese": "Haiti",
           "canali": [
             "Disney+ Premium Caribbean"
@@ -2077,7 +2099,8 @@
         {
           "paese": "Iran",
           "canali": [
-            "Thmanyah"
+            "Thmanyah",
+            "Persiana Sports 3"
           ]
         },
         {
@@ -2262,6 +2285,12 @@
             "STARZPLAY",
             "Shasha",
             "Thmanyah"
+          ]
+        },
+        {
+          "paese": "Mozambico",
+          "canali": [
+            "ZAP"
           ]
         },
         {
@@ -2518,6 +2547,12 @@
           ]
         },
         {
+          "paese": "São Tomé and Príncipe",
+          "canali": [
+            "ZAP"
+          ]
+        },
+        {
           "paese": "Thailandia",
           "canali": [
             "True ID",
@@ -2582,7 +2617,8 @@
             "Peacock",
             "Telemundo Deportes En Vivo",
             "UNIVERSO",
-            "UNIVERSO NOW"
+            "UNIVERSO NOW",
+            "CBS Sports Golazo"
           ]
         },
         {
@@ -3635,7 +3671,15 @@
           "paese": "Andorra",
           "canali": [
             "DAZN Spain",
-            "DAZN France"
+            "DAZN France",
+            "ZAP"
+          ]
+        },
+        {
+          "paese": "Angola",
+          "canali": [
+            "ZAP",
+            "ZSPORTS 2"
           ]
         },
         {
@@ -3790,6 +3834,12 @@
             "fuboTV Canada",
             "VIVA",
             "Fubo Sports Network 5 Canada"
+          ]
+        },
+        {
+          "paese": "Capo Verde",
+          "canali": [
+            "ZAP"
           ]
         },
         {
@@ -3992,6 +4042,12 @@
           ]
         },
         {
+          "paese": "Guinea-Bissau",
+          "canali": [
+            "ZAP"
+          ]
+        },
+        {
           "paese": "Haiti",
           "canali": [
             "Disney+ Premium Caribbean"
@@ -4048,6 +4104,7 @@
         {
           "paese": "Iran",
           "canali": [
+            "IRIB Varzesh",
             "Thmanyah"
           ]
         },
@@ -4271,6 +4328,12 @@
             "STARZPLAY",
             "Shasha",
             "Thmanyah"
+          ]
+        },
+        {
+          "paese": "Mozambico",
+          "canali": [
+            "ZAP"
           ]
         },
         {
@@ -4536,6 +4599,12 @@
           ]
         },
         {
+          "paese": "São Tomé and Príncipe",
+          "canali": [
+            "ZAP"
+          ]
+        },
+        {
           "paese": "Tajikistan",
           "canali": [
             "Q Sport 1 League"
@@ -4611,7 +4680,8 @@
             "fuboTV",
             "Peacock",
             "Telemundo",
-            "Telemundo Deportes En Vivo"
+            "Telemundo Deportes En Vivo",
+            "CBS Sports Golazo"
           ]
         },
         {
@@ -4714,7 +4784,15 @@
           "paese": "Andorra",
           "canali": [
             "DAZN Spain",
-            "DAZN France"
+            "DAZN France",
+            "ZAP"
+          ]
+        },
+        {
+          "paese": "Angola",
+          "canali": [
+            "ZAP",
+            "ZSPORTS 2"
           ]
         },
         {
@@ -4869,6 +4947,12 @@
             "fuboTV Canada",
             "VIVA",
             "Fubo Sports Network 6 Canada"
+          ]
+        },
+        {
+          "paese": "Capo Verde",
+          "canali": [
+            "ZAP"
           ]
         },
         {
@@ -5067,6 +5151,12 @@
           ]
         },
         {
+          "paese": "Guinea-Bissau",
+          "canali": [
+            "ZAP"
+          ]
+        },
+        {
           "paese": "Haiti",
           "canali": [
             "Disney+ Premium Caribbean"
@@ -5124,7 +5214,9 @@
         {
           "paese": "Iran",
           "canali": [
-            "Thmanyah"
+            "IRIB Varzesh",
+            "Thmanyah",
+            "Persiana Sports 2"
           ]
         },
         {
@@ -5353,6 +5445,12 @@
             "STARZPLAY",
             "Shasha",
             "Thmanyah"
+          ]
+        },
+        {
+          "paese": "Mozambico",
+          "canali": [
+            "ZAP"
           ]
         },
         {
@@ -5621,6 +5719,12 @@
             "STARZPLAY",
             "Shasha",
             "Thmanyah"
+          ]
+        },
+        {
+          "paese": "São Tomé and Príncipe",
+          "canali": [
+            "ZAP"
           ]
         },
         {

@@ -2,218 +2,6 @@
   "eventi": [
     {
       "competizione": "Serie B",
-      "titolo": "Cesena vs Pisa",
-      "data": "2027-01-01",
-      "ora": "18:00",
-      "canali": [
-        "DAZN Italia",
-        "LAB Channel"
-      ],
-      "canali_mondo": [
-        {
-          "paese": "Bielorussia",
-          "canali": [
-            "Sporttv"
-          ]
-        },
-        {
-          "paese": "Bosnia ed Erzegovina",
-          "canali": [
-            "Moja TV",
-            "Arena Sport 2P",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Gran Bretagna",
-          "canali": [
-            "DCTV"
-          ]
-        },
-        {
-          "paese": "Irlanda",
-          "canali": [
-            "DCTV"
-          ]
-        },
-        {
-          "paese": "Israele",
-          "canali": [
-            "5 Live"
-          ]
-        },
-        {
-          "paese": "Italia",
-          "canali": [
-            "DAZN Italia",
-            "LAB Channel"
-          ]
-        },
-        {
-          "paese": "Liechtenstein",
-          "canali": [
-            "Blue Sport",
-            "Blue Sport 2 Live"
-          ]
-        },
-        {
-          "paese": "Macedonia",
-          "canali": [
-            "Arena Sport 2 Serbia",
-            "MaxTV Go",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Montenegro",
-          "canali": [
-            "Arena Sport 2 Serbia",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Russia",
-          "canali": [
-            "Телеканал Футбол"
-          ]
-        },
-        {
-          "paese": "San Marino",
-          "canali": [
-            "DAZN Italia",
-            "LAB Channel"
-          ]
-        },
-        {
-          "paese": "Serbia",
-          "canali": [
-            "Arena Sport 2 Serbia",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Svizzera",
-          "canali": [
-            "Blue Sport",
-            "Blue Sport 2 Live"
-          ]
-        },
-        {
-          "paese": "USA",
-          "canali": [
-            "Fox Soccer Plus",
-            "fuboTV",
-            "DCTV",
-            "FOX One"
-          ]
-        }
-      ]
-    },
-    {
-      "competizione": "Serie B",
-      "titolo": "Sampdoria vs Verona",
-      "data": "2027-01-01",
-      "ora": "20:00",
-      "canali": [
-        "DAZN Italia",
-        "LAB Channel"
-      ],
-      "canali_mondo": [
-        {
-          "paese": "Bosnia ed Erzegovina",
-          "canali": [
-            "Moja TV",
-            "Arena Sport 2P",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Gran Bretagna",
-          "canali": [
-            "DCTV"
-          ]
-        },
-        {
-          "paese": "Irlanda",
-          "canali": [
-            "DCTV"
-          ]
-        },
-        {
-          "paese": "Israele",
-          "canali": [
-            "5Stars"
-          ]
-        },
-        {
-          "paese": "Italia",
-          "canali": [
-            "DAZN Italia",
-            "LAB Channel"
-          ]
-        },
-        {
-          "paese": "Liechtenstein",
-          "canali": [
-            "Blue Sport 3 Live",
-            "Blue Sport"
-          ]
-        },
-        {
-          "paese": "Macedonia",
-          "canali": [
-            "Arena Sport 2 Serbia",
-            "MaxTV Go",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Montenegro",
-          "canali": [
-            "Arena Sport 2 Serbia",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Russia",
-          "canali": [
-            "Телеканал Футбол"
-          ]
-        },
-        {
-          "paese": "San Marino",
-          "canali": [
-            "DAZN Italia",
-            "LAB Channel"
-          ]
-        },
-        {
-          "paese": "Serbia",
-          "canali": [
-            "Arena Sport 2 Serbia",
-            "Arena Cloud"
-          ]
-        },
-        {
-          "paese": "Svizzera",
-          "canali": [
-            "Blue Sport 3 Live",
-            "Blue Sport"
-          ]
-        },
-        {
-          "paese": "USA",
-          "canali": [
-            "Fox Soccer Plus",
-            "fuboTV",
-            "DCTV",
-            "FOX One"
-          ]
-        }
-      ]
-    },
-    {
-      "competizione": "Serie B",
       "titolo": "Modena vs Palermo",
       "data": "2027-01-01",
       "ora": "22:00",
@@ -740,7 +528,8 @@
         {
           "paese": "Iran",
           "canali": [
-            "Thmanyah"
+            "Thmanyah",
+            "Persiana Sports 3"
           ]
         },
         {
@@ -1309,7 +1098,8 @@
             "Peacock",
             "Telemundo Deportes En Vivo",
             "UNIVERSO",
-            "UNIVERSO NOW"
+            "UNIVERSO NOW",
+            "CBS Sports Golazo"
           ]
         },
         {
@@ -1362,24 +1152,7 @@
         "SKY Go Italia",
         "NOW TV"
       ],
-      "canali_mondo": [
-        {
-          "paese": "Italia",
-          "canali": [
-            "Sky Sport 255",
-            "SKY Go Italia",
-            "NOW TV"
-          ]
-        },
-        {
-          "paese": "San Marino",
-          "canali": [
-            "Sky Sport 255",
-            "SKY Go Italia",
-            "NOW TV"
-          ]
-        }
-      ]
+      "canali_mondo": []
     },
     {
       "competizione": "Serie C",
@@ -1420,7 +1193,24 @@
         "SKY Go Italia",
         "NOW TV"
       ],
-      "canali_mondo": []
+      "canali_mondo": [
+        {
+          "paese": "Italia",
+          "canali": [
+            "Sky Sport 256",
+            "SKY Go Italia",
+            "NOW TV"
+          ]
+        },
+        {
+          "paese": "San Marino",
+          "canali": [
+            "Sky Sport 256",
+            "SKY Go Italia",
+            "NOW TV"
+          ]
+        }
+      ]
     },
     {
       "competizione": "Serie C",
@@ -1517,7 +1307,15 @@
           "paese": "Andorra",
           "canali": [
             "DAZN Spain",
-            "DAZN France"
+            "DAZN France",
+            "ZAP"
+          ]
+        },
+        {
+          "paese": "Angola",
+          "canali": [
+            "ZAP",
+            "ZSPORTS 2"
           ]
         },
         {
@@ -1661,6 +1459,12 @@
             "DAZN Canada",
             "fuboTV Canada",
             "Fubo Sports Network 3 Canada"
+          ]
+        },
+        {
+          "paese": "Capo Verde",
+          "canali": [
+            "ZAP"
           ]
         },
         {
@@ -1851,6 +1655,12 @@
           ]
         },
         {
+          "paese": "Guinea-Bissau",
+          "canali": [
+            "ZAP"
+          ]
+        },
+        {
           "paese": "Haiti",
           "canali": [
             "Disney+ Premium Caribbean"
@@ -1907,7 +1717,8 @@
         {
           "paese": "Iran",
           "canali": [
-            "Thmanyah"
+            "Thmanyah",
+            "Persiana Sports 3"
           ]
         },
         {
@@ -2092,6 +1903,12 @@
             "STARZPLAY",
             "Shasha",
             "Thmanyah"
+          ]
+        },
+        {
+          "paese": "Mozambico",
+          "canali": [
+            "ZAP"
           ]
         },
         {
@@ -2348,6 +2165,12 @@
           ]
         },
         {
+          "paese": "São Tomé and Príncipe",
+          "canali": [
+            "ZAP"
+          ]
+        },
+        {
           "paese": "Thailandia",
           "canali": [
             "True ID",
@@ -2412,7 +2235,8 @@
             "Peacock",
             "Telemundo Deportes En Vivo",
             "UNIVERSO",
-            "UNIVERSO NOW"
+            "UNIVERSO NOW",
+            "CBS Sports Golazo"
           ]
         },
         {
@@ -3419,7 +3243,15 @@
           "paese": "Andorra",
           "canali": [
             "DAZN Spain",
-            "DAZN France"
+            "DAZN France",
+            "ZAP"
+          ]
+        },
+        {
+          "paese": "Angola",
+          "canali": [
+            "ZAP",
+            "ZSPORTS 2"
           ]
         },
         {
@@ -3574,6 +3406,12 @@
             "fuboTV Canada",
             "VIVA",
             "Fubo Sports Network 5 Canada"
+          ]
+        },
+        {
+          "paese": "Capo Verde",
+          "canali": [
+            "ZAP"
           ]
         },
         {
@@ -3776,6 +3614,12 @@
           ]
         },
         {
+          "paese": "Guinea-Bissau",
+          "canali": [
+            "ZAP"
+          ]
+        },
+        {
           "paese": "Haiti",
           "canali": [
             "Disney+ Premium Caribbean"
@@ -3832,6 +3676,7 @@
         {
           "paese": "Iran",
           "canali": [
+            "IRIB Varzesh",
             "Thmanyah"
           ]
         },
@@ -4055,6 +3900,12 @@
             "STARZPLAY",
             "Shasha",
             "Thmanyah"
+          ]
+        },
+        {
+          "paese": "Mozambico",
+          "canali": [
+            "ZAP"
           ]
         },
         {
@@ -4320,6 +4171,12 @@
           ]
         },
         {
+          "paese": "São Tomé and Príncipe",
+          "canali": [
+            "ZAP"
+          ]
+        },
+        {
           "paese": "Tajikistan",
           "canali": [
             "Q Sport 1 League"
@@ -4395,7 +4252,8 @@
             "fuboTV",
             "Peacock",
             "Telemundo",
-            "Telemundo Deportes En Vivo"
+            "Telemundo Deportes En Vivo",
+            "CBS Sports Golazo"
           ]
         },
         {
@@ -4467,7 +4325,15 @@
           "paese": "Andorra",
           "canali": [
             "DAZN Spain",
-            "DAZN France"
+            "DAZN France",
+            "ZAP"
+          ]
+        },
+        {
+          "paese": "Angola",
+          "canali": [
+            "ZAP",
+            "ZSPORTS 2"
           ]
         },
         {
@@ -4622,6 +4488,12 @@
             "fuboTV Canada",
             "VIVA",
             "Fubo Sports Network 6 Canada"
+          ]
+        },
+        {
+          "paese": "Capo Verde",
+          "canali": [
+            "ZAP"
           ]
         },
         {
@@ -4820,6 +4692,12 @@
           ]
         },
         {
+          "paese": "Guinea-Bissau",
+          "canali": [
+            "ZAP"
+          ]
+        },
+        {
           "paese": "Haiti",
           "canali": [
             "Disney+ Premium Caribbean"
@@ -4877,7 +4755,9 @@
         {
           "paese": "Iran",
           "canali": [
-            "Thmanyah"
+            "IRIB Varzesh",
+            "Thmanyah",
+            "Persiana Sports 2"
           ]
         },
         {
@@ -5106,6 +4986,12 @@
             "STARZPLAY",
             "Shasha",
             "Thmanyah"
+          ]
+        },
+        {
+          "paese": "Mozambico",
+          "canali": [
+            "ZAP"
           ]
         },
         {
@@ -5374,6 +5260,12 @@
             "STARZPLAY",
             "Shasha",
             "Thmanyah"
+          ]
+        },
+        {
+          "paese": "São Tomé and Príncipe",
+          "canali": [
+            "ZAP"
           ]
         },
         {
