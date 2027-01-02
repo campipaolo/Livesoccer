@@ -1261,38 +1261,21 @@
       "channels": [
         {
           "name": "Sky Sport 252",
-          "url": "",
+          "url": "https://www.livesoccertv.com/it/channels/sky-calcio-2/",
           "stream": false
         },
         {
           "name": "SKY Go Italia",
-          "url": "",
+          "url": "https://www.livesoccertv.com/it/channels/sky-go-italia/",
           "stream": false
         },
         {
           "name": "NOW TV",
-          "url": "",
+          "url": "https://www.livesoccertv.com/it/channels/now-tv-italy/",
           "stream": false
         }
       ],
-      "canali_mondo": [
-        {
-          "paese": "Italia",
-          "canali": [
-            "Sky Sport 252",
-            "SKY Go Italia",
-            "NOW TV"
-          ]
-        },
-        {
-          "paese": "San Marino",
-          "canali": [
-            "Sky Sport 252",
-            "SKY Go Italia",
-            "NOW TV"
-          ]
-        }
-      ]
+      "canali_mondo": []
     },
     {
       "id": "5654043",
@@ -2043,7 +2026,6 @@
           "paese": "Porto Rico",
           "canali": [
             "Peacock",
-            "UNIVERSO",
             "Disney+ Premium Caribbean",
             "NAICOM"
           ]
@@ -2273,7 +2255,6 @@
             "fuboTV",
             "Peacock",
             "Telemundo Deportes En Vivo",
-            "UNIVERSO",
             "UNIVERSO NOW",
             "CBS Sports Golazo"
           ]
@@ -3117,6 +3098,7 @@
         {
           "paese": "Sudafrica",
           "canali": [
+            "DStv App",
             "SuperSport Football"
           ]
         },
@@ -6196,7 +6178,9 @@
           "canali": [
             "Digi Sport 1 Romania",
             "Digi Online",
-            "Prima Sport 1"
+            "Prima Sport 1",
+            "Orange TV Go",
+            "Prima Play"
           ]
         },
         {
